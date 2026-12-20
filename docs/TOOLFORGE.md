@@ -17,12 +17,13 @@ Statements marked **[unverified]** could not be confirmed in the Toolforge docum
 9. [Updating to a new version](#updating-to-a-new-version)
 10. [Logs and health check](#logs-and-health-check)
 11. [Analysing articles in advance](#analysing-articles-in-advance)
-12. [Stopping the service](#stopping-the-service)
-13. [Data, privacy and terms](#data-privacy-and-terms)
-14. [Known limits and open risks](#known-limits-and-open-risks)
-15. [Checklist before announcing](#checklist-before-announcing)
-16. [Unverified points](#unverified-points)
-17. [References](#references)
+12. [Publishing analyses made elsewhere](#publishing-analyses-made-elsewhere)
+13. [Stopping the service](#stopping-the-service)
+14. [Data, privacy and terms](#data-privacy-and-terms)
+15. [Known limits and open risks](#known-limits-and-open-risks)
+16. [Checklist before announcing](#checklist-before-announcing)
+17. [Unverified points](#unverified-points)
+18. [References](#references)
 
 ## How the instance is built
 
@@ -216,7 +217,7 @@ When the daily or monthly cap is reached, new analyses are refused until the nex
 
 A full analysis of one article costs about 0.05 to 0.35 US dollars, depending on the number of languages and the length of the article. A monthly cap `M` therefore allows roughly `M / 0.35` to `M / 0.05` analyses; for example, 15 US dollars allow between about 40 and 300 analyses. Without a monthly cap, the daily cap alone allows up to about 90 US dollars a month. A reasonable start is a monthly cap equal to the amount one is ready to lose in the worst case, adjusted after a month by reading the ledger.
 
-As a second line of defence, set a credit limit on the OpenRouter key itself, if the provider offers one for the key in use **[unverified]**: it also bounds spending that the ledger does not see (for example analyses run as jobs, see below).
+As a second line of defence, set a credit limit on the OpenRouter key itself, if the provider offers one for the key in use **[unverified]**: it also bounds spending that the ledger does not see (for example jobs run without `--record-spend`, see below).
 
 ## Storage layout
 
@@ -282,7 +283,7 @@ toolforge webservice buildservice shell
 A set of articles can be analysed before the instance is announced, so that the index already offers some reports. Long-running work must not run on the login host: use one-off jobs. For example, for article Q581730:
 
 ```bash
-toolforge jobs run analyse-q581730 --image tool-caleidowiki/tool-caleidowiki:latest --mount=all --cpu 2 --mem 4Gi --command "caleidowiki --cache /data/project/caleidowiki/cache/jobs.sqlite run Q581730 --max-usd 0.50 --out /data/project/caleidowiki/data --site /data/project/caleidowiki/site"
+toolforge jobs run analyse-q581730 --image tool-caleidowiki/tool-caleidowiki:latest --mount=all --cpu 2 --mem 4Gi --command "caleidowiki --cache /data/project/caleidowiki/cache/jobs.sqlite run Q581730 --max-usd 0.50 --record-spend --out /data/project/caleidowiki/data --site /data/project/caleidowiki/site"
 ```
 
 Read its output:
@@ -295,10 +296,48 @@ Notes:
 
 - Jobs receive the same environment variables as the web service (API key, `HF_HOME`, `CALEIDOWIKI_LANG`).
 - Each job writes the report of its article and rebuilds the index; the web page shows the new report at once.
-- The spending of jobs is **not** recorded in the web ledger and does not count towards the daily or monthly caps of the web page. Keep a list of the jobs run and their cost (printed at the end of the job output).
+- With `--record-spend` the job adds its spending to the ledger of the web page (`web_spend.jsonl` in the data folder), so it counts towards the daily and monthly caps. A job is not stopped by those caps: only its own `--max-usd` limits it.
 - The job uses its own cache file (`jobs.sqlite`). SQLite on a network file system is fragile under concurrent writers; a separate file avoids two processes writing the same cache.
 - Run one job at a time, preferably when no analysis is running on the web page: the web service with 4 GiB and a job with 4 GiB together use the default memory quota of a tool (8 GiB).
 - Replace `Q581730` with a Wikidata id, `lang:Title`, or a Wikipedia URL. Job names must be unique among existing jobs; delete finished jobs with `toolforge jobs delete <name>`.
+
+## Publishing analyses made elsewhere
+
+Analyses already made on another computer can be published without running them again, at no model cost: an analysis is the folder `data/<qid>/` of JSON files, and the reports are rebuilt from it.
+
+Pack the article folders on the computer that holds them, leaving out everything else in `data/` (spending ledger, backups, datasets):
+
+```bash
+tar czf analyses.tar.gz -C data Q581730 Q34981 Q204992
+```
+
+Copy the archive to the Toolforge login host:
+
+```bash
+scp analyses.tar.gz <shell-username>@login.toolforge.org:
+```
+
+On the login host, make the archive readable by the tool, then unpack it as the tool account **[unverified: the tool account must be able to read the file in the personal home; otherwise use `take` as described in the Toolforge help]**:
+
+```bash
+chmod 644 analyses.tar.gz
+```
+
+```bash
+become caleidowiki
+```
+
+```bash
+tar xzf /home/<shell-username>/analyses.tar.gz -C /data/project/caleidowiki/data
+```
+
+Restart the web service: on start it rebuilds the index and the report pages from the data folder, in the language set by `CALEIDOWIKI_LANG`.
+
+```bash
+toolforge webservice restart
+```
+
+The reports show the revisions that were current when each analysis was made; each page states its revision dates.
 
 ## Stopping the service
 

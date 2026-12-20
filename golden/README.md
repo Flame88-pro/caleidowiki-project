@@ -27,7 +27,7 @@ The prompts were tuned on all six articles, so scores on this set are developmen
 - `review.tsv` — the same rows prepared for human review: fact A with its original sentence, the fact of B chosen by the reference model and by the pipeline, their relations, and empty columns `human_relation`, `human_b_id` and `note`.
 - `scores.txt` — the pipeline against the reference annotations, per direction and in total. Columns: facts; facts linked in the reference; share where the pipeline links the same fact of B; share of those with the same relation; misses by cause (fact not extracted in B, right fact not among the retrieved candidates, pair judged "none"); spurious links (the pipeline links a fact the reference leaves unlinked); reference contradictions found; contradictions declared by the pipeline that are in the reference. A confusion table of relations follows.
 
-Fact ids refer to the facts extracted by the pipeline from specific revisions of each article (see "Reproducing the scores" below).
+Fact ids refer to the facts extracted by the pipeline from specific revisions of each article, published in `runs/` (see "Reproducing the scores" below).
 
 ### Human review
 
@@ -48,15 +48,15 @@ Fact ids refer to the facts extracted by the pipeline from specific revisions of
 
 ## Reproducing the scores
 
-All commands below read the pipeline output for each article from `data/<qid>/incipit.json`. These files, and the wikitext of the revisions they were computed on, are not part of this repository: the `data/` folder is excluded. Running `caleidowiki incipit` today fetches the current revisions and produces new fact ids, which will not line up with the annotations. Exact reproduction therefore needs the original `incipit.json` files; the annotation protocol itself can be rerun on any new run.
+The pipeline output the scores were computed on is in `golden/runs/<qid>/incipit.json`: the facts extracted from the six articles, with the revision of each language version, and the relations found by the current pipeline. Fact ids in the annotations refer to these files. Running `caleidowiki incipit` today fetches the current revisions and produces new fact ids, which do not line up with the annotations; the annotation protocol itself can be rerun on any new run.
 
 **Scores against the reference annotations** (no model calls, no cost):
 
 ```bash
-caleidowiki golden score
+caleidowiki golden score --data golden/runs
 ```
 
-This prints the scores per article and in total. With the default `--data data` it also rewrites `golden/<qid>/scores.txt`, and regenerates `review.tsv` for articles where no row has been labelled by hand. To measure another configuration without touching these files, write its outputs to another folder and point to it:
+This prints the scores per article and in total, and rewrites `golden/<qid>/scores.txt` (and `review.tsv` for articles where no row has been labelled by hand). To measure another configuration without touching these files, write its outputs to another folder and point to it:
 
 ```bash
 caleidowiki incipit Q581730 --judge-model <model id> --out runs/other
@@ -92,4 +92,4 @@ caleidowiki golden flags --data <folder with the runs> --per-kind 2   # writes t
 caleidowiki golden flags <filled sheet.xlsx>                           # precision
 ```
 
-Every command accepts `--golden <folder>` (default `golden`) and `--data <folder>` (default `data`).
+Every command accepts `--golden <folder>` (default `golden`) and `--data <folder>` (default `data`, the folder of local runs).

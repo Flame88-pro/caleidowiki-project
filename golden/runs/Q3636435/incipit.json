@@ -1,0 +1,896 @@
+{
+ "languages": {
+  "en": {
+   "title": "Battle of Flondar",
+   "revid": 1370440790,
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1370440790",
+   "lead_text": "The Battle of Flondar, also known as the defeat of Flondar (from the name of the most important hill reconquered by the Austro-Hungarians) took place during the First World War, consisting of a counterattack launched by selected Austrian units under the command of General Svetozar Borojević against the Italian positions around the Monte Ermada. Although outnumbered, the Austro-Hungarians surprised the Italian defenses and, using new assault tactics, managed to reconquer some important positions, thus giving relief to their front lines.\n\nThe defeat, albeit tactically limited, which cost heavy losses, including around 10,000 prisoners, to the Royal Army and around 7,500 to the Austro-Hungarians, was deplored by the Italian high command, which had underestimated the tactical innovations introduced by the Austrians, and instead held responsible an alleged moral weakness of the troops.",
+   "sentences": [
+    "The Battle of Flondar, also known as the defeat of Flondar (from the name of the most important hill reconquered by the Austro-Hungarians) took place during the First World War, consisting of a counterattack launched by selected Austrian units under the command of General Svetozar Borojević against the Italian positions around the Monte Ermada.",
+    "Although outnumbered, the Austro-Hungarians surprised the Italian defenses and, using new assault tactics, managed to reconquer some important positions, thus giving relief to their front lines.",
+    "The defeat, albeit tactically limited, which cost heavy losses, including around 10,000 prisoners, to the Royal Army and around 7,500 to the Austro-Hungarians, was deplored by the Italian high command, which had underestimated the tactical innovations introduced by the Austrians, and instead held responsible an alleged moral weakness of the troops."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "The Battle of Flondar is also known as the defeat of Flondar.",
+     "type": "name",
+     "hedged": false,
+     "quote": "The Battle of Flondar, also known as the defeat of Flondar (from the name of the most important hill reconquered by the Austro-Hungarians) took place during the First World War, consisting of a counterattack launched by selected Austrian units under the command of General Svetozar Borojević against the Italian positions around the Monte Ermada."
+    },
+    {
+     "id": 2,
+     "sent": [
+      1
+     ],
+     "fact": "The name Flondar derives from the most important hill reconquered by the Austro-Hungarians in the Battle of Flondar.",
+     "type": "name",
+     "hedged": false,
+     "quote": "The Battle of Flondar, also known as the defeat of Flondar (from the name of the most important hill reconquered by the Austro-Hungarians) took place during the First World War, consisting of a counterattack launched by selected Austrian units under the command of General Svetozar Borojević against the Italian positions around the Monte Ermada."
+    },
+    {
+     "id": 3,
+     "sent": [
+      1
+     ],
+     "fact": "The Battle of Flondar took place during the First World War.",
+     "type": "date",
+     "hedged": false,
+     "quote": "The Battle of Flondar, also known as the defeat of Flondar (from the name of the most important hill reconquered by the Austro-Hungarians) took place during the First World War, consisting of a counterattack launched by selected Austrian units under the command of General Svetozar Borojević against the Italian positions around the Monte Ermada."
+    },
+    {
+     "id": 4,
+     "sent": [
+      1
+     ],
+     "fact": "The Battle of Flondar consisted of a counterattack launched by selected Austrian units.",
+     "type": "event",
+     "hedged": false,
+     "quote": "The Battle of Flondar, also known as the defeat of Flondar (from the name of the most important hill reconquered by the Austro-Hungarians) took place during the First World War, consisting of a counterattack launched by selected Austrian units under the command of General Svetozar Borojević against the Italian positions around the Monte Ermada."
+    },
+    {
+     "id": 5,
+     "sent": [
+      1
+     ],
+     "fact": "The counterattack of the Battle of Flondar was under the command of General Svetozar Borojević.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "The Battle of Flondar, also known as the defeat of Flondar (from the name of the most important hill reconquered by the Austro-Hungarians) took place during the First World War, consisting of a counterattack launched by selected Austrian units under the command of General Svetozar Borojević against the Italian positions around the Monte Ermada."
+    },
+    {
+     "id": 6,
+     "sent": [
+      1
+     ],
+     "fact": "The counterattack of the Battle of Flondar was directed against Italian positions around the Monte Ermada.",
+     "type": "place",
+     "hedged": false,
+     "quote": "The Battle of Flondar, also known as the defeat of Flondar (from the name of the most important hill reconquered by the Austro-Hungarians) took place during the First World War, consisting of a counterattack launched by selected Austrian units under the command of General Svetozar Borojević against the Italian positions around the Monte Ermada."
+    },
+    {
+     "id": 7,
+     "sent": [
+      2
+     ],
+     "fact": "The Austro-Hungarian forces in the Battle of Flondar were outnumbered.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Although outnumbered, the Austro-Hungarians surprised the Italian defenses and, using new assault tactics, managed to reconquer some important positions, thus giving relief to their front lines."
+    },
+    {
+     "id": 8,
+     "sent": [
+      2
+     ],
+     "fact": "The Austro-Hungarians surprised the Italian defenses in the Battle of Flondar.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Although outnumbered, the Austro-Hungarians surprised the Italian defenses and, using new assault tactics, managed to reconquer some important positions, thus giving relief to their front lines."
+    },
+    {
+     "id": 9,
+     "sent": [
+      2
+     ],
+     "fact": "The Austro-Hungarians used new assault tactics in the Battle of Flondar.",
+     "type": "other",
+     "hedged": false,
+     "quote": "Although outnumbered, the Austro-Hungarians surprised the Italian defenses and, using new assault tactics, managed to reconquer some important positions, thus giving relief to their front lines."
+    },
+    {
+     "id": 10,
+     "sent": [
+      2
+     ],
+     "fact": "In the Battle of Flondar, the Austro-Hungarians reconquered some important positions.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Although outnumbered, the Austro-Hungarians surprised the Italian defenses and, using new assault tactics, managed to reconquer some important positions, thus giving relief to their front lines."
+    },
+    {
+     "id": 11,
+     "sent": [
+      2
+     ],
+     "fact": "The reconquest of positions by the Austro-Hungarians in the Battle of Flondar gave relief to their front lines.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Although outnumbered, the Austro-Hungarians surprised the Italian defenses and, using new assault tactics, managed to reconquer some important positions, thus giving relief to their front lines."
+    },
+    {
+     "id": 12,
+     "sent": [
+      3
+     ],
+     "fact": "The Battle of Flondar was tactically limited.",
+     "type": "property",
+     "hedged": false,
+     "quote": "The defeat, albeit tactically limited, which cost heavy losses, including around 10,000 prisoners, to the Royal Army and around 7,500 to the Austro-Hungarians, was deplored by the Italian high command, which had underestimated the tactical innovations introduced by the Austrians, and instead held responsible an alleged moral weakness of the troops."
+    },
+    {
+     "id": 13,
+     "sent": [
+      3
+     ],
+     "fact": "The Battle of Flondar cost the Royal Army heavy losses, including around 10,000 prisoners.",
+     "type": "number",
+     "hedged": true,
+     "quote": "The defeat, albeit tactically limited, which cost heavy losses, including around 10,000 prisoners, to the Royal Army and around 7,500 to the Austro-Hungarians, was deplored by the Italian high command, which had underestimated the tactical innovations introduced by the Austrians, and instead held responsible an alleged moral weakness of the troops."
+    },
+    {
+     "id": 14,
+     "sent": [
+      3
+     ],
+     "fact": "The Battle of Flondar cost the Austro-Hungarians heavy losses, including around 7,500 of unspecified kind.",
+     "type": "number",
+     "hedged": true,
+     "quote": "The defeat, albeit tactically limited, which cost heavy losses, including around 10,000 prisoners, to the Royal Army and around 7,500 to the Austro-Hungarians, was deplored by the Italian high command, which had underestimated the tactical innovations introduced by the Austrians, and instead held responsible an alleged moral weakness of the troops."
+    },
+    {
+     "id": 15,
+     "sent": [
+      3
+     ],
+     "fact": "The Italian high command deplored the defeat at Flondar.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "The defeat, albeit tactically limited, which cost heavy losses, including around 10,000 prisoners, to the Royal Army and around 7,500 to the Austro-Hungarians, was deplored by the Italian high command, which had underestimated the tactical innovations introduced by the Austrians, and instead held responsible an alleged moral weakness of the troops."
+    },
+    {
+     "id": 16,
+     "sent": [
+      3
+     ],
+     "fact": "The Italian high command had underestimated the tactical innovations introduced by the Austrians in the Battle of Flondar.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "The defeat, albeit tactically limited, which cost heavy losses, including around 10,000 prisoners, to the Royal Army and around 7,500 to the Austro-Hungarians, was deplored by the Italian high command, which had underestimated the tactical innovations introduced by the Austrians, and instead held responsible an alleged moral weakness of the troops."
+    },
+    {
+     "id": 17,
+     "sent": [
+      3
+     ],
+     "fact": "The Italian high command held the troops responsible for an alleged moral weakness in the Battle of Flondar.",
+     "type": "attribution",
+     "hedged": true,
+     "quote": "The defeat, albeit tactically limited, which cost heavy losses, including around 10,000 prisoners, to the Royal Army and around 7,500 to the Austro-Hungarians, was deplored by the Italian high command, which had underestimated the tactical innovations introduced by the Austrians, and instead held responsible an alleged moral weakness of the troops."
+    }
+   ]
+  },
+  "it": {
+   "title": "Battaglia di Flondar",
+   "revid": 153056704,
+   "url": "https://it.wikipedia.org/w/index.php?oldid=153056704",
+   "lead_text": "La battaglia di Flondar, detta anche disfatta di Flondar (dal nome della più importante altura riconquistata dagli austro-ungarici) fu un contrattacco sferrato da reparti scelti austriaci e da due divisioni al comando del generale Svetozar Borojević von Bojna contro le posizioni italiane attorno al Monte Ermada. Benché inferiori di numero, gli austro-ungarici sorpresero le difese italiane e, impiegando le nuove tattiche d'assalto, riuscirono a riconquistare alcune importanti posizioni, dando così respiro alle loro prime linee.\n\nLa sconfitta, sia pur tatticamente limitata, che costò pesanti perdite, tra cui circa 10000 prigionieri al Regio Esercito e circa 7500 agli austro-ungarici, fu deplorata dagli alti comandi che sottovalutarono le novità tattiche introdotte dagli austriaci, e invece ritennero responsabile una presunta debolezza morale delle truppe.",
+   "sentences": [
+    "La battaglia di Flondar, detta anche disfatta di Flondar (dal nome della più importante altura riconquistata dagli austro-ungarici) fu un contrattacco sferrato da reparti scelti austriaci e da due divisioni al comando del generale Svetozar Borojević von Bojna contro le posizioni italiane attorno al Monte Ermada.",
+    "Benché inferiori di numero, gli austro-ungarici sorpresero le difese italiane e, impiegando le nuove tattiche d'assalto, riuscirono a riconquistare alcune importanti posizioni, dando così respiro alle loro prime linee.",
+    "La sconfitta, sia pur tatticamente limitata, che costò pesanti perdite, tra cui circa 10000 prigionieri al Regio Esercito e circa 7500 agli austro-ungarici, fu deplorata dagli alti comandi che sottovalutarono le novità tattiche introdotte dagli austriaci, e invece ritennero responsabile una presunta debolezza morale delle truppe."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "The Battle of Flondar is also called the rout of Flondar.",
+     "type": "name",
+     "hedged": false,
+     "quote": "La battaglia di Flondar, detta anche disfatta di Flondar (dal nome della più importante altura riconquistata dagli austro-ungarici) fu un contrattacco sferrato da reparti scelti austriaci e da due divisioni al comando del generale Svetozar Borojević von Bojna contro le posizioni italiane attorno al Monte Ermada."
+    },
+    {
+     "id": 2,
+     "sent": [
+      1
+     ],
+     "fact": "The name 'Flondar' derives from the most important height recaptured by the Austro-Hungarians during the Battle of Flondar.",
+     "type": "name",
+     "hedged": false,
+     "quote": "La battaglia di Flondar, detta anche disfatta di Flondar (dal nome della più importante altura riconquistata dagli austro-ungarici) fu un contrattacco sferrato da reparti scelti austriaci e da due divisioni al comando del generale Svetozar Borojević von Bojna contro le posizioni italiane attorno al Monte Ermada."
+    },
+    {
+     "id": 3,
+     "sent": [
+      1
+     ],
+     "fact": "The Battle of Flondar was a counterattack launched by elite Austrian units and two divisions under the command of General Svetozar Borojević von Bojna.",
+     "type": "event",
+     "hedged": false,
+     "quote": "La battaglia di Flondar, detta anche disfatta di Flondar (dal nome della più importante altura riconquistata dagli austro-ungarici) fu un contrattacco sferrato da reparti scelti austriaci e da due divisioni al comando del generale Svetozar Borojević von Bojna contro le posizioni italiane attorno al Monte Ermada."
+    },
+    {
+     "id": 4,
+     "sent": [
+      1
+     ],
+     "fact": "The counterattack of the Battle of Flondar was directed against Italian positions around Monte Ermada.",
+     "type": "place",
+     "hedged": false,
+     "quote": "La battaglia di Flondar, detta anche disfatta di Flondar (dal nome della più importante altura riconquistata dagli austro-ungarici) fu un contrattacco sferrato da reparti scelti austriaci e da due divisioni al comando del generale Svetozar Borojević von Bojna contro le posizioni italiane attorno al Monte Ermada."
+    },
+    {
+     "id": 5,
+     "sent": [
+      1
+     ],
+     "fact": "Svetozar Borojević von Bojna was a general.",
+     "type": "role",
+     "hedged": false,
+     "quote": "La battaglia di Flondar, detta anche disfatta di Flondar (dal nome della più importante altura riconquistata dagli austro-ungarici) fu un contrattacco sferrato da reparti scelti austriaci e da due divisioni al comando del generale Svetozar Borojević von Bojna contro le posizioni italiane attorno al Monte Ermada."
+    },
+    {
+     "id": 6,
+     "sent": [
+      2
+     ],
+     "fact": "The Austro-Hungarian forces at the Battle of Flondar were inferior in number.",
+     "type": "number",
+     "hedged": false,
+     "quote": "Benché inferiori di numero, gli austro-ungarici sorpresero le difese italiane e, impiegando le nuove tattiche d'assalto, riuscirono a riconquistare alcune importanti posizioni, dando così respiro alle loro prime linee."
+    },
+    {
+     "id": 7,
+     "sent": [
+      2
+     ],
+     "fact": "The Austro-Hungarians surprised the Italian defenses at the Battle of Flondar.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Benché inferiori di numero, gli austro-ungarici sorpresero le difese italiane e, impiegando le nuove tattiche d'assalto, riuscirono a riconquistare alcune importanti posizioni, dando così respiro alle loro prime linee."
+    },
+    {
+     "id": 8,
+     "sent": [
+      2
+     ],
+     "fact": "The Austro-Hungarians used new assault tactics at the Battle of Flondar.",
+     "type": "other",
+     "hedged": false,
+     "quote": "Benché inferiori di numero, gli austro-ungarici sorpresero le difese italiane e, impiegando le nuove tattiche d'assalto, riuscirono a riconquistare alcune importanti posizioni, dando così respiro alle loro prime linee."
+    },
+    {
+     "id": 9,
+     "sent": [
+      2
+     ],
+     "fact": "The Austro-Hungarians recaptured some important positions during the Battle of Flondar.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Benché inferiori di numero, gli austro-ungarici sorpresero le difese italiane e, impiegando le nuove tattiche d'assalto, riuscirono a riconquistare alcune importanti posizioni, dando così respiro alle loro prime linee."
+    },
+    {
+     "id": 10,
+     "sent": [
+      2
+     ],
+     "fact": "The recapture of positions at the Battle of Flondar gave respite to the Austro-Hungarian front lines.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Benché inferiori di numero, gli austro-ungarici sorpresero le difese italiane e, impiegando le nuove tattiche d'assalto, riuscirono a riconquistare alcune importanti posizioni, dando così respiro alle loro prime linee."
+    },
+    {
+     "id": 11,
+     "sent": [
+      3
+     ],
+     "fact": "The defeat at Flondar was tactically limited.",
+     "type": "property",
+     "hedged": false,
+     "quote": "La sconfitta, sia pur tatticamente limitata, che costò pesanti perdite, tra cui circa 10000 prigionieri al Regio Esercito e circa 7500 agli austro-ungarici, fu deplorata dagli alti comandi che sottovalutarono le novità tattiche introdotte dagli austriaci, e invece ritennero responsabile una presunta debolezza morale delle truppe."
+    },
+    {
+     "id": 12,
+     "sent": [
+      3
+     ],
+     "fact": "The defeat at Flondar cost heavy losses.",
+     "type": "number",
+     "hedged": false,
+     "quote": "La sconfitta, sia pur tatticamente limitata, che costò pesanti perdite, tra cui circa 10000 prigionieri al Regio Esercito e circa 7500 agli austro-ungarici, fu deplorata dagli alti comandi che sottovalutarono le novità tattiche introdotte dagli austriaci, e invece ritennero responsabile una presunta debolezza morale delle truppe."
+    },
+    {
+     "id": 13,
+     "sent": [
+      3
+     ],
+     "fact": "The Regio Esercito suffered about 10000 prisoners at the Battle of Flondar.",
+     "type": "number",
+     "hedged": true,
+     "quote": "La sconfitta, sia pur tatticamente limitata, che costò pesanti perdite, tra cui circa 10000 prigionieri al Regio Esercito e circa 7500 agli austro-ungarici, fu deplorata dagli alti comandi che sottovalutarono le novità tattiche introdotte dagli austriaci, e invece ritennero responsabile una presunta debolezza morale delle truppe."
+    },
+    {
+     "id": 14,
+     "sent": [
+      3
+     ],
+     "fact": "The Austro-Hungarians suffered about 7500 losses of unspecified kind at the Battle of Flondar.",
+     "type": "number",
+     "hedged": true,
+     "quote": "La sconfitta, sia pur tatticamente limitata, che costò pesanti perdite, tra cui circa 10000 prigionieri al Regio Esercito e circa 7500 agli austro-ungarici, fu deplorata dagli alti comandi che sottovalutarono le novità tattiche introdotte dagli austriaci, e invece ritennero responsabile una presunta debolezza morale delle truppe."
+    },
+    {
+     "id": 15,
+     "sent": [
+      3
+     ],
+     "fact": "The defeat at Flondar was deplored by the Italian high commands.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "La sconfitta, sia pur tatticamente limitata, che costò pesanti perdite, tra cui circa 10000 prigionieri al Regio Esercito e circa 7500 agli austro-ungarici, fu deplorata dagli alti comandi che sottovalutarono le novità tattiche introdotte dagli austriaci, e invece ritennero responsabile una presunta debolezza morale delle truppe."
+    },
+    {
+     "id": 16,
+     "sent": [
+      3
+     ],
+     "fact": "The Italian high commands underestimated the tactical novelties introduced by the Austrians at Flondar.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "La sconfitta, sia pur tatticamente limitata, che costò pesanti perdite, tra cui circa 10000 prigionieri al Regio Esercito e circa 7500 agli austro-ungarici, fu deplorata dagli alti comandi che sottovalutarono le novità tattiche introdotte dagli austriaci, e invece ritennero responsabile una presunta debolezza morale delle truppe."
+    },
+    {
+     "id": 17,
+     "sent": [
+      3
+     ],
+     "fact": "The Italian high commands held a presumed moral weakness of the troops responsible for the defeat at Flondar.",
+     "type": "attribution",
+     "hedged": true,
+     "quote": "La sconfitta, sia pur tatticamente limitata, che costò pesanti perdite, tra cui circa 10000 prigionieri al Regio Esercito e circa 7500 agli austro-ungarici, fu deplorata dagli alti comandi che sottovalutarono le novità tattiche introdotte dagli austriaci, e invece ritennero responsabile una presunta debolezza morale delle truppe."
+    }
+   ]
+  }
+ },
+ "relations": [
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 4,
+   "b_id": 3,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 5,
+   "b_id": 3,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 6,
+   "b_id": 4,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 7,
+   "b_id": 6,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 8,
+   "b_id": 7,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 9,
+   "b_id": 8,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 10,
+   "b_id": 9,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 11,
+   "b_id": 10,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 11,
+   "b_id": 9,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 12,
+   "b_id": 11,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 13,
+   "b_id": 13,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 13,
+   "b_id": 12,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 14,
+   "b_id": 14,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 14,
+   "b_id": 12,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 15,
+   "b_id": 15,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 16,
+   "b_id": 16,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 17,
+   "b_id": 17,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  }
+ ],
+ "candidates": {
+  "en-it": {
+   "1": [
+    1,
+    12,
+    11
+   ],
+   "2": [
+    2,
+    9,
+    10
+   ],
+   "3": [
+    1,
+    12,
+    2
+   ],
+   "4": [
+    3,
+    4,
+    6
+   ],
+   "5": [
+    5,
+    3,
+    1
+   ],
+   "6": [
+    4,
+    15,
+    17
+   ],
+   "7": [
+    6,
+    7,
+    8
+   ],
+   "8": [
+    7,
+    8,
+    16
+   ],
+   "9": [
+    8,
+    7,
+    9
+   ],
+   "10": [
+    9,
+    10,
+    8
+   ],
+   "11": [
+    10,
+    9,
+    7
+   ],
+   "12": [
+    11,
+    12,
+    1
+   ],
+   "13": [
+    13,
+    12,
+    14
+   ],
+   "14": [
+    14,
+    13,
+    12
+   ],
+   "15": [
+    15,
+    17,
+    16
+   ],
+   "16": [
+    16,
+    17,
+    7
+   ],
+   "17": [
+    17,
+    15,
+    16
+   ]
+  }
+ },
+ "clusters": [
+  {
+   "id": 1,
+   "n_langs": 2,
+   "label": "The Battle of Flondar is also known as the defeat of Flondar.",
+   "members": {
+    "en": [
+     1
+    ],
+    "it": [
+     1
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "n_langs": 2,
+   "label": "The name Flondar derives from the most important hill reconquered by the Austro-Hungarians in the Battle of Flondar.",
+   "members": {
+    "en": [
+     2
+    ],
+    "it": [
+     2
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "n_langs": 2,
+   "label": "The Battle of Flondar consisted of a counterattack launched by selected Austrian units.",
+   "members": {
+    "en": [
+     4,
+     5
+    ],
+    "it": [
+     3
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "n_langs": 2,
+   "label": "The counterattack of the Battle of Flondar was directed against Italian positions around the Monte Ermada.",
+   "members": {
+    "en": [
+     6
+    ],
+    "it": [
+     4
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "n_langs": 2,
+   "label": "The Austro-Hungarian forces in the Battle of Flondar were outnumbered.",
+   "members": {
+    "en": [
+     7
+    ],
+    "it": [
+     6
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "n_langs": 2,
+   "label": "The Austro-Hungarians surprised the Italian defenses in the Battle of Flondar.",
+   "members": {
+    "en": [
+     8
+    ],
+    "it": [
+     7
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "n_langs": 2,
+   "label": "The Austro-Hungarians used new assault tactics in the Battle of Flondar.",
+   "members": {
+    "en": [
+     9
+    ],
+    "it": [
+     8
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "n_langs": 2,
+   "label": "In the Battle of Flondar, the Austro-Hungarians reconquered some important positions.",
+   "members": {
+    "en": [
+     10,
+     11
+    ],
+    "it": [
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "n_langs": 2,
+   "label": "The Battle of Flondar was tactically limited.",
+   "members": {
+    "en": [
+     12
+    ],
+    "it": [
+     11
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "n_langs": 2,
+   "label": "The Battle of Flondar cost the Royal Army heavy losses, including around 10,000 prisoners.",
+   "members": {
+    "en": [
+     13,
+     14
+    ],
+    "it": [
+     12,
+     13,
+     14
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "n_langs": 2,
+   "label": "The Italian high command deplored the defeat at Flondar.",
+   "members": {
+    "en": [
+     15
+    ],
+    "it": [
+     15
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "n_langs": 2,
+   "label": "The Italian high command had underestimated the tactical innovations introduced by the Austrians in the Battle of Flondar.",
+   "members": {
+    "en": [
+     16
+    ],
+    "it": [
+     16
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "n_langs": 2,
+   "label": "The Italian high command held the troops responsible for an alleged moral weakness in the Battle of Flondar.",
+   "members": {
+    "en": [
+     17
+    ],
+    "it": [
+     17
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "n_langs": 1,
+   "label": "The Battle of Flondar took place during the First World War.",
+   "members": {
+    "en": [
+     3
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "n_langs": 1,
+   "label": "Svetozar Borojević von Bojna was a general.",
+   "members": {
+    "it": [
+     5
+    ]
+   }
+  }
+ ],
+ "contrasts": [],
+ "contrast_topics": [],
+ "hedged": [
+  {
+   "lang": "en",
+   "id": 13,
+   "fact": "The Battle of Flondar cost the Royal Army heavy losses, including around 10,000 prisoners.",
+   "quote": "The defeat, albeit tactically limited, which cost heavy losses, including around 10,000 prisoners, to the Royal Army and around 7,500 to the Austro-Hungarians, was deplored by the Italian high command, which had underestimated the tactical innovations introduced by the Austrians, and instead held responsible an alleged moral weakness of the troops."
+  },
+  {
+   "lang": "en",
+   "id": 14,
+   "fact": "The Battle of Flondar cost the Austro-Hungarians heavy losses, including around 7,500 of unspecified kind.",
+   "quote": "The defeat, albeit tactically limited, which cost heavy losses, including around 10,000 prisoners, to the Royal Army and around 7,500 to the Austro-Hungarians, was deplored by the Italian high command, which had underestimated the tactical innovations introduced by the Austrians, and instead held responsible an alleged moral weakness of the troops."
+  },
+  {
+   "lang": "en",
+   "id": 17,
+   "fact": "The Italian high command held the troops responsible for an alleged moral weakness in the Battle of Flondar.",
+   "quote": "The defeat, albeit tactically limited, which cost heavy losses, including around 10,000 prisoners, to the Royal Army and around 7,500 to the Austro-Hungarians, was deplored by the Italian high command, which had underestimated the tactical innovations introduced by the Austrians, and instead held responsible an alleged moral weakness of the troops."
+  },
+  {
+   "lang": "it",
+   "id": 13,
+   "fact": "The Regio Esercito suffered about 10000 prisoners at the Battle of Flondar.",
+   "quote": "La sconfitta, sia pur tatticamente limitata, che costò pesanti perdite, tra cui circa 10000 prigionieri al Regio Esercito e circa 7500 agli austro-ungarici, fu deplorata dagli alti comandi che sottovalutarono le novità tattiche introdotte dagli austriaci, e invece ritennero responsabile una presunta debolezza morale delle truppe."
+  },
+  {
+   "lang": "it",
+   "id": 14,
+   "fact": "The Austro-Hungarians suffered about 7500 losses of unspecified kind at the Battle of Flondar.",
+   "quote": "La sconfitta, sia pur tatticamente limitata, che costò pesanti perdite, tra cui circa 10000 prigionieri al Regio Esercito e circa 7500 agli austro-ungarici, fu deplorata dagli alti comandi che sottovalutarono le novità tattiche introdotte dagli austriaci, e invece ritennero responsabile una presunta debolezza morale delle truppe."
+  },
+  {
+   "lang": "it",
+   "id": 17,
+   "fact": "The Italian high commands held a presumed moral weakness of the troops responsible for the defeat at Flondar.",
+   "quote": "La sconfitta, sia pur tatticamente limitata, che costò pesanti perdite, tra cui circa 10000 prigionieri al Regio Esercito e circa 7500 agli austro-ungarici, fu deplorata dagli alti comandi che sottovalutarono le novità tattiche introdotte dagli austriaci, e invece ritennero responsabile una presunta debolezza morale delle truppe."
+  }
+ ],
+ "params": {
+  "k": 3,
+  "min_sim": 0.35,
+  "model": "anthropic/claude-haiku-5.5",
+  "judge_model": "anthropic/claude-haiku-5.5",
+  "judge_mode": "pairwise"
+ },
+ "qid": "Q3636435"
+}

@@ -1,0 +1,9772 @@
+{
+ "languages": {
+  "en": {
+   "title": "Agrippina the Elder",
+   "revid": 1382402497,
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382402497",
+   "lead_text": "Vipsania Agrippina the Elder (also, in Latin, Agrippina Germanici, \"Germanicus's Agrippina\"; 14 BC – AD 33) was a prominent member of the Julio-Claudian dynasty. She was the daughter of Marcus Vipsanius Agrippa (a close supporter of the first Roman emperor, Augustus) and Augustus' daughter, Julia the Elder. Her brothers Lucius and Gaius Caesar were the adoptive sons of Augustus, and were his heirs until their deaths in AD 2 and 4, respectively. Following their deaths, her second cousin Germanicus was made the adoptive son of Tiberius, Augustus' stepson, as part of the succession scheme in the adoptions of AD 4 (in which Tiberius was adopted by Augustus). As a result of the adoption, Agrippina was wed to Germanicus in order to bring him closer to the Julian family.\n\nAgrippina the Elder is known to have traveled with Germanicus throughout his career, taking her children wherever they went. In AD 14, Germanicus was deployed in Gaul as a governor and general, and, while there, the late Augustus sent her son Gaius to stay with her. Agrippina liked to dress him in a little soldiers' outfit for which Gaius earned the nickname \"Caligula\" (\"little soldier's boots\"). After three years in Gaul, they returned to Rome, and her husband was awarded a triumph on 26 May AD 17 to commemorate his victories. The following year, Germanicus was sent to govern over the eastern provinces. While Germanicus was active in his administration, the governor of Syria Gnaeus Calpurnius Piso began feuding with him. During the feud, her husband died of illness on 10 October AD 19.\n\nGermanicus was cremated in Antioch, and she transported his ashes to Rome where they were interred at the Mausoleum of Augustus. Agrippina was vocal in claims of her husband being murdered in order to promote Tiberius' son, Drusus Julius Caesar (\"Drusus the Younger\"), as heir. Following the model of her stepgrandmother Livia, she spent the time following Germanicus' death supporting the cause of her sons Nero and Drusus Caesar. This put her and her sons at odds with the powerful Praetorian prefect Lucius Aelius Sejanus, who began eliminating their supporters with accusations of treason and sexual misconduct in AD 26. Her family's rivalry with Sejanus would culminate with her and Nero's exile in AD 29. Nero was exiled to Pontia and she was exiled to the island of Pandateria, where she would remain until her death by starvation in AD 33.",
+   "sentences": [
+    "Vipsania Agrippina the Elder (also, in Latin, Agrippina Germanici, \"Germanicus's Agrippina\"; 14 BC – AD 33) was a prominent member of the Julio-Claudian dynasty.",
+    "She was the daughter of Marcus Vipsanius Agrippa (a close supporter of the first Roman emperor, Augustus) and Augustus' daughter, Julia the Elder.",
+    "Her brothers Lucius and Gaius Caesar were the adoptive sons of Augustus, and were his heirs until their deaths in AD 2 and 4, respectively.",
+    "Following their deaths, her second cousin Germanicus was made the adoptive son of Tiberius, Augustus' stepson, as part of the succession scheme in the adoptions of AD 4 (in which Tiberius was adopted by Augustus).",
+    "As a result of the adoption, Agrippina was wed to Germanicus in order to bring him closer to the Julian family.",
+    "Agrippina the Elder is known to have traveled with Germanicus throughout his career, taking her children wherever they went.",
+    "In AD 14, Germanicus was deployed in Gaul as a governor and general, and, while there, the late Augustus sent her son Gaius to stay with her.",
+    "Agrippina liked to dress him in a little soldiers' outfit for which Gaius earned the nickname \"Caligula\" (\"little soldier's boots\").",
+    "After three years in Gaul, they returned to Rome, and her husband was awarded a triumph on 26 May AD 17 to commemorate his victories.",
+    "The following year, Germanicus was sent to govern over the eastern provinces.",
+    "While Germanicus was active in his administration, the governor of Syria Gnaeus Calpurnius Piso began feuding with him.",
+    "During the feud, her husband died of illness on 10 October AD 19.",
+    "Germanicus was cremated in Antioch, and she transported his ashes to Rome where they were interred at the Mausoleum of Augustus.",
+    "Agrippina was vocal in claims of her husband being murdered in order to promote Tiberius' son, Drusus Julius Caesar (\"Drusus the Younger\"), as heir.",
+    "Following the model of her stepgrandmother Livia, she spent the time following Germanicus' death supporting the cause of her sons Nero and Drusus Caesar.",
+    "This put her and her sons at odds with the powerful Praetorian prefect Lucius Aelius Sejanus, who began eliminating their supporters with accusations of treason and sexual misconduct in AD 26. Her family's rivalry with Sejanus would culminate with her and Nero's exile in AD 29. Nero was exiled to Pontia and she was exiled to the island of Pandateria, where she would remain until her death by starvation in AD 33."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "Agrippina the Elder was born in 14 BC.",
+     "type": "date",
+     "hedged": false,
+     "quote": "Vipsania Agrippina the Elder (also, in Latin, Agrippina Germanici, \"Germanicus's Agrippina\"; 14 BC – AD 33) was a prominent member of the Julio-Claudian dynasty."
+    },
+    {
+     "id": 2,
+     "sent": [
+      1
+     ],
+     "fact": "Agrippina the Elder died in AD 33.",
+     "type": "date",
+     "hedged": false,
+     "quote": "Vipsania Agrippina the Elder (also, in Latin, Agrippina Germanici, \"Germanicus's Agrippina\"; 14 BC – AD 33) was a prominent member of the Julio-Claudian dynasty."
+    },
+    {
+     "id": 3,
+     "sent": [
+      1
+     ],
+     "fact": "Agrippina the Elder was a prominent member of the Julio-Claudian dynasty.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Vipsania Agrippina the Elder (also, in Latin, Agrippina Germanici, \"Germanicus's Agrippina\"; 14 BC – AD 33) was a prominent member of the Julio-Claudian dynasty."
+    },
+    {
+     "id": 4,
+     "sent": [
+      2
+     ],
+     "fact": "Agrippina the Elder was the daughter of Marcus Vipsanius Agrippa.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "She was the daughter of Marcus Vipsanius Agrippa (a close supporter of the first Roman emperor, Augustus) and Augustus' daughter, Julia the Elder."
+    },
+    {
+     "id": 5,
+     "sent": [
+      2
+     ],
+     "fact": "Agrippina the Elder was the daughter of Julia the Elder.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "She was the daughter of Marcus Vipsanius Agrippa (a close supporter of the first Roman emperor, Augustus) and Augustus' daughter, Julia the Elder."
+    },
+    {
+     "id": 6,
+     "sent": [
+      2
+     ],
+     "fact": "Julia the Elder was the daughter of the first Roman emperor, Augustus.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "She was the daughter of Marcus Vipsanius Agrippa (a close supporter of the first Roman emperor, Augustus) and Augustus' daughter, Julia the Elder."
+    },
+    {
+     "id": 7,
+     "sent": [
+      3
+     ],
+     "fact": "Lucius and Gaius Caesar were brothers of Agrippina the Elder.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Her brothers Lucius and Gaius Caesar were the adoptive sons of Augustus, and were his heirs until their deaths in AD 2 and 4, respectively."
+    },
+    {
+     "id": 8,
+     "sent": [
+      3
+     ],
+     "fact": "Lucius and Gaius Caesar were the adoptive sons of Augustus.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Her brothers Lucius and Gaius Caesar were the adoptive sons of Augustus, and were his heirs until their deaths in AD 2 and 4, respectively."
+    },
+    {
+     "id": 9,
+     "sent": [
+      3
+     ],
+     "fact": "Lucius and Gaius Caesar were the heirs of Augustus until their deaths.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Her brothers Lucius and Gaius Caesar were the adoptive sons of Augustus, and were his heirs until their deaths in AD 2 and 4, respectively."
+    },
+    {
+     "id": 10,
+     "sent": [
+      3
+     ],
+     "fact": "Lucius Caesar died in AD 2.",
+     "type": "date",
+     "hedged": false,
+     "quote": "Her brothers Lucius and Gaius Caesar were the adoptive sons of Augustus, and were his heirs until their deaths in AD 2 and 4, respectively."
+    },
+    {
+     "id": 11,
+     "sent": [
+      3
+     ],
+     "fact": "Gaius Caesar died in AD 4.",
+     "type": "date",
+     "hedged": false,
+     "quote": "Her brothers Lucius and Gaius Caesar were the adoptive sons of Augustus, and were his heirs until their deaths in AD 2 and 4, respectively."
+    },
+    {
+     "id": 12,
+     "sent": [
+      4
+     ],
+     "fact": "Germanicus was a second cousin of Agrippina the Elder.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Following their deaths, her second cousin Germanicus was made the adoptive son of Tiberius, Augustus' stepson, as part of the succession scheme in the adoptions of AD 4 (in which Tiberius was adopted by Augustus)."
+    },
+    {
+     "id": 13,
+     "sent": [
+      4
+     ],
+     "fact": "Following the deaths of Lucius and Gaius Caesar, Germanicus was made the adoptive son of Tiberius.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Following their deaths, her second cousin Germanicus was made the adoptive son of Tiberius, Augustus' stepson, as part of the succession scheme in the adoptions of AD 4 (in which Tiberius was adopted by Augustus)."
+    },
+    {
+     "id": 14,
+     "sent": [
+      4
+     ],
+     "fact": "Tiberius was the stepson of Augustus.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Following their deaths, her second cousin Germanicus was made the adoptive son of Tiberius, Augustus' stepson, as part of the succession scheme in the adoptions of AD 4 (in which Tiberius was adopted by Augustus)."
+    },
+    {
+     "id": 15,
+     "sent": [
+      4
+     ],
+     "fact": "The adoption of Germanicus by Tiberius was part of a succession scheme involving the adoptions of AD 4.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Following their deaths, her second cousin Germanicus was made the adoptive son of Tiberius, Augustus' stepson, as part of the succession scheme in the adoptions of AD 4 (in which Tiberius was adopted by Augustus)."
+    },
+    {
+     "id": 16,
+     "sent": [
+      4
+     ],
+     "fact": "In AD 4, Tiberius was adopted by Augustus.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Following their deaths, her second cousin Germanicus was made the adoptive son of Tiberius, Augustus' stepson, as part of the succession scheme in the adoptions of AD 4 (in which Tiberius was adopted by Augustus)."
+    },
+    {
+     "id": 17,
+     "sent": [
+      5
+     ],
+     "fact": "Agrippina the Elder was wed to Germanicus as a result of his adoption, in order to bring him closer to the Julian family.",
+     "type": "event",
+     "hedged": false,
+     "quote": "As a result of the adoption, Agrippina was wed to Germanicus in order to bring him closer to the Julian family."
+    },
+    {
+     "id": 18,
+     "sent": [
+      6
+     ],
+     "fact": "Agrippina the Elder travelled with Germanicus throughout his career.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Agrippina the Elder is known to have traveled with Germanicus throughout his career, taking her children wherever they went."
+    },
+    {
+     "id": 19,
+     "sent": [
+      6
+     ],
+     "fact": "Agrippina the Elder took her children wherever she and Germanicus went.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Agrippina the Elder is known to have traveled with Germanicus throughout his career, taking her children wherever they went."
+    },
+    {
+     "id": 20,
+     "sent": [
+      7
+     ],
+     "fact": "In AD 14, Germanicus was deployed in Gaul as a governor and general.",
+     "type": "event",
+     "hedged": false,
+     "quote": "In AD 14, Germanicus was deployed in Gaul as a governor and general, and, while there, the late Augustus sent her son Gaius to stay with her."
+    },
+    {
+     "id": 21,
+     "sent": [
+      7
+     ],
+     "fact": "While Germanicus was in Gaul, Augustus sent Gaius to stay with Agrippina the Elder.",
+     "type": "event",
+     "hedged": false,
+     "quote": "In AD 14, Germanicus was deployed in Gaul as a governor and general, and, while there, the late Augustus sent her son Gaius to stay with her."
+    },
+    {
+     "id": 22,
+     "sent": [
+      8
+     ],
+     "fact": "Agrippina the Elder dressed her son Gaius in a little soldier's outfit.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Agrippina liked to dress him in a little soldiers' outfit for which Gaius earned the nickname \"Caligula\" (\"little soldier's boots\")."
+    },
+    {
+     "id": 23,
+     "sent": [
+      8
+     ],
+     "fact": "Gaius earned the nickname \"Caligula\" (\"little soldier's boots\").",
+     "type": "name",
+     "hedged": false,
+     "quote": "Agrippina liked to dress him in a little soldiers' outfit for which Gaius earned the nickname \"Caligula\" (\"little soldier's boots\")."
+    },
+    {
+     "id": 24,
+     "sent": [
+      9
+     ],
+     "fact": "Agrippina the Elder and Germanicus spent three years in Gaul before returning to Rome.",
+     "type": "event",
+     "hedged": false,
+     "quote": "After three years in Gaul, they returned to Rome, and her husband was awarded a triumph on 26 May AD 17 to commemorate his victories."
+    },
+    {
+     "id": 25,
+     "sent": [
+      9
+     ],
+     "fact": "Germanicus was awarded a triumph on 26 May AD 17 to commemorate his victories.",
+     "type": "event",
+     "hedged": false,
+     "quote": "After three years in Gaul, they returned to Rome, and her husband was awarded a triumph on 26 May AD 17 to commemorate his victories."
+    },
+    {
+     "id": 26,
+     "sent": [
+      10
+     ],
+     "fact": "The year after the triumph, Germanicus was sent to govern the eastern provinces.",
+     "type": "event",
+     "hedged": false,
+     "quote": "The following year, Germanicus was sent to govern over the eastern provinces."
+    },
+    {
+     "id": 27,
+     "sent": [
+      11
+     ],
+     "fact": "Gnaeus Calpurnius Piso was governor of Syria.",
+     "type": "role",
+     "hedged": false,
+     "quote": "While Germanicus was active in his administration, the governor of Syria Gnaeus Calpurnius Piso began feuding with him."
+    },
+    {
+     "id": 28,
+     "sent": [
+      11
+     ],
+     "fact": "While Germanicus was active in his administration, Gnaeus Calpurnius Piso began feuding with Germanicus.",
+     "type": "event",
+     "hedged": false,
+     "quote": "While Germanicus was active in his administration, the governor of Syria Gnaeus Calpurnius Piso began feuding with him."
+    },
+    {
+     "id": 29,
+     "sent": [
+      12
+     ],
+     "fact": "Germanicus died of illness on 10 October AD 19.",
+     "type": "date",
+     "hedged": false,
+     "quote": "During the feud, her husband died of illness on 10 October AD 19."
+    },
+    {
+     "id": 30,
+     "sent": [
+      13
+     ],
+     "fact": "Germanicus was cremated in Antioch.",
+     "type": "place",
+     "hedged": false,
+     "quote": "Germanicus was cremated in Antioch, and she transported his ashes to Rome where they were interred at the Mausoleum of Augustus."
+    },
+    {
+     "id": 31,
+     "sent": [
+      13
+     ],
+     "fact": "Agrippina the Elder transported the ashes of Germanicus to Rome.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Germanicus was cremated in Antioch, and she transported his ashes to Rome where they were interred at the Mausoleum of Augustus."
+    },
+    {
+     "id": 32,
+     "sent": [
+      13
+     ],
+     "fact": "The ashes of Germanicus were interred at the Mausoleum of Augustus.",
+     "type": "place",
+     "hedged": false,
+     "quote": "Germanicus was cremated in Antioch, and she transported his ashes to Rome where they were interred at the Mausoleum of Augustus."
+    },
+    {
+     "id": 33,
+     "sent": [
+      14
+     ],
+     "fact": "Agrippina the Elder was vocal in claims that Germanicus was murdered.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Agrippina was vocal in claims of her husband being murdered in order to promote Tiberius' son, Drusus Julius Caesar (\"Drusus the Younger\"), as heir."
+    },
+    {
+     "id": 34,
+     "sent": [
+      14
+     ],
+     "fact": "Agrippina the Elder's claims that Germanicus was murdered were intended to promote Drusus Julius Caesar as heir.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Agrippina was vocal in claims of her husband being murdered in order to promote Tiberius' son, Drusus Julius Caesar (\"Drusus the Younger\"), as heir."
+    },
+    {
+     "id": 35,
+     "sent": [
+      14
+     ],
+     "fact": "Drusus Julius Caesar was the son of Tiberius.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Agrippina was vocal in claims of her husband being murdered in order to promote Tiberius' son, Drusus Julius Caesar (\"Drusus the Younger\"), as heir."
+    },
+    {
+     "id": 36,
+     "sent": [
+      15
+     ],
+     "fact": "Livia was the stepgrandmother of Agrippina the Elder.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Following the model of her stepgrandmother Livia, she spent the time following Germanicus' death supporting the cause of her sons Nero and Drusus Caesar."
+    },
+    {
+     "id": 37,
+     "sent": [
+      15
+     ],
+     "fact": "After Germanicus's death, Agrippina the Elder supported the cause of her sons Nero and Drusus Caesar.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Following the model of her stepgrandmother Livia, she spent the time following Germanicus' death supporting the cause of her sons Nero and Drusus Caesar."
+    },
+    {
+     "id": 38,
+     "sent": [
+      16
+     ],
+     "fact": "Lucius Aelius Sejanus was the Praetorian prefect.",
+     "type": "role",
+     "hedged": false,
+     "quote": "This put her and her sons at odds with the powerful Praetorian prefect Lucius Aelius Sejanus, who began eliminating their supporters with accusations of treason and sexual misconduct in AD 26. Her family's rivalry with Sejanus would culminate with her and Nero's exile in AD 29. Nero was exiled to Pontia and she was exiled to the island of Pandateria, where she would remain until her death by starvation in AD 33."
+    },
+    {
+     "id": 39,
+     "sent": [
+      16
+     ],
+     "fact": "Agrippina the Elder and her sons were at odds with Sejanus.",
+     "type": "event",
+     "hedged": false,
+     "quote": "This put her and her sons at odds with the powerful Praetorian prefect Lucius Aelius Sejanus, who began eliminating their supporters with accusations of treason and sexual misconduct in AD 26. Her family's rivalry with Sejanus would culminate with her and Nero's exile in AD 29. Nero was exiled to Pontia and she was exiled to the island of Pandateria, where she would remain until her death by starvation in AD 33."
+    },
+    {
+     "id": 40,
+     "sent": [
+      16
+     ],
+     "fact": "Beginning in AD 26, Sejanus eliminated supporters of Agrippina the Elder's family with accusations of treason and sexual misconduct.",
+     "type": "event",
+     "hedged": false,
+     "quote": "This put her and her sons at odds with the powerful Praetorian prefect Lucius Aelius Sejanus, who began eliminating their supporters with accusations of treason and sexual misconduct in AD 26. Her family's rivalry with Sejanus would culminate with her and Nero's exile in AD 29. Nero was exiled to Pontia and she was exiled to the island of Pandateria, where she would remain until her death by starvation in AD 33."
+    },
+    {
+     "id": 41,
+     "sent": [
+      16
+     ],
+     "fact": "Agrippina the Elder and Nero were exiled in AD 29, culminating the family's rivalry with Sejanus.",
+     "type": "event",
+     "hedged": false,
+     "quote": "This put her and her sons at odds with the powerful Praetorian prefect Lucius Aelius Sejanus, who began eliminating their supporters with accusations of treason and sexual misconduct in AD 26. Her family's rivalry with Sejanus would culminate with her and Nero's exile in AD 29. Nero was exiled to Pontia and she was exiled to the island of Pandateria, where she would remain until her death by starvation in AD 33."
+    },
+    {
+     "id": 42,
+     "sent": [
+      16
+     ],
+     "fact": "Nero was exiled to Pontia.",
+     "type": "place",
+     "hedged": false,
+     "quote": "This put her and her sons at odds with the powerful Praetorian prefect Lucius Aelius Sejanus, who began eliminating their supporters with accusations of treason and sexual misconduct in AD 26. Her family's rivalry with Sejanus would culminate with her and Nero's exile in AD 29. Nero was exiled to Pontia and she was exiled to the island of Pandateria, where she would remain until her death by starvation in AD 33."
+    },
+    {
+     "id": 43,
+     "sent": [
+      16
+     ],
+     "fact": "Agrippina the Elder was exiled to the island of Pandateria.",
+     "type": "place",
+     "hedged": false,
+     "quote": "This put her and her sons at odds with the powerful Praetorian prefect Lucius Aelius Sejanus, who began eliminating their supporters with accusations of treason and sexual misconduct in AD 26. Her family's rivalry with Sejanus would culminate with her and Nero's exile in AD 29. Nero was exiled to Pontia and she was exiled to the island of Pandateria, where she would remain until her death by starvation in AD 33."
+    },
+    {
+     "id": 44,
+     "sent": [
+      16
+     ],
+     "fact": "Agrippina the Elder died of starvation on Pandateria in AD 33.",
+     "type": "event",
+     "hedged": false,
+     "quote": "This put her and her sons at odds with the powerful Praetorian prefect Lucius Aelius Sejanus, who began eliminating their supporters with accusations of treason and sexual misconduct in AD 26. Her family's rivalry with Sejanus would culminate with her and Nero's exile in AD 29. Nero was exiled to Pontia and she was exiled to the island of Pandateria, where she would remain until her death by starvation in AD 33."
+    }
+   ]
+  },
+  "it": {
+   "title": "Agrippina maggiore",
+   "revid": 152893396,
+   "url": "https://it.wikipedia.org/w/index.php?oldid=152893396",
+   "lead_text": "Vipsania Agrippina (23 ottobre 14 a.C. – Pandataria, 18 ottobre 33) è stata una nobildonna romana.\n\nFiglia di Giulia maggiore, a sua volta figlia del primo imperatore romano Augusto, e del generale Marco Vipsanio Agrippa, Agrippina maggiore andò in sposa all'età di circa vent'anni a Germanico Giulio Cesare, figlio adottivo del futuro imperatore Tiberio, a sua volta figlio adottivo ed erede di Augusto. Di nobili natali, fu anche una moglie e madre molto attiva: seguì il marito nelle sue campagne militari in Germania Magna e in Siria, dandogli nove figli, sei dei quali sopravvissero fino all'età adulta. Tra questi figli, celebri sono il futuro imperatore Caligola e Agrippina minore, moglie dell'imperatore Claudio e madre dell'imperatore Nerone. Dopo essere stata una delle donne più importanti dell'impero, cadde in disgrazia in seguito alla prematura morte del marito, avvenuta nel 19. Agrippina finì per inimicarsi il suocero Tiberio e il suo prefetto del pretorio Seiano e, a causa delle trame di quest'ultimo, fu esiliata a Ventotene, dove morì all'età di circa quarantasette anni.",
+   "sentences": [
+    "Vipsania Agrippina (23 ottobre 14 a.C. – Pandataria, 18 ottobre 33) è stata una nobildonna romana.",
+    "Figlia di Giulia maggiore, a sua volta figlia del primo imperatore romano Augusto, e del generale Marco Vipsanio Agrippa, Agrippina maggiore andò in sposa all'età di circa vent'anni a Germanico Giulio Cesare, figlio adottivo del futuro imperatore Tiberio, a sua volta figlio adottivo ed erede di Augusto.",
+    "Di nobili natali, fu anche una moglie e madre molto attiva: seguì il marito nelle sue campagne militari in Germania Magna e in Siria, dandogli nove figli, sei dei quali sopravvissero fino all'età adulta.",
+    "Tra questi figli, celebri sono il futuro imperatore Caligola e Agrippina minore, moglie dell'imperatore Claudio e madre dell'imperatore Nerone.",
+    "Dopo essere stata una delle donne più importanti dell'impero, cadde in disgrazia in seguito alla prematura morte del marito, avvenuta nel 19. Agrippina finì per inimicarsi il suocero Tiberio e il suo prefetto del pretorio Seiano e, a causa delle trame di quest'ultimo, fu esiliata a Ventotene, dove morì all'età di circa quarantasette anni."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina was born on 23 October 14 BC.",
+     "type": "date",
+     "hedged": false,
+     "quote": "Vipsania Agrippina (23 ottobre 14 a.C. – Pandataria, 18 ottobre 33) è stata una nobildonna romana."
+    },
+    {
+     "id": 2,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina died on 18 October 33.",
+     "type": "date",
+     "hedged": false,
+     "quote": "Vipsania Agrippina (23 ottobre 14 a.C. – Pandataria, 18 ottobre 33) è stata una nobildonna romana."
+    },
+    {
+     "id": 3,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina died at Pandataria.",
+     "type": "place",
+     "hedged": false,
+     "quote": "Vipsania Agrippina (23 ottobre 14 a.C. – Pandataria, 18 ottobre 33) è stata una nobildonna romana."
+    },
+    {
+     "id": 4,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina was a Roman noblewoman.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Vipsania Agrippina (23 ottobre 14 a.C. – Pandataria, 18 ottobre 33) è stata una nobildonna romana."
+    },
+    {
+     "id": 5,
+     "sent": [
+      2
+     ],
+     "fact": "Vipsania Agrippina was the daughter of Julia the Elder.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Figlia di Giulia maggiore, a sua volta figlia del primo imperatore romano Augusto, e del generale Marco Vipsanio Agrippa, Agrippina maggiore andò in sposa all'età di circa vent'anni a Germanico Giulio Cesare, figlio adottivo del futuro imperatore Tiberio, a sua volta figlio adottivo ed erede di Augusto."
+    },
+    {
+     "id": 6,
+     "sent": [
+      2
+     ],
+     "fact": "Julia the Elder was the daughter of the first Roman emperor, Augustus.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Figlia di Giulia maggiore, a sua volta figlia del primo imperatore romano Augusto, e del generale Marco Vipsanio Agrippa, Agrippina maggiore andò in sposa all'età di circa vent'anni a Germanico Giulio Cesare, figlio adottivo del futuro imperatore Tiberio, a sua volta figlio adottivo ed erede di Augusto."
+    },
+    {
+     "id": 7,
+     "sent": [
+      2
+     ],
+     "fact": "Vipsania Agrippina's father was the general Marcus Vipsanius Agrippa.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Figlia di Giulia maggiore, a sua volta figlia del primo imperatore romano Augusto, e del generale Marco Vipsanio Agrippa, Agrippina maggiore andò in sposa all'età di circa vent'anni a Germanico Giulio Cesare, figlio adottivo del futuro imperatore Tiberio, a sua volta figlio adottivo ed erede di Augusto."
+    },
+    {
+     "id": 8,
+     "sent": [
+      2
+     ],
+     "fact": "Vipsania Agrippina married Germanicus Julius Caesar at about twenty years of age.",
+     "type": "event",
+     "hedged": true,
+     "quote": "Figlia di Giulia maggiore, a sua volta figlia del primo imperatore romano Augusto, e del generale Marco Vipsanio Agrippa, Agrippina maggiore andò in sposa all'età di circa vent'anni a Germanico Giulio Cesare, figlio adottivo del futuro imperatore Tiberio, a sua volta figlio adottivo ed erede di Augusto."
+    },
+    {
+     "id": 9,
+     "sent": [
+      2
+     ],
+     "fact": "Germanicus Julius Caesar was the adoptive son of the future emperor Tiberius.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Figlia di Giulia maggiore, a sua volta figlia del primo imperatore romano Augusto, e del generale Marco Vipsanio Agrippa, Agrippina maggiore andò in sposa all'età di circa vent'anni a Germanico Giulio Cesare, figlio adottivo del futuro imperatore Tiberio, a sua volta figlio adottivo ed erede di Augusto."
+    },
+    {
+     "id": 10,
+     "sent": [
+      2
+     ],
+     "fact": "Tiberius was the adoptive son and heir of Augustus.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Figlia di Giulia maggiore, a sua volta figlia del primo imperatore romano Augusto, e del generale Marco Vipsanio Agrippa, Agrippina maggiore andò in sposa all'età di circa vent'anni a Germanico Giulio Cesare, figlio adottivo del futuro imperatore Tiberio, a sua volta figlio adottivo ed erede di Augusto."
+    },
+    {
+     "id": 11,
+     "sent": [
+      3
+     ],
+     "fact": "Vipsania Agrippina was of noble birth.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Di nobili natali, fu anche una moglie e madre molto attiva: seguì il marito nelle sue campagne militari in Germania Magna e in Siria, dandogli nove figli, sei dei quali sopravvissero fino all'età adulta."
+    },
+    {
+     "id": 12,
+     "sent": [
+      3
+     ],
+     "fact": "Vipsania Agrippina followed her husband Germanicus on his military campaigns in Germania Magna.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Di nobili natali, fu anche una moglie e madre molto attiva: seguì il marito nelle sue campagne militari in Germania Magna e in Siria, dandogli nove figli, sei dei quali sopravvissero fino all'età adulta."
+    },
+    {
+     "id": 13,
+     "sent": [
+      3
+     ],
+     "fact": "Vipsania Agrippina followed her husband Germanicus on his military campaigns in Syria.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Di nobili natali, fu anche una moglie e madre molto attiva: seguì il marito nelle sue campagne militari in Germania Magna e in Siria, dandogli nove figli, sei dei quali sopravvissero fino all'età adulta."
+    },
+    {
+     "id": 14,
+     "sent": [
+      3
+     ],
+     "fact": "Vipsania Agrippina gave birth to nine children.",
+     "type": "number",
+     "hedged": false,
+     "quote": "Di nobili natali, fu anche una moglie e madre molto attiva: seguì il marito nelle sue campagne militari in Germania Magna e in Siria, dandogli nove figli, sei dei quali sopravvissero fino all'età adulta."
+    },
+    {
+     "id": 15,
+     "sent": [
+      3
+     ],
+     "fact": "Six of Vipsania Agrippina's nine children survived to adulthood.",
+     "type": "number",
+     "hedged": false,
+     "quote": "Di nobili natali, fu anche una moglie e madre molto attiva: seguì il marito nelle sue campagne militari in Germania Magna e in Siria, dandogli nove figli, sei dei quali sopravvissero fino all'età adulta."
+    },
+    {
+     "id": 16,
+     "sent": [
+      4
+     ],
+     "fact": "Caligula, the future emperor, was a son of Vipsania Agrippina.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Tra questi figli, celebri sono il futuro imperatore Caligola e Agrippina minore, moglie dell'imperatore Claudio e madre dell'imperatore Nerone."
+    },
+    {
+     "id": 17,
+     "sent": [
+      4
+     ],
+     "fact": "Agrippina the Younger was a daughter of Vipsania Agrippina.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Tra questi figli, celebri sono il futuro imperatore Caligola e Agrippina minore, moglie dell'imperatore Claudio e madre dell'imperatore Nerone."
+    },
+    {
+     "id": 18,
+     "sent": [
+      4
+     ],
+     "fact": "Agrippina the Younger was the wife of the emperor Claudius.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Tra questi figli, celebri sono il futuro imperatore Caligola e Agrippina minore, moglie dell'imperatore Claudio e madre dell'imperatore Nerone."
+    },
+    {
+     "id": 19,
+     "sent": [
+      4
+     ],
+     "fact": "Agrippina the Younger was the mother of the emperor Nero.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Tra questi figli, celebri sono il futuro imperatore Caligola e Agrippina minore, moglie dell'imperatore Claudio e madre dell'imperatore Nerone."
+    },
+    {
+     "id": 20,
+     "sent": [
+      5
+     ],
+     "fact": "Vipsania Agrippina was one of the most important women of the Roman Empire.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Dopo essere stata una delle donne più importanti dell'impero, cadde in disgrazia in seguito alla prematura morte del marito, avvenuta nel 19. Agrippina finì per inimicarsi il suocero Tiberio e il suo prefetto del pretorio Seiano e, a causa delle trame di quest'ultimo, fu esiliata a Ventotene, dove morì all'età di circa quarantasette anni."
+    },
+    {
+     "id": 21,
+     "sent": [
+      5
+     ],
+     "fact": "Vipsania Agrippina's husband Germanicus died prematurely in 19.",
+     "type": "date",
+     "hedged": false,
+     "quote": "Dopo essere stata una delle donne più importanti dell'impero, cadde in disgrazia in seguito alla prematura morte del marito, avvenuta nel 19. Agrippina finì per inimicarsi il suocero Tiberio e il suo prefetto del pretorio Seiano e, a causa delle trame di quest'ultimo, fu esiliata a Ventotene, dove morì all'età di circa quarantasette anni."
+    },
+    {
+     "id": 22,
+     "sent": [
+      5
+     ],
+     "fact": "After her husband's death, Vipsania Agrippina fell out of favor.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Dopo essere stata una delle donne più importanti dell'impero, cadde in disgrazia in seguito alla prematura morte del marito, avvenuta nel 19. Agrippina finì per inimicarsi il suocero Tiberio e il suo prefetto del pretorio Seiano e, a causa delle trame di quest'ultimo, fu esiliata a Ventotene, dove morì all'età di circa quarantasette anni."
+    },
+    {
+     "id": 23,
+     "sent": [
+      5
+     ],
+     "fact": "Vipsania Agrippina became an enemy of Tiberius.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Dopo essere stata una delle donne più importanti dell'impero, cadde in disgrazia in seguito alla prematura morte del marito, avvenuta nel 19. Agrippina finì per inimicarsi il suocero Tiberio e il suo prefetto del pretorio Seiano e, a causa delle trame di quest'ultimo, fu esiliata a Ventotene, dove morì all'età di circa quarantasette anni."
+    },
+    {
+     "id": 24,
+     "sent": [
+      5
+     ],
+     "fact": "Vipsania Agrippina became an enemy of Sejanus, the praetorian prefect.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Dopo essere stata una delle donne più importanti dell'impero, cadde in disgrazia in seguito alla prematura morte del marito, avvenuta nel 19. Agrippina finì per inimicarsi il suocero Tiberio e il suo prefetto del pretorio Seiano e, a causa delle trame di quest'ultimo, fu esiliata a Ventotene, dove morì all'età di circa quarantasette anni."
+    },
+    {
+     "id": 25,
+     "sent": [
+      5
+     ],
+     "fact": "Vipsania Agrippina was exiled to Ventotene because of the plots of Sejanus.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Dopo essere stata una delle donne più importanti dell'impero, cadde in disgrazia in seguito alla prematura morte del marito, avvenuta nel 19. Agrippina finì per inimicarsi il suocero Tiberio e il suo prefetto del pretorio Seiano e, a causa delle trame di quest'ultimo, fu esiliata a Ventotene, dove morì all'età di circa quarantasette anni."
+    },
+    {
+     "id": 26,
+     "sent": [
+      5
+     ],
+     "fact": "Vipsania Agrippina died in Ventotene.",
+     "type": "place",
+     "hedged": false,
+     "quote": "Dopo essere stata una delle donne più importanti dell'impero, cadde in disgrazia in seguito alla prematura morte del marito, avvenuta nel 19. Agrippina finì per inimicarsi il suocero Tiberio e il suo prefetto del pretorio Seiano e, a causa delle trame di quest'ultimo, fu esiliata a Ventotene, dove morì all'età di circa quarantasette anni."
+    },
+    {
+     "id": 27,
+     "sent": [
+      5
+     ],
+     "fact": "Vipsania Agrippina died at about forty-seven years of age.",
+     "type": "number",
+     "hedged": true,
+     "quote": "Dopo essere stata una delle donne più importanti dell'impero, cadde in disgrazia in seguito alla prematura morte del marito, avvenuta nel 19. Agrippina finì per inimicarsi il suocero Tiberio e il suo prefetto del pretorio Seiano e, a causa delle trame di quest'ultimo, fu esiliata a Ventotene, dove morì all'età di circa quarantasette anni."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Agrippine l'Aînée",
+   "revid": 239718467,
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=239718467",
+   "lead_text": "Agrippine l'Aînée (en latin Agrippina maior, AGRIPPINA•GERMANICI), née le 23 octobre 14 av. J.-C. à Athènes et morte le 18 octobre 33 ap. J.-C. à Pandataria, était une membre éminente de la dynastie julio-claudienne.\n\nElle est la petite-fille d'Auguste, la mère de Caligula et la grand-mère de Néron. Elle épouse son cousin Germanicus et voyage avec lui tout au long de sa carrière militaire. A la mort de celui-ci, elle affirme qu'il a été assassiné afin de l'écarter de la ligne de succession de l'Empire, ce qui lui attire les foudres du préfet du prétoire Séjan et de l'empereur Tibère, qui la fait exiler.",
+   "sentences": [
+    "Agrippine l'Aînée (en latin Agrippina maior, AGRIPPINA•GERMANICI), née le 23 octobre 14 av. J.-C. à Athènes et morte le 18 octobre 33 ap. J.-C. à Pandataria, était une membre éminente de la dynastie julio-claudienne.",
+    "Elle est la petite-fille d'Auguste, la mère de Caligula et la grand-mère de Néron.",
+    "Elle épouse son cousin Germanicus et voyage avec lui tout au long de sa carrière militaire.",
+    "A la mort de celui-ci, elle affirme qu'il a été assassiné afin de l'écarter de la ligne de succession de l'Empire, ce qui lui attire les foudres du préfet du prétoire Séjan et de l'empereur Tibère, qui la fait exiler."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "Agrippina the Elder was born on 23 October 14 BC in Athens.",
+     "type": "date",
+     "hedged": false,
+     "quote": "Agrippine l'Aînée (en latin Agrippina maior, AGRIPPINA•GERMANICI), née le 23 octobre 14 av. J.-C. à Athènes et morte le 18 octobre 33 ap. J.-C. à Pandataria, était une membre éminente de la dynastie julio-claudienne."
+    },
+    {
+     "id": 2,
+     "sent": [
+      1
+     ],
+     "fact": "Agrippina the Elder died on 18 October 33 AD at Pandataria.",
+     "type": "date",
+     "hedged": false,
+     "quote": "Agrippine l'Aînée (en latin Agrippina maior, AGRIPPINA•GERMANICI), née le 23 octobre 14 av. J.-C. à Athènes et morte le 18 octobre 33 ap. J.-C. à Pandataria, était une membre éminente de la dynastie julio-claudienne."
+    },
+    {
+     "id": 3,
+     "sent": [
+      1
+     ],
+     "fact": "Agrippina the Elder was a prominent member of the Julio-Claudian dynasty.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Agrippine l'Aînée (en latin Agrippina maior, AGRIPPINA•GERMANICI), née le 23 octobre 14 av. J.-C. à Athènes et morte le 18 octobre 33 ap. J.-C. à Pandataria, était une membre éminente de la dynastie julio-claudienne."
+    },
+    {
+     "id": 4,
+     "sent": [
+      1
+     ],
+     "fact": "The Latin form of Agrippina the Elder's name is given as Agrippina maior.",
+     "type": "name",
+     "hedged": false,
+     "quote": "Agrippine l'Aînée (en latin Agrippina maior, AGRIPPINA•GERMANICI), née le 23 octobre 14 av. J.-C. à Athènes et morte le 18 octobre 33 ap. J.-C. à Pandataria, était une membre éminente de la dynastie julio-claudienne."
+    },
+    {
+     "id": 5,
+     "sent": [
+      2
+     ],
+     "fact": "Agrippina the Elder was a granddaughter of Augustus.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Elle est la petite-fille d'Auguste, la mère de Caligula et la grand-mère de Néron."
+    },
+    {
+     "id": 6,
+     "sent": [
+      2
+     ],
+     "fact": "Agrippina the Elder was the mother of Caligula.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Elle est la petite-fille d'Auguste, la mère de Caligula et la grand-mère de Néron."
+    },
+    {
+     "id": 7,
+     "sent": [
+      2
+     ],
+     "fact": "Agrippina the Elder was the grandmother of Nero.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Elle est la petite-fille d'Auguste, la mère de Caligula et la grand-mère de Néron."
+    },
+    {
+     "id": 8,
+     "sent": [
+      3
+     ],
+     "fact": "Agrippina the Elder married her cousin Germanicus.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Elle épouse son cousin Germanicus et voyage avec lui tout au long de sa carrière militaire."
+    },
+    {
+     "id": 9,
+     "sent": [
+      3
+     ],
+     "fact": "Agrippina the Elder travelled with Germanicus throughout his military career.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Elle épouse son cousin Germanicus et voyage avec lui tout au long de sa carrière militaire."
+    },
+    {
+     "id": 10,
+     "sent": [
+      4
+     ],
+     "fact": "After Germanicus's death, Agrippina the Elder claimed that he had been assassinated in order to remove him from the line of succession to the Empire.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "A la mort de celui-ci, elle affirme qu'il a été assassiné afin de l'écarter de la ligne de succession de l'Empire, ce qui lui attire les foudres du préfet du prétoire Séjan et de l'empereur Tibère, qui la fait exiler."
+    },
+    {
+     "id": 11,
+     "sent": [
+      4
+     ],
+     "fact": "Agrippina the Elder's claim about Germanicus's assassination earned her the anger of the praetorian prefect Sejanus.",
+     "type": "event",
+     "hedged": false,
+     "quote": "A la mort de celui-ci, elle affirme qu'il a été assassiné afin de l'écarter de la ligne de succession de l'Empire, ce qui lui attire les foudres du préfet du prétoire Séjan et de l'empereur Tibère, qui la fait exiler."
+    },
+    {
+     "id": 12,
+     "sent": [
+      4
+     ],
+     "fact": "Agrippina the Elder's claim about Germanicus's assassination earned her the anger of Emperor Tiberius.",
+     "type": "event",
+     "hedged": false,
+     "quote": "A la mort de celui-ci, elle affirme qu'il a été assassiné afin de l'écarter de la ligne de succession de l'Empire, ce qui lui attire les foudres du préfet du prétoire Séjan et de l'empereur Tibère, qui la fait exiler."
+    },
+    {
+     "id": 13,
+     "sent": [
+      4
+     ],
+     "fact": "Emperor Tiberius had Agrippina the Elder exiled.",
+     "type": "event",
+     "hedged": false,
+     "quote": "A la mort de celui-ci, elle affirme qu'il a été assassiné afin de l'écarter de la ligne de succession de l'Empire, ce qui lui attire les foudres du préfet du prétoire Séjan et de l'empereur Tibère, qui la fait exiler."
+    }
+   ]
+  },
+  "de": {
+   "title": "Agrippina die Ältere",
+   "revid": 269996821,
+   "url": "https://de.wikipedia.org/w/index.php?oldid=269996821",
+   "lead_text": "Vipsania Agrippina (* 14 v. Chr.; † 18. Oktober 33 n. Chr. auf Pandateria), oft kurz Agrippina maior (Agrippina die Ältere) genannt, war eine Angehörige der julisch-claudischen Dynastie und Mutter des römischen Kaisers Caligula.",
+   "sentences": [
+    "Vipsania Agrippina (* 14 v.",
+    "Chr.; † 18. Oktober 33 n. Chr. auf Pandateria), oft kurz Agrippina maior (Agrippina die Ältere) genannt, war eine Angehörige der julisch-claudischen Dynastie und Mutter des römischen Kaisers Caligula."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina was born in 14 BC.",
+     "type": "date",
+     "hedged": false,
+     "quote": "Vipsania Agrippina (* 14 v."
+    },
+    {
+     "id": 2,
+     "sent": [
+      2
+     ],
+     "fact": "Vipsania Agrippina died on 18 October 33 AD.",
+     "type": "date",
+     "hedged": false,
+     "quote": "Chr.; † 18. Oktober 33 n. Chr. auf Pandateria), oft kurz Agrippina maior (Agrippina die Ältere) genannt, war eine Angehörige der julisch-claudischen Dynastie und Mutter des römischen Kaisers Caligula."
+    },
+    {
+     "id": 3,
+     "sent": [
+      2
+     ],
+     "fact": "Vipsania Agrippina died on Pandateria.",
+     "type": "place",
+     "hedged": false,
+     "quote": "Chr.; † 18. Oktober 33 n. Chr. auf Pandateria), oft kurz Agrippina maior (Agrippina die Ältere) genannt, war eine Angehörige der julisch-claudischen Dynastie und Mutter des römischen Kaisers Caligula."
+    },
+    {
+     "id": 4,
+     "sent": [
+      2
+     ],
+     "fact": "Vipsania Agrippina is often called Agrippina maior (Agrippina the Elder).",
+     "type": "name",
+     "hedged": false,
+     "quote": "Chr.; † 18. Oktober 33 n. Chr. auf Pandateria), oft kurz Agrippina maior (Agrippina die Ältere) genannt, war eine Angehörige der julisch-claudischen Dynastie und Mutter des römischen Kaisers Caligula."
+    },
+    {
+     "id": 5,
+     "sent": [
+      2
+     ],
+     "fact": "Vipsania Agrippina was a member of the Julio-Claudian dynasty.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Chr.; † 18. Oktober 33 n. Chr. auf Pandateria), oft kurz Agrippina maior (Agrippina die Ältere) genannt, war eine Angehörige der julisch-claudischen Dynastie und Mutter des römischen Kaisers Caligula."
+    },
+    {
+     "id": 6,
+     "sent": [
+      2
+     ],
+     "fact": "Vipsania Agrippina was the mother of the Roman emperor Caligula.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Chr.; † 18. Oktober 33 n. Chr. auf Pandateria), oft kurz Agrippina maior (Agrippina die Ältere) genannt, war eine Angehörige der julisch-claudischen Dynastie und Mutter des römischen Kaisers Caligula."
+    }
+   ]
+  },
+  "es": {
+   "title": "Agripina la Mayor",
+   "revid": 175967623,
+   "url": "https://es.wikipedia.org/w/index.php?oldid=175967623",
+   "lead_text": "(Vipsania) Agripina la Mayor  (también, en latín, Agrippina Germanici, «Agripina de Germánico»; 14  a. C. – 33 d. C.) fue una dama romana del I d, miembro de la dinastía Julio-Claudia. Fue hija de Marco Agripa y Julia la Mayor, hija del emperador Augusto, y estuvo casada con Germánico, a quien acompañó en sus destinos civiles y militares en Germania y Siria. Fue madre de nueve hijos, seis de los cuales llegaron a la edad adulta. Uno de ellos, Calígula, llegó a emperador y otra, Agripina la Menor, fue emperatriz, esposa de Claudio y madre de Nerón. Tras la muerte de su esposo en Siria en el año 19 d. C., llevó sus cenizas en procesión hasta Roma en medio de profusas muestras de afecto del pueblo.\n\nDespués de haber sido una de las mujeres más importantes del Imperio, cayó en desgracia al enemistarse con su suegro Tiberio y con Sejano, prefecto del pretorio, cuyas intrigas terminaron por enviarla al exilio en la isla de Pandataria, donde murió de hambre.",
+   "sentences": [
+    "(Vipsania) Agripina la Mayor  (también, en latín, Agrippina Germanici, «Agripina de Germánico»; 14  a.",
+    "C. – 33 d.",
+    "C.) fue una dama romana del I d, miembro de la dinastía Julio-Claudia.",
+    "Fue hija de Marco Agripa y Julia la Mayor, hija del emperador Augusto, y estuvo casada con Germánico, a quien acompañó en sus destinos civiles y militares en Germania y Siria.",
+    "Fue madre de nueve hijos, seis de los cuales llegaron a la edad adulta.",
+    "Uno de ellos, Calígula, llegó a emperador y otra, Agripina la Menor, fue emperatriz, esposa de Claudio y madre de Nerón.",
+    "Tras la muerte de su esposo en Siria en el año 19 d.",
+    "C., llevó sus cenizas en procesión hasta Roma en medio de profusas muestras de afecto del pueblo.",
+    "Después de haber sido una de las mujeres más importantes del Imperio, cayó en desgracia al enemistarse con su suegro Tiberio y con Sejano, prefecto del pretorio, cuyas intrigas terminaron por enviarla al exilio en la isla de Pandataria, donde murió de hambre."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "Agripina la Mayor is also known in Latin as Agrippina Germanici.",
+     "type": "name",
+     "hedged": false,
+     "quote": "(Vipsania) Agripina la Mayor  (también, en latín, Agrippina Germanici, «Agripina de Germánico»; 14  a."
+    },
+    {
+     "id": 2,
+     "sent": [
+      1
+     ],
+     "fact": "Agripina la Mayor's name is given in the lead as Vipsania.",
+     "type": "name",
+     "hedged": false,
+     "quote": "(Vipsania) Agripina la Mayor  (también, en latín, Agrippina Germanici, «Agripina de Germánico»; 14  a."
+    },
+    {
+     "id": 3,
+     "sent": [
+      1,
+      2
+     ],
+     "fact": "Agripina la Mayor was born in 14 BC.",
+     "type": "date",
+     "hedged": false,
+     "quote": "(Vipsania) Agripina la Mayor  (también, en latín, Agrippina Germanici, «Agripina de Germánico»; 14  a. C. – 33 d."
+    },
+    {
+     "id": 4,
+     "sent": [
+      2,
+      3
+     ],
+     "fact": "Agripina la Mayor died in 33 AD.",
+     "type": "date",
+     "hedged": false,
+     "quote": "C. – 33 d. C.) fue una dama romana del I d, miembro de la dinastía Julio-Claudia."
+    },
+    {
+     "id": 5,
+     "sent": [
+      3
+     ],
+     "fact": "Agripina la Mayor was a Roman woman of the 1st century AD.",
+     "type": "role",
+     "hedged": false,
+     "quote": "C.) fue una dama romana del I d, miembro de la dinastía Julio-Claudia."
+    },
+    {
+     "id": 6,
+     "sent": [
+      3
+     ],
+     "fact": "Agripina la Mayor was a member of the Julio-Claudian dynasty.",
+     "type": "role",
+     "hedged": false,
+     "quote": "C.) fue una dama romana del I d, miembro de la dinastía Julio-Claudia."
+    },
+    {
+     "id": 7,
+     "sent": [
+      4
+     ],
+     "fact": "Agripina la Mayor was the daughter of Marcus Agrippa.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Fue hija de Marco Agripa y Julia la Mayor, hija del emperador Augusto, y estuvo casada con Germánico, a quien acompañó en sus destinos civiles y militares en Germania y Siria."
+    },
+    {
+     "id": 8,
+     "sent": [
+      4
+     ],
+     "fact": "Agripina la Mayor's mother was Julia the Elder.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Fue hija de Marco Agripa y Julia la Mayor, hija del emperador Augusto, y estuvo casada con Germánico, a quien acompañó en sus destinos civiles y militares en Germania y Siria."
+    },
+    {
+     "id": 9,
+     "sent": [
+      4
+     ],
+     "fact": "Julia the Elder was a daughter of Emperor Augustus.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Fue hija de Marco Agripa y Julia la Mayor, hija del emperador Augusto, y estuvo casada con Germánico, a quien acompañó en sus destinos civiles y militares en Germania y Siria."
+    },
+    {
+     "id": 10,
+     "sent": [
+      4
+     ],
+     "fact": "Agripina la Mayor was married to Germanicus.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Fue hija de Marco Agripa y Julia la Mayor, hija del emperador Augusto, y estuvo casada con Germánico, a quien acompañó en sus destinos civiles y militares en Germania y Siria."
+    },
+    {
+     "id": 11,
+     "sent": [
+      4
+     ],
+     "fact": "Agripina la Mayor accompanied Germanicus in his civil and military postings in Germania.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Fue hija de Marco Agripa y Julia la Mayor, hija del emperador Augusto, y estuvo casada con Germánico, a quien acompañó en sus destinos civiles y militares en Germania y Siria."
+    },
+    {
+     "id": 12,
+     "sent": [
+      4
+     ],
+     "fact": "Agripina la Mayor accompanied Germanicus in his civil and military postings in Syria.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Fue hija de Marco Agripa y Julia la Mayor, hija del emperador Augusto, y estuvo casada con Germánico, a quien acompañó en sus destinos civiles y militares en Germania y Siria."
+    },
+    {
+     "id": 13,
+     "sent": [
+      5
+     ],
+     "fact": "Agripina la Mayor had nine children.",
+     "type": "number",
+     "hedged": false,
+     "quote": "Fue madre de nueve hijos, seis de los cuales llegaron a la edad adulta."
+    },
+    {
+     "id": 14,
+     "sent": [
+      5
+     ],
+     "fact": "Six of Agripina la Mayor's nine children reached adulthood.",
+     "type": "number",
+     "hedged": false,
+     "quote": "Fue madre de nueve hijos, seis de los cuales llegaron a la edad adulta."
+    },
+    {
+     "id": 15,
+     "sent": [
+      6
+     ],
+     "fact": "Caligula, a son of Agripina la Mayor, became emperor.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Uno de ellos, Calígula, llegó a emperador y otra, Agripina la Menor, fue emperatriz, esposa de Claudio y madre de Nerón."
+    },
+    {
+     "id": 16,
+     "sent": [
+      6
+     ],
+     "fact": "Agripina la Mayor's daughter Agripina la Menor became empress.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Uno de ellos, Calígula, llegó a emperador y otra, Agripina la Menor, fue emperatriz, esposa de Claudio y madre de Nerón."
+    },
+    {
+     "id": 17,
+     "sent": [
+      6
+     ],
+     "fact": "Agripina la Menor was the wife of Claudius.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Uno de ellos, Calígula, llegó a emperador y otra, Agripina la Menor, fue emperatriz, esposa de Claudio y madre de Nerón."
+    },
+    {
+     "id": 18,
+     "sent": [
+      6
+     ],
+     "fact": "Agripina la Menor was the mother of Nero.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Uno de ellos, Calígula, llegó a emperador y otra, Agripina la Menor, fue emperatriz, esposa de Claudio y madre de Nerón."
+    },
+    {
+     "id": 19,
+     "sent": [
+      7
+     ],
+     "fact": "Germanicus, husband of Agripina la Mayor, died in Syria in 19 AD.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Tras la muerte de su esposo en Siria en el año 19 d."
+    },
+    {
+     "id": 20,
+     "sent": [
+      7,
+      8
+     ],
+     "fact": "After Germanicus's death, Agripina la Mayor carried his ashes in procession to Rome.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Tras la muerte de su esposo en Siria en el año 19 d. C., llevó sus cenizas en procesión hasta Roma en medio de profusas muestras de afecto del pueblo."
+    },
+    {
+     "id": 21,
+     "sent": [
+      8
+     ],
+     "fact": "Agripina la Mayor carried Germanicus's ashes to Rome amid profuse displays of affection from the people.",
+     "type": "event",
+     "hedged": false,
+     "quote": "C., llevó sus cenizas en procesión hasta Roma en medio de profusas muestras de afecto del pueblo."
+    },
+    {
+     "id": 22,
+     "sent": [
+      9
+     ],
+     "fact": "Agripina la Mayor was one of the most important women of the Roman Empire before her fall from favor.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Después de haber sido una de las mujeres más importantes del Imperio, cayó en desgracia al enemistarse con su suegro Tiberio y con Sejano, prefecto del pretorio, cuyas intrigas terminaron por enviarla al exilio en la isla de Pandataria, donde murió de hambre."
+    },
+    {
+     "id": 23,
+     "sent": [
+      9
+     ],
+     "fact": "Agripina la Mayor fell out with her father-in-law Tiberius.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Después de haber sido una de las mujeres más importantes del Imperio, cayó en desgracia al enemistarse con su suegro Tiberio y con Sejano, prefecto del pretorio, cuyas intrigas terminaron por enviarla al exilio en la isla de Pandataria, donde murió de hambre."
+    },
+    {
+     "id": 24,
+     "sent": [
+      9
+     ],
+     "fact": "Agripina la Mayor fell out with Sejanus.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Después de haber sido una de las mujeres más importantes del Imperio, cayó en desgracia al enemistarse con su suegro Tiberio y con Sejano, prefecto del pretorio, cuyas intrigas terminaron por enviarla al exilio en la isla de Pandataria, donde murió de hambre."
+    },
+    {
+     "id": 25,
+     "sent": [
+      9
+     ],
+     "fact": "Sejanus was prefect of the praetorian guard.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Después de haber sido una de las mujeres más importantes del Imperio, cayó en desgracia al enemistarse con su suegro Tiberio y con Sejano, prefecto del pretorio, cuyas intrigas terminaron por enviarla al exilio en la isla de Pandataria, donde murió de hambre."
+    },
+    {
+     "id": 26,
+     "sent": [
+      9
+     ],
+     "fact": "The intrigues of Tiberius and Sejanus led to Agripina la Mayor's exile.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Después de haber sido una de las mujeres más importantes del Imperio, cayó en desgracia al enemistarse con su suegro Tiberio y con Sejano, prefecto del pretorio, cuyas intrigas terminaron por enviarla al exilio en la isla de Pandataria, donde murió de hambre."
+    },
+    {
+     "id": 27,
+     "sent": [
+      9
+     ],
+     "fact": "Agripina la Mayor was exiled to the island of Pandataria.",
+     "type": "place",
+     "hedged": false,
+     "quote": "Después de haber sido una de las mujeres más importantes del Imperio, cayó en desgracia al enemistarse con su suegro Tiberio y con Sejano, prefecto del pretorio, cuyas intrigas terminaron por enviarla al exilio en la isla de Pandataria, donde murió de hambre."
+    },
+    {
+     "id": 28,
+     "sent": [
+      9
+     ],
+     "fact": "Agripina la Mayor died of hunger in exile on Pandataria.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Después de haber sido una de las mujeres más importantes del Imperio, cayó en desgracia al enemistarse con su suegro Tiberio y con Sejano, prefecto del pretorio, cuyas intrigas terminaron por enviarla al exilio en la isla de Pandataria, donde murió de hambre."
+    }
+   ]
+  },
+  "ru": {
+   "title": "Агриппина Старшая",
+   "revid": 154747423,
+   "url": "https://ru.wikipedia.org/w/index.php?oldid=154747423",
+   "lead_text": "Випса́ния Агриппи́на (Vipsania Agrippina, часто — Агриппи́на Ста́ршая; 14 год до н. э., Афины, Древняя Греция — 18 10 33, Пандатерия, Римская империя) — дочь Марка Випсания Агриппы и Юлии Старшей, жена Германика, мать императора Калигулы, бабушка императора Нерона.",
+   "sentences": [
+    "Випса́ния Агриппи́на (Vipsania Agrippina, часто — Агриппи́на Ста́ршая; 14 год до н. э., Афины, Древняя Греция — 18 10 33, Пандатерия, Римская империя) — дочь Марка Випсания Агриппы и Юлии Старшей, жена Германика, мать императора Калигулы, бабушка императора Нерона."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "The article subject's full name is Vipsania Agrippina (Випсания Агриппина).",
+     "type": "name",
+     "hedged": false,
+     "quote": "Випса́ния Агриппи́на (Vipsania Agrippina, часто — Агриппи́на Ста́ршая; 14 год до н. э., Афины, Древняя Греция — 18 10 33, Пандатерия, Римская империя) — дочь Марка Випсания Агриппы и Юлии Старшей, жена Германика, мать императора Калигулы, бабушка императора Нерона."
+    },
+    {
+     "id": 2,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina is often called Agrippina the Elder (Агриппина Старшая).",
+     "type": "name",
+     "hedged": false,
+     "quote": "Випса́ния Агриппи́на (Vipsania Agrippina, часто — Агриппи́на Ста́ршая; 14 год до н. э., Афины, Древняя Греция — 18 10 33, Пандатерия, Римская империя) — дочь Марка Випсания Агриппы и Юлии Старшей, жена Германика, мать императора Калигулы, бабушка императора Нерона."
+    },
+    {
+     "id": 3,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina was born in 14 BC.",
+     "type": "date",
+     "hedged": false,
+     "quote": "Випса́ния Агриппи́на (Vipsania Agrippina, часто — Агриппи́на Ста́ршая; 14 год до н. э., Афины, Древняя Греция — 18 10 33, Пандатерия, Римская империя) — дочь Марка Випсания Агриппы и Юлии Старшей, жена Германика, мать императора Калигулы, бабушка императора Нерона."
+    },
+    {
+     "id": 4,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina was born in Athens, Ancient Greece.",
+     "type": "place",
+     "hedged": false,
+     "quote": "Випса́ния Агриппи́на (Vipsania Agrippina, часто — Агриппи́на Ста́ршая; 14 год до н. э., Афины, Древняя Греция — 18 10 33, Пандатерия, Римская империя) — дочь Марка Випсания Агриппы и Юлии Старшей, жена Германика, мать императора Калигулы, бабушка императора Нерона."
+    },
+    {
+     "id": 5,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina died on 18 10 33 (as written in the text).",
+     "type": "date",
+     "hedged": false,
+     "quote": "Випса́ния Агриппи́на (Vipsania Agrippina, часто — Агриппи́на Ста́ршая; 14 год до н. э., Афины, Древняя Греция — 18 10 33, Пандатерия, Римская империя) — дочь Марка Випсания Агриппы и Юлии Старшей, жена Германика, мать императора Калигулы, бабушка императора Нерона."
+    },
+    {
+     "id": 6,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina died on Pandateria, in the Roman Empire.",
+     "type": "place",
+     "hedged": false,
+     "quote": "Випса́ния Агриппи́на (Vipsania Agrippina, часто — Агриппи́на Ста́ршая; 14 год до н. э., Афины, Древняя Греция — 18 10 33, Пандатерия, Римская империя) — дочь Марка Випсания Агриппы и Юлии Старшей, жена Германика, мать императора Калигулы, бабушка императора Нерона."
+    },
+    {
+     "id": 7,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina was the daughter of Marcus Vipsanius Agrippa.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Випса́ния Агриппи́на (Vipsania Agrippina, часто — Агриппи́на Ста́ршая; 14 год до н. э., Афины, Древняя Греция — 18 10 33, Пандатерия, Римская империя) — дочь Марка Випсания Агриппы и Юлии Старшей, жена Германика, мать императора Калигулы, бабушка императора Нерона."
+    },
+    {
+     "id": 8,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina was the daughter of Julia the Elder.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Випса́ния Агриппи́на (Vipsania Agrippina, часто — Агриппи́на Ста́ршая; 14 год до н. э., Афины, Древняя Греция — 18 10 33, Пандатерия, Римская империя) — дочь Марка Випсания Агриппы и Юлии Старшей, жена Германика, мать императора Калигулы, бабушка императора Нерона."
+    },
+    {
+     "id": 9,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina was the wife of Germanicus.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Випса́ния Агриппи́на (Vipsania Agrippina, часто — Агриппи́на Ста́ршая; 14 год до н. э., Афины, Древняя Греция — 18 10 33, Пандатерия, Римская империя) — дочь Марка Випсания Агриппы и Юлии Старшей, жена Германика, мать императора Калигулы, бабушка императора Нерона."
+    },
+    {
+     "id": 10,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina was the mother of Emperor Caligula.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Випса́ния Агриппи́на (Vipsania Agrippina, часто — Агриппи́на Ста́ршая; 14 год до н. э., Афины, Древняя Греция — 18 10 33, Пандатерия, Римская империя) — дочь Марка Випсания Агриппы и Юлии Старшей, жена Германика, мать императора Калигулы, бабушка императора Нерона."
+    },
+    {
+     "id": 11,
+     "sent": [
+      1
+     ],
+     "fact": "Vipsania Agrippina was the grandmother of Emperor Nero.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Випса́ния Агриппи́на (Vipsania Agrippina, часто — Агриппи́на Ста́ршая; 14 год до н. э., Афины, Древняя Греция — 18 10 33, Пандатерия, Римская империя) — дочь Марка Випсания Агриппы и Юлии Старшей, жена Германика, мать императора Калигулы, бабушка императора Нерона."
+    }
+   ]
+  },
+  "nl": {
+   "title": "Vipsania Agrippina maior",
+   "revid": 70162176,
+   "url": "https://nl.wikipedia.org/w/index.php?oldid=70162176",
+   "lead_text": "! bgcolor=\"bisque\" | Agrippina de OudereJulisch-Claudische dynastie\n|-\n| align=\"center\" | Officiële buste van Vipsania Agrippina maior uit Medina-Sidonia (Museo Arqueologico Nacional, Madrid).\n|-\n! bgcolor=\"bisque\" | Persoonlijke gegevens\n|-\n|\n Geboorte - dood: ca. 14 v.Chr.-33 na Chr. Namen-bij geboorte-kortweg: -Vipsania Agrippina maior-Agrippina de Oudere-Agrippina maior Dochter van: AgrippaJulia Caesaris maior Gehuwd met: Germanicus Moeder van: -Nero Julius Caesar-Drusus Julius Caesar-Caligula-Agrippina de Jongere-Julia Drusilla-Julia Livilla Grootmoeder van: Nero Schoonzuster van: -Claudius-Livilla\n|}\n\nVipsania Agrippina maior (ca. 14 v.Chr. — 18 oktober 33 n.Chr.) was een belangrijk lid van de Julisch-Claudische dynastie als dochter van Agrippa en Julia, kleindochter van Augustus langs moederskant, echtgenote van Germanicus, moeder van de latere princeps Gaius Caesar \"Caligula\" en Agrippina minor, en grootmoeder van de latere princeps Nero. Om haar te onderscheiden van haar gelijknamige dochter wordt ze Agrippina maior (Agrippina de Oudere) genoemd.",
+   "sentences": [
+    "! bgcolor=\"bisque\" | Agrippina de OudereJulisch-Claudische dynastie",
+    "|-",
+    "| align=\"center\" | Officiële buste van Vipsania Agrippina maior uit Medina-Sidonia (Museo Arqueologico Nacional, Madrid).",
+    "|-",
+    "! bgcolor=\"bisque\" | Persoonlijke gegevens",
+    "|-",
+    "Geboorte - dood: ca. 14 v.Chr.-33 na Chr. Namen-bij geboorte-kortweg: -Vipsania Agrippina maior-Agrippina de Oudere-Agrippina maior Dochter van: AgrippaJulia Caesaris maior Gehuwd met: Germanicus Moeder van: -Nero Julius Caesar-Drusus Julius Caesar-Caligula-Agrippina de Jongere-Julia Drusilla-Julia Livilla Grootmoeder van: Nero Schoonzuster van: -Claudius-Livilla",
+    "|}",
+    "Vipsania Agrippina maior (ca. 14 v.Chr. — 18 oktober 33 n.Chr.) was een belangrijk lid van de Julisch-Claudische dynastie als dochter van Agrippa en Julia, kleindochter van Augustus langs moederskant, echtgenote van Germanicus, moeder van de latere princeps Gaius Caesar \"Caligula\" en Agrippina minor, en grootmoeder van de latere princeps Nero.",
+    "Om haar te onderscheiden van haar gelijknamige dochter wordt ze Agrippina maior (Agrippina de Oudere) genoemd."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      7,
+      9
+     ],
+     "fact": "Vipsania Agrippina maior was born around 14 BC.",
+     "type": "date",
+     "hedged": true,
+     "quote": "Geboorte - dood: ca. 14 v.Chr.-33 na Chr. Namen-bij geboorte-kortweg: -Vipsania Agrippina maior-Agrippina de Oudere-Agrippina maior Dochter van: AgrippaJulia Caesaris maior Gehuwd met: Germanicus Moeder van: -Nero Julius Caesar-Drusus Julius Caesar-Caligula-Agrippina de Jongere-Julia Drusilla-Julia Livilla Grootmoeder van: Nero Schoonzuster van: -Claudius-Livilla Vipsania Agrippina maior (ca. 14 v.Chr. — 18 oktober 33 n.Chr.) was een belangrijk lid van de Julisch-Claudische dynastie als dochter van Agrippa en Julia, kleindochter van Augustus langs moederskant, echtgenote van Germanicus, moeder van de latere princeps Gaius Caesar \"Caligula\" en Agrippina minor, en grootmoeder van de latere princeps Nero."
+    },
+    {
+     "id": 2,
+     "sent": [
+      9
+     ],
+     "fact": "Vipsania Agrippina maior died on 18 October 33 AD.",
+     "type": "date",
+     "hedged": false,
+     "quote": "Vipsania Agrippina maior (ca. 14 v.Chr. — 18 oktober 33 n.Chr.) was een belangrijk lid van de Julisch-Claudische dynastie als dochter van Agrippa en Julia, kleindochter van Augustus langs moederskant, echtgenote van Germanicus, moeder van de latere princeps Gaius Caesar \"Caligula\" en Agrippina minor, en grootmoeder van de latere princeps Nero."
+    },
+    {
+     "id": 3,
+     "sent": [
+      9
+     ],
+     "fact": "Vipsania Agrippina maior was a member of the Julio-Claudian dynasty.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Vipsania Agrippina maior (ca. 14 v.Chr. — 18 oktober 33 n.Chr.) was een belangrijk lid van de Julisch-Claudische dynastie als dochter van Agrippa en Julia, kleindochter van Augustus langs moederskant, echtgenote van Germanicus, moeder van de latere princeps Gaius Caesar \"Caligula\" en Agrippina minor, en grootmoeder van de latere princeps Nero."
+    },
+    {
+     "id": 4,
+     "sent": [
+      7,
+      9
+     ],
+     "fact": "Vipsania Agrippina maior was the daughter of Agrippa.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Geboorte - dood: ca. 14 v.Chr.-33 na Chr. Namen-bij geboorte-kortweg: -Vipsania Agrippina maior-Agrippina de Oudere-Agrippina maior Dochter van: AgrippaJulia Caesaris maior Gehuwd met: Germanicus Moeder van: -Nero Julius Caesar-Drusus Julius Caesar-Caligula-Agrippina de Jongere-Julia Drusilla-Julia Livilla Grootmoeder van: Nero Schoonzuster van: -Claudius-Livilla Vipsania Agrippina maior (ca. 14 v.Chr. — 18 oktober 33 n.Chr.) was een belangrijk lid van de Julisch-Claudische dynastie als dochter van Agrippa en Julia, kleindochter van Augustus langs moederskant, echtgenote van Germanicus, moeder van de latere princeps Gaius Caesar \"Caligula\" en Agrippina minor, en grootmoeder van de latere princeps Nero."
+    },
+    {
+     "id": 5,
+     "sent": [
+      7,
+      9
+     ],
+     "fact": "Vipsania Agrippina maior was the daughter of Julia.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Geboorte - dood: ca. 14 v.Chr.-33 na Chr. Namen-bij geboorte-kortweg: -Vipsania Agrippina maior-Agrippina de Oudere-Agrippina maior Dochter van: AgrippaJulia Caesaris maior Gehuwd met: Germanicus Moeder van: -Nero Julius Caesar-Drusus Julius Caesar-Caligula-Agrippina de Jongere-Julia Drusilla-Julia Livilla Grootmoeder van: Nero Schoonzuster van: -Claudius-Livilla Vipsania Agrippina maior (ca. 14 v.Chr. — 18 oktober 33 n.Chr.) was een belangrijk lid van de Julisch-Claudische dynastie als dochter van Agrippa en Julia, kleindochter van Augustus langs moederskant, echtgenote van Germanicus, moeder van de latere princeps Gaius Caesar \"Caligula\" en Agrippina minor, en grootmoeder van de latere princeps Nero."
+    },
+    {
+     "id": 6,
+     "sent": [
+      9
+     ],
+     "fact": "Vipsania Agrippina maior was a granddaughter of Augustus through her mother.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Vipsania Agrippina maior (ca. 14 v.Chr. — 18 oktober 33 n.Chr.) was een belangrijk lid van de Julisch-Claudische dynastie als dochter van Agrippa en Julia, kleindochter van Augustus langs moederskant, echtgenote van Germanicus, moeder van de latere princeps Gaius Caesar \"Caligula\" en Agrippina minor, en grootmoeder van de latere princeps Nero."
+    },
+    {
+     "id": 7,
+     "sent": [
+      7,
+      9
+     ],
+     "fact": "Vipsania Agrippina maior was married to Germanicus.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Geboorte - dood: ca. 14 v.Chr.-33 na Chr. Namen-bij geboorte-kortweg: -Vipsania Agrippina maior-Agrippina de Oudere-Agrippina maior Dochter van: AgrippaJulia Caesaris maior Gehuwd met: Germanicus Moeder van: -Nero Julius Caesar-Drusus Julius Caesar-Caligula-Agrippina de Jongere-Julia Drusilla-Julia Livilla Grootmoeder van: Nero Schoonzuster van: -Claudius-Livilla Vipsania Agrippina maior (ca. 14 v.Chr. — 18 oktober 33 n.Chr.) was een belangrijk lid van de Julisch-Claudische dynastie als dochter van Agrippa en Julia, kleindochter van Augustus langs moederskant, echtgenote van Germanicus, moeder van de latere princeps Gaius Caesar \"Caligula\" en Agrippina minor, en grootmoeder van de latere princeps Nero."
+    },
+    {
+     "id": 8,
+     "sent": [
+      9
+     ],
+     "fact": "Vipsania Agrippina maior was the mother of the later princeps Gaius Caesar \"Caligula\".",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Vipsania Agrippina maior (ca. 14 v.Chr. — 18 oktober 33 n.Chr.) was een belangrijk lid van de Julisch-Claudische dynastie als dochter van Agrippa en Julia, kleindochter van Augustus langs moederskant, echtgenote van Germanicus, moeder van de latere princeps Gaius Caesar \"Caligula\" en Agrippina minor, en grootmoeder van de latere princeps Nero."
+    },
+    {
+     "id": 9,
+     "sent": [
+      9
+     ],
+     "fact": "Vipsania Agrippina maior was the mother of Agrippina minor.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Vipsania Agrippina maior (ca. 14 v.Chr. — 18 oktober 33 n.Chr.) was een belangrijk lid van de Julisch-Claudische dynastie als dochter van Agrippa en Julia, kleindochter van Augustus langs moederskant, echtgenote van Germanicus, moeder van de latere princeps Gaius Caesar \"Caligula\" en Agrippina minor, en grootmoeder van de latere princeps Nero."
+    },
+    {
+     "id": 10,
+     "sent": [
+      9
+     ],
+     "fact": "Vipsania Agrippina maior was the grandmother of the later princeps Nero.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Vipsania Agrippina maior (ca. 14 v.Chr. — 18 oktober 33 n.Chr.) was een belangrijk lid van de Julisch-Claudische dynastie als dochter van Agrippa en Julia, kleindochter van Augustus langs moederskant, echtgenote van Germanicus, moeder van de latere princeps Gaius Caesar \"Caligula\" en Agrippina minor, en grootmoeder van de latere princeps Nero."
+    },
+    {
+     "id": 11,
+     "sent": [
+      7
+     ],
+     "fact": "Vipsania Agrippina maior was the mother of Nero Julius Caesar, Drusus Julius Caesar, Caligula, Agrippina the Younger, Julia Drusilla and Julia Livilla.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Geboorte - dood: ca. 14 v.Chr.-33 na Chr. Namen-bij geboorte-kortweg: -Vipsania Agrippina maior-Agrippina de Oudere-Agrippina maior Dochter van: AgrippaJulia Caesaris maior Gehuwd met: Germanicus Moeder van: -Nero Julius Caesar-Drusus Julius Caesar-Caligula-Agrippina de Jongere-Julia Drusilla-Julia Livilla Grootmoeder van: Nero Schoonzuster van: -Claudius-Livilla"
+    },
+    {
+     "id": 12,
+     "sent": [
+      7
+     ],
+     "fact": "Vipsania Agrippina maior was the sister-in-law of Claudius and of Livilla.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Geboorte - dood: ca. 14 v.Chr.-33 na Chr. Namen-bij geboorte-kortweg: -Vipsania Agrippina maior-Agrippina de Oudere-Agrippina maior Dochter van: AgrippaJulia Caesaris maior Gehuwd met: Germanicus Moeder van: -Nero Julius Caesar-Drusus Julius Caesar-Caligula-Agrippina de Jongere-Julia Drusilla-Julia Livilla Grootmoeder van: Nero Schoonzuster van: -Claudius-Livilla"
+    },
+    {
+     "id": 13,
+     "sent": [
+      10
+     ],
+     "fact": "Vipsania Agrippina maior is called Agrippina maior (Agrippina the Elder) to distinguish her from her namesake daughter.",
+     "type": "name",
+     "hedged": false,
+     "quote": "Om haar te onderscheiden van haar gelijknamige dochter wordt ze Agrippina maior (Agrippina de Oudere) genoemd."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Agrypina Starsza",
+   "revid": 79069646,
+   "url": "https://pl.wikipedia.org/w/index.php?oldid=79069646",
+   "lead_text": "Agrypina Starsza (łac. Vipsania Agrippina Maior, ur. ok. 14 p.n.e., zm. 18 października 33 n.e.) – córka Marka Agrypy i Julii, córki Augusta.",
+   "sentences": [
+    "Agrypina Starsza (łac.",
+    "Vipsania Agrippina Maior, ur. ok. 14 p.n.e., zm. 18 października 33 n.e.) – córka Marka Agrypy i Julii, córki Augusta."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1,
+      2
+     ],
+     "fact": "The Latin name of Agrippina the Elder is Vipsania Agrippina Maior.",
+     "type": "name",
+     "hedged": false,
+     "quote": "Agrypina Starsza (łac. Vipsania Agrippina Maior, ur. ok. 14 p.n.e., zm. 18 października 33 n.e.) – córka Marka Agrypy i Julii, córki Augusta."
+    },
+    {
+     "id": 2,
+     "sent": [
+      2
+     ],
+     "fact": "Agrippina the Elder was born circa 14 BC.",
+     "type": "date",
+     "hedged": true,
+     "quote": "Vipsania Agrippina Maior, ur. ok. 14 p.n.e., zm. 18 października 33 n.e.) – córka Marka Agrypy i Julii, córki Augusta."
+    },
+    {
+     "id": 3,
+     "sent": [
+      2
+     ],
+     "fact": "Agrippina the Elder died on 18 October 33 AD.",
+     "type": "date",
+     "hedged": false,
+     "quote": "Vipsania Agrippina Maior, ur. ok. 14 p.n.e., zm. 18 października 33 n.e.) – córka Marka Agrypy i Julii, córki Augusta."
+    },
+    {
+     "id": 4,
+     "sent": [
+      2
+     ],
+     "fact": "Agrippina the Elder was a daughter of Marcus Agrippa.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Vipsania Agrippina Maior, ur. ok. 14 p.n.e., zm. 18 października 33 n.e.) – córka Marka Agrypy i Julii, córki Augusta."
+    },
+    {
+     "id": 5,
+     "sent": [
+      2
+     ],
+     "fact": "Agrippina the Elder was a daughter of Julia.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Vipsania Agrippina Maior, ur. ok. 14 p.n.e., zm. 18 października 33 n.e.) – córka Marka Agrypy i Julii, córki Augusta."
+    },
+    {
+     "id": 6,
+     "sent": [
+      2
+     ],
+     "fact": "Julia, the mother of Agrippina the Elder, was a daughter of Augustus.",
+     "type": "relation",
+     "hedged": false,
+     "quote": "Vipsania Agrippina Maior, ur. ok. 14 p.n.e., zm. 18 października 33 n.e.) – córka Marka Agrypy i Julii, córki Augusta."
+    }
+   ]
+  },
+  "ja": {
+   "title": "大アグリッピナ",
+   "revid": 101319921,
+   "url": "https://ja.wikipedia.org/w/index.php?oldid=101319921",
+   "lead_text": "大アグリッピナ（Agrippina Major, 紀元前14年 - 紀元33年10月18日）はローマ帝国ユリウス＝クラウディウス朝の皇族。正式な名前はユリア・ウィプサニア・アグリッピーナ（Julia Vipsania Agrippina）。",
+   "sentences": [
+    "大アグリッピナ（Agrippina Major, 紀元前14年 - 紀元33年10月18日）はローマ帝国ユリウス＝クラウディウス朝の皇族。",
+    "正式な名前はユリア・ウィプサニア・アグリッピーナ（Julia Vipsania Agrippina）。"
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "Agrippina Major was born in 14 BC.",
+     "type": "date",
+     "hedged": false,
+     "quote": "大アグリッピナ（Agrippina Major, 紀元前14年 - 紀元33年10月18日）はローマ帝国ユリウス＝クラウディウス朝の皇族。"
+    },
+    {
+     "id": 2,
+     "sent": [
+      1
+     ],
+     "fact": "Agrippina Major died on 18 October AD 33.",
+     "type": "date",
+     "hedged": false,
+     "quote": "大アグリッピナ（Agrippina Major, 紀元前14年 - 紀元33年10月18日）はローマ帝国ユリウス＝クラウディウス朝の皇族。"
+    },
+    {
+     "id": 3,
+     "sent": [
+      1
+     ],
+     "fact": "Agrippina Major was a member of the Roman imperial family of the Julio-Claudian dynasty.",
+     "type": "role",
+     "hedged": false,
+     "quote": "大アグリッピナ（Agrippina Major, 紀元前14年 - 紀元33年10月18日）はローマ帝国ユリウス＝クラウディウス朝の皇族。"
+    },
+    {
+     "id": 4,
+     "sent": [
+      2
+     ],
+     "fact": "The formal name of Agrippina Major is Julia Vipsania Agrippina.",
+     "type": "name",
+     "hedged": false,
+     "quote": "正式な名前はユリア・ウィプサニア・アグリッピーナ（Julia Vipsania Agrippina）。"
+    }
+   ]
+  }
+ },
+ "relations": [
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 3,
+   "b_id": 20,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 4,
+   "b_id": 7,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 5,
+   "b_id": 5,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 6,
+   "b_id": 6,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 13,
+   "b_id": 9,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 14,
+   "b_id": 10,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 15,
+   "b_id": 9,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 16,
+   "b_id": 10,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 17,
+   "b_id": 8,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 18,
+   "b_id": 12,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 18,
+   "b_id": 13,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 29,
+   "b_id": 21,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 38,
+   "b_id": 24,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 39,
+   "b_id": 24,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 40,
+   "b_id": 25,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 43,
+   "b_id": 25,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 44,
+   "b_id": 3,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 44,
+   "b_id": 2,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 3,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 12,
+   "b_id": 8,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 17,
+   "b_id": 8,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 18,
+   "b_id": 9,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 24,
+   "b_id": 9,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 33,
+   "b_id": 12,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 33,
+   "b_id": 11,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 33,
+   "b_id": 10,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 34,
+   "b_id": 10,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 43,
+   "b_id": 13,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 44,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "de",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "de",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "de",
+   "a_id": 3,
+   "b_id": 5,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "de",
+   "a_id": 44,
+   "b_id": 3,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "de",
+   "a_id": 44,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 1,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 2,
+   "b_id": 4,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 3,
+   "b_id": 6,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 4,
+   "b_id": 7,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 5,
+   "b_id": 8,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 6,
+   "b_id": 9,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 17,
+   "b_id": 10,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 18,
+   "b_id": 11,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 18,
+   "b_id": 12,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 24,
+   "b_id": 11,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 29,
+   "b_id": 19,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 31,
+   "b_id": 21,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 31,
+   "b_id": 20,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 38,
+   "b_id": 25,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 39,
+   "b_id": 24,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 41,
+   "b_id": 26,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 41,
+   "b_id": 24,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 43,
+   "b_id": 27,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 43,
+   "b_id": 28,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 44,
+   "b_id": 28,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 44,
+   "b_id": 4,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "ru",
+   "a_id": 1,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "ru",
+   "a_id": 2,
+   "b_id": 5,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "ru",
+   "a_id": 4,
+   "b_id": 7,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "ru",
+   "a_id": 4,
+   "b_id": 8,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "ru",
+   "a_id": 5,
+   "b_id": 8,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "ru",
+   "a_id": 5,
+   "b_id": 7,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "ru",
+   "a_id": 17,
+   "b_id": 9,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "ru",
+   "a_id": 44,
+   "b_id": 6,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "ru",
+   "a_id": 44,
+   "b_id": 5,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "nl",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "nl",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "nl",
+   "a_id": 3,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "nl",
+   "a_id": 4,
+   "b_id": 4,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "nl",
+   "a_id": 4,
+   "b_id": 5,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "nl",
+   "a_id": 5,
+   "b_id": 5,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "nl",
+   "a_id": 5,
+   "b_id": 4,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "nl",
+   "a_id": 12,
+   "b_id": 7,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "nl",
+   "a_id": 17,
+   "b_id": 7,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "nl",
+   "a_id": 44,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "pl",
+   "a_id": 1,
+   "b_id": 2,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "pl",
+   "a_id": 2,
+   "b_id": 3,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "pl",
+   "a_id": 4,
+   "b_id": 4,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "pl",
+   "a_id": 5,
+   "b_id": 5,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "pl",
+   "a_id": 6,
+   "b_id": 6,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "pl",
+   "a_id": 44,
+   "b_id": 3,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "ja",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "ja",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "ja",
+   "a_id": 3,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "ja",
+   "a_id": 44,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 3,
+   "b_id": 2,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 5,
+   "b_id": 5,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 8,
+   "b_id": 8,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 12,
+   "b_id": 9,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 13,
+   "b_id": 9,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 16,
+   "b_id": 6,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 20,
+   "b_id": 3,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 22,
+   "b_id": 10,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 22,
+   "b_id": 12,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 23,
+   "b_id": 12,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 24,
+   "b_id": 11,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 25,
+   "b_id": 11,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 25,
+   "b_id": 12,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 25,
+   "b_id": 13,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 26,
+   "b_id": 2,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 27,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "de",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "de",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "de",
+   "a_id": 3,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "de",
+   "a_id": 16,
+   "b_id": 6,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "de",
+   "a_id": 26,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "de",
+   "a_id": 26,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "de",
+   "a_id": 27,
+   "b_id": 3,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "de",
+   "a_id": 27,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 1,
+   "b_id": 3,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 2,
+   "b_id": 4,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 3,
+   "b_id": 28,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 4,
+   "b_id": 5,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 5,
+   "b_id": 8,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 6,
+   "b_id": 9,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 7,
+   "b_id": 7,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 8,
+   "b_id": 10,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 12,
+   "b_id": 11,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 13,
+   "b_id": 12,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 14,
+   "b_id": 13,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 15,
+   "b_id": 14,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 15,
+   "b_id": 13,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 16,
+   "b_id": 15,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 17,
+   "b_id": 16,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 18,
+   "b_id": 17,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 19,
+   "b_id": 18,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 20,
+   "b_id": 22,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 21,
+   "b_id": 19,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 21,
+   "b_id": 10,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 22,
+   "b_id": 23,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 23,
+   "b_id": 23,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 24,
+   "b_id": 25,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 24,
+   "b_id": 24,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 25,
+   "b_id": 26,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 25,
+   "b_id": 27,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 26,
+   "b_id": 28,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 27,
+   "b_id": 4,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 27,
+   "b_id": 28,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ru",
+   "a_id": 1,
+   "b_id": 3,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ru",
+   "a_id": 2,
+   "b_id": 5,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ru",
+   "a_id": 3,
+   "b_id": 6,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ru",
+   "a_id": 5,
+   "b_id": 8,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ru",
+   "a_id": 5,
+   "b_id": 7,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ru",
+   "a_id": 7,
+   "b_id": 7,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ru",
+   "a_id": 8,
+   "b_id": 9,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ru",
+   "a_id": 16,
+   "b_id": 10,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ru",
+   "a_id": 26,
+   "b_id": 6,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "nl",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "nl",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "nl",
+   "a_id": 5,
+   "b_id": 5,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "nl",
+   "a_id": 7,
+   "b_id": 4,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "nl",
+   "a_id": 8,
+   "b_id": 7,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "nl",
+   "a_id": 16,
+   "b_id": 8,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "nl",
+   "a_id": 17,
+   "b_id": 9,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "nl",
+   "a_id": 26,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "nl",
+   "a_id": 27,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "pl",
+   "a_id": 1,
+   "b_id": 2,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "pl",
+   "a_id": 2,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "pl",
+   "a_id": 5,
+   "b_id": 5,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "pl",
+   "a_id": 5,
+   "b_id": 4,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "pl",
+   "a_id": 6,
+   "b_id": 6,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "pl",
+   "a_id": 7,
+   "b_id": 4,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "pl",
+   "a_id": 26,
+   "b_id": 3,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "pl",
+   "a_id": 27,
+   "b_id": 3,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ja",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ja",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ja",
+   "a_id": 4,
+   "b_id": 3,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ja",
+   "a_id": 26,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ja",
+   "a_id": 27,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "de",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "de",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "de",
+   "a_id": 2,
+   "b_id": 3,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "de",
+   "a_id": 3,
+   "b_id": 5,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "de",
+   "a_id": 4,
+   "b_id": 4,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "de",
+   "a_id": 6,
+   "b_id": 6,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 1,
+   "b_id": 3,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 2,
+   "b_id": 4,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 2,
+   "b_id": 28,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 3,
+   "b_id": 6,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 4,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 5,
+   "b_id": 7,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 5,
+   "b_id": 8,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 5,
+   "b_id": 9,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 6,
+   "b_id": 15,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 8,
+   "b_id": 10,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 9,
+   "b_id": 11,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 9,
+   "b_id": 12,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 13,
+   "b_id": 26,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "ru",
+   "a_id": 1,
+   "b_id": 3,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "ru",
+   "a_id": 1,
+   "b_id": 4,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "ru",
+   "a_id": 2,
+   "b_id": 5,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "ru",
+   "a_id": 2,
+   "b_id": 6,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "ru",
+   "a_id": 4,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "ru",
+   "a_id": 4,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "ru",
+   "a_id": 5,
+   "b_id": 8,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "ru",
+   "a_id": 5,
+   "b_id": 7,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "ru",
+   "a_id": 6,
+   "b_id": 10,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "ru",
+   "a_id": 7,
+   "b_id": 11,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "ru",
+   "a_id": 8,
+   "b_id": 9,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "nl",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "nl",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "nl",
+   "a_id": 3,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "nl",
+   "a_id": 4,
+   "b_id": 13,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "nl",
+   "a_id": 5,
+   "b_id": 6,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "nl",
+   "a_id": 6,
+   "b_id": 8,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "nl",
+   "a_id": 7,
+   "b_id": 10,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "nl",
+   "a_id": 8,
+   "b_id": 7,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "pl",
+   "a_id": 1,
+   "b_id": 2,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "pl",
+   "a_id": 2,
+   "b_id": 3,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "pl",
+   "a_id": 4,
+   "b_id": 1,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "pl",
+   "a_id": 5,
+   "b_id": 6,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "ja",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "ja",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "ja",
+   "a_id": 3,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "es",
+   "a_id": 1,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "es",
+   "a_id": 2,
+   "b_id": 4,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "es",
+   "a_id": 3,
+   "b_id": 28,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "es",
+   "a_id": 4,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "es",
+   "a_id": 4,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "es",
+   "a_id": 5,
+   "b_id": 6,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "es",
+   "a_id": 6,
+   "b_id": 15,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "ru",
+   "a_id": 1,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "ru",
+   "a_id": 2,
+   "b_id": 5,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "ru",
+   "a_id": 3,
+   "b_id": 6,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "ru",
+   "a_id": 4,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "ru",
+   "a_id": 6,
+   "b_id": 10,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "nl",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "nl",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "nl",
+   "a_id": 3,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "nl",
+   "a_id": 4,
+   "b_id": 13,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "nl",
+   "a_id": 5,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "nl",
+   "a_id": 6,
+   "b_id": 8,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "pl",
+   "a_id": 1,
+   "b_id": 2,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "pl",
+   "a_id": 2,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "pl",
+   "a_id": 4,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "ja",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "ja",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "ja",
+   "a_id": 4,
+   "b_id": 4,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "ja",
+   "a_id": 5,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ru",
+   "a_id": 2,
+   "b_id": 1,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ru",
+   "a_id": 3,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ru",
+   "a_id": 4,
+   "b_id": 5,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ru",
+   "a_id": 7,
+   "b_id": 7,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ru",
+   "a_id": 8,
+   "b_id": 8,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ru",
+   "a_id": 10,
+   "b_id": 9,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ru",
+   "a_id": 15,
+   "b_id": 10,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ru",
+   "a_id": 19,
+   "b_id": 9,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ru",
+   "a_id": 27,
+   "b_id": 6,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ru",
+   "a_id": 28,
+   "b_id": 6,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ru",
+   "a_id": 28,
+   "b_id": 5,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 1,
+   "b_id": 13,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 2,
+   "b_id": 13,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 3,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 4,
+   "b_id": 2,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 6,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 7,
+   "b_id": 4,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 10,
+   "b_id": 7,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 15,
+   "b_id": 8,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 16,
+   "b_id": 9,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 19,
+   "b_id": 7,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 28,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "pl",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "pl",
+   "a_id": 2,
+   "b_id": 1,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "pl",
+   "a_id": 3,
+   "b_id": 2,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "pl",
+   "a_id": 4,
+   "b_id": 3,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "pl",
+   "a_id": 7,
+   "b_id": 4,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "pl",
+   "a_id": 7,
+   "b_id": 5,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "pl",
+   "a_id": 8,
+   "b_id": 5,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "pl",
+   "a_id": 8,
+   "b_id": 4,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "pl",
+   "a_id": 9,
+   "b_id": 6,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "pl",
+   "a_id": 28,
+   "b_id": 3,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ja",
+   "a_id": 1,
+   "b_id": 4,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ja",
+   "a_id": 2,
+   "b_id": 4,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ja",
+   "a_id": 3,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ja",
+   "a_id": 4,
+   "b_id": 2,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ja",
+   "a_id": 6,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ja",
+   "a_id": 28,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "nl",
+   "a_id": 2,
+   "b_id": 13,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "nl",
+   "a_id": 3,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "nl",
+   "a_id": 5,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "nl",
+   "a_id": 7,
+   "b_id": 4,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "nl",
+   "a_id": 7,
+   "b_id": 5,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "nl",
+   "a_id": 8,
+   "b_id": 5,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "nl",
+   "a_id": 8,
+   "b_id": 4,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "nl",
+   "a_id": 9,
+   "b_id": 7,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "nl",
+   "a_id": 10,
+   "b_id": 8,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "nl",
+   "a_id": 11,
+   "b_id": 10,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "pl",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "pl",
+   "a_id": 2,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "pl",
+   "a_id": 3,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "pl",
+   "a_id": 5,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "pl",
+   "a_id": 7,
+   "b_id": 4,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "pl",
+   "a_id": 8,
+   "b_id": 5,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "ja",
+   "a_id": 1,
+   "b_id": 4,
+   "relation": "contradiction",
+   "field": "name",
+   "a_value": "Vipsania Agrippina",
+   "b_value": "Julia Vipsania Agrippina"
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "ja",
+   "a_id": 3,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "ja",
+   "a_id": 4,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "ja",
+   "a_id": 5,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "ja",
+   "a_id": 6,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "nl",
+   "b_lang": "pl",
+   "a_id": 1,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "nl",
+   "b_lang": "pl",
+   "a_id": 2,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "nl",
+   "b_lang": "pl",
+   "a_id": 4,
+   "b_id": 4,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "nl",
+   "b_lang": "pl",
+   "a_id": 5,
+   "b_id": 5,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "nl",
+   "b_lang": "pl",
+   "a_id": 6,
+   "b_id": 6,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "nl",
+   "b_lang": "pl",
+   "a_id": 13,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "nl",
+   "b_lang": "ja",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "nl",
+   "b_lang": "ja",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "nl",
+   "b_lang": "ja",
+   "a_id": 3,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "pl",
+   "b_lang": "ja",
+   "a_id": 1,
+   "b_id": 4,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "pl",
+   "b_lang": "ja",
+   "a_id": 2,
+   "b_id": 1,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "pl",
+   "b_lang": "ja",
+   "a_id": 3,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  }
+ ],
+ "candidates": {
+  "en-it": {
+   "1": [
+    1,
+    11,
+    14
+   ],
+   "2": [
+    2,
+    27,
+    1
+   ],
+   "3": [
+    18,
+    5,
+    20
+   ],
+   "4": [
+    17,
+    7,
+    5
+   ],
+   "5": [
+    5,
+    17,
+    18
+   ],
+   "6": [
+    6,
+    5,
+    18
+   ],
+   "7": [
+    5,
+    18,
+    6
+   ],
+   "8": [
+    10,
+    6,
+    9
+   ],
+   "9": [
+    10,
+    9,
+    6
+   ],
+   "10": [
+    8,
+    9,
+    1
+   ],
+   "11": [
+    8,
+    27,
+    21
+   ],
+   "12": [
+    17,
+    4,
+    19
+   ],
+   "13": [
+    9,
+    10,
+    8
+   ],
+   "14": [
+    10,
+    9,
+    23
+   ],
+   "15": [
+    9,
+    10,
+    13
+   ],
+   "16": [
+    10,
+    23,
+    1
+   ],
+   "17": [
+    12,
+    13,
+    8
+   ],
+   "18": [
+    12,
+    13,
+    4
+   ],
+   "19": [
+    12,
+    13,
+    14
+   ],
+   "20": [
+    12,
+    9,
+    8
+   ],
+   "21": [
+    12,
+    13,
+    7
+   ],
+   "22": [
+    12,
+    17,
+    13
+   ],
+   "23": [
+    16,
+    6,
+    9
+   ],
+   "24": [
+    12,
+    8,
+    21
+   ],
+   "25": [
+    21,
+    12,
+    13
+   ],
+   "26": [
+    12,
+    13,
+    9
+   ],
+   "27": [
+    9,
+    19,
+    7
+   ],
+   "28": [
+    12,
+    13,
+    8
+   ],
+   "29": [
+    21,
+    2,
+    1
+   ],
+   "30": [
+    26,
+    21
+   ],
+   "31": [
+    4,
+    12,
+    13
+   ],
+   "32": [
+    12,
+    10
+   ],
+   "33": [
+    21,
+    12,
+    4
+   ],
+   "34": [
+    9,
+    8,
+    18
+   ],
+   "35": [
+    9,
+    10,
+    6
+   ],
+   "36": [
+    5,
+    17,
+    4
+   ],
+   "37": [
+    19,
+    13,
+    12
+   ],
+   "38": [
+    24,
+    6,
+    9
+   ],
+   "39": [
+    24,
+    17,
+    25
+   ],
+   "40": [
+    24,
+    25,
+    22
+   ],
+   "41": [
+    19,
+    21,
+    24
+   ],
+   "42": [],
+   "43": [
+    3,
+    25,
+    26
+   ],
+   "44": [
+    3,
+    2,
+    27
+   ]
+  },
+  "en-fr": {
+   "1": [
+    1,
+    6,
+    2
+   ],
+   "2": [
+    2,
+    1,
+    7
+   ],
+   "3": [
+    3,
+    6,
+    5
+   ],
+   "4": [
+    5,
+    7,
+    6
+   ],
+   "5": [
+    5,
+    6,
+    3
+   ],
+   "6": [
+    5,
+    3,
+    6
+   ],
+   "7": [
+    5,
+    3,
+    6
+   ],
+   "8": [
+    5,
+    3,
+    6
+   ],
+   "9": [
+    3,
+    5,
+    6
+   ],
+   "10": [
+    1,
+    2
+   ],
+   "11": [
+    2,
+    1,
+    6
+   ],
+   "12": [
+    8,
+    5,
+    7
+   ],
+   "13": [
+    12,
+    10,
+    11
+   ],
+   "14": [
+    5,
+    13,
+    7
+   ],
+   "15": [
+    12,
+    10,
+    11
+   ],
+   "16": [
+    13,
+    1,
+    5
+   ],
+   "17": [
+    10,
+    8,
+    12
+   ],
+   "18": [
+    9,
+    8,
+    13
+   ],
+   "19": [
+    8,
+    9,
+    13
+   ],
+   "20": [
+    9,
+    10,
+    8
+   ],
+   "21": [
+    9,
+    10,
+    8
+   ],
+   "22": [
+    8,
+    9,
+    5
+   ],
+   "23": [
+    6,
+    4,
+    3
+   ],
+   "24": [
+    9,
+    8,
+    6
+   ],
+   "25": [
+    11,
+    10,
+    12
+   ],
+   "26": [
+    10,
+    11,
+    12
+   ],
+   "27": [
+    6,
+    7,
+    3
+   ],
+   "28": [
+    9,
+    11,
+    12
+   ],
+   "29": [
+    2,
+    1,
+    8
+   ],
+   "30": [
+    8,
+    9
+   ],
+   "31": [
+    8,
+    9,
+    13
+   ],
+   "32": [
+    8,
+    11,
+    12
+   ],
+   "33": [
+    12,
+    11,
+    10
+   ],
+   "34": [
+    12,
+    11,
+    10
+   ],
+   "35": [
+    3,
+    5,
+    13
+   ],
+   "36": [
+    6,
+    5,
+    7
+   ],
+   "37": [
+    12,
+    10,
+    11
+   ],
+   "38": [
+    3,
+    5,
+    7
+   ],
+   "39": [
+    5,
+    8,
+    13
+   ],
+   "40": [
+    11,
+    10,
+    1
+   ],
+   "41": [
+    7,
+    10,
+    11
+   ],
+   "42": [
+    7
+   ],
+   "43": [
+    13,
+    2,
+    7
+   ],
+   "44": [
+    2,
+    1,
+    13
+   ]
+  },
+  "en-de": {
+   "1": [
+    1,
+    2,
+    3
+   ],
+   "2": [
+    2,
+    1,
+    3
+   ],
+   "3": [
+    5,
+    6,
+    4
+   ],
+   "4": [
+    4,
+    6,
+    1
+   ],
+   "5": [
+    5,
+    6,
+    4
+   ],
+   "6": [
+    6,
+    5,
+    4
+   ],
+   "7": [
+    5,
+    6,
+    4
+   ],
+   "8": [
+    5,
+    6
+   ],
+   "9": [
+    5,
+    6
+   ],
+   "10": [
+    1,
+    2
+   ],
+   "11": [
+    1,
+    2,
+    3
+   ],
+   "12": [
+    6,
+    4,
+    5
+   ],
+   "13": [
+    6
+   ],
+   "14": [
+    5,
+    6
+   ],
+   "15": [
+    5
+   ],
+   "16": [
+    1,
+    3,
+    2
+   ],
+   "17": [
+    5,
+    6,
+    4
+   ],
+   "18": [
+    4,
+    6,
+    3
+   ],
+   "19": [
+    4,
+    6,
+    1
+   ],
+   "20": [
+    6
+   ],
+   "21": [
+    6,
+    4,
+    5
+   ],
+   "22": [
+    4,
+    6,
+    5
+   ],
+   "23": [
+    4,
+    6,
+    5
+   ],
+   "24": [
+    6,
+    4,
+    2
+   ],
+   "25": [
+    2
+   ],
+   "26": [],
+   "27": [
+    6,
+    5,
+    1
+   ],
+   "28": [
+    6,
+    5
+   ],
+   "29": [
+    2,
+    1
+   ],
+   "30": [],
+   "31": [
+    6,
+    4,
+    2
+   ],
+   "32": [],
+   "33": [
+    4,
+    3,
+    6
+   ],
+   "34": [
+    5,
+    6,
+    4
+   ],
+   "35": [
+    5,
+    6
+   ],
+   "36": [
+    6,
+    5,
+    4
+   ],
+   "37": [
+    4,
+    6,
+    2
+   ],
+   "38": [
+    5,
+    6,
+    4
+   ],
+   "39": [
+    4,
+    5,
+    3
+   ],
+   "40": [
+    2,
+    5,
+    1
+   ],
+   "41": [
+    4,
+    2,
+    1
+   ],
+   "42": [],
+   "43": [
+    3,
+    4,
+    1
+   ],
+   "44": [
+    3,
+    2,
+    1
+   ]
+  },
+  "en-es": {
+   "1": [
+    3,
+    4,
+    13
+   ],
+   "2": [
+    4,
+    3,
+    19
+   ],
+   "3": [
+    6,
+    17,
+    8
+   ],
+   "4": [
+    7,
+    16,
+    8
+   ],
+   "5": [
+    8,
+    9,
+    7
+   ],
+   "6": [
+    9,
+    8,
+    6
+   ],
+   "7": [
+    9,
+    6,
+    8
+   ],
+   "8": [
+    9,
+    6,
+    15
+   ],
+   "9": [
+    9,
+    26,
+    6
+   ],
+   "10": [
+    4,
+    19,
+    3
+   ],
+   "11": [
+    3,
+    19,
+    4
+   ],
+   "12": [
+    10,
+    7,
+    1
+   ],
+   "13": [
+    26,
+    20,
+    15
+   ],
+   "14": [
+    9,
+    23,
+    25
+   ],
+   "15": [
+    20,
+    10,
+    19
+   ],
+   "16": [
+    23,
+    26,
+    3
+   ],
+   "17": [
+    10,
+    20,
+    21
+   ],
+   "18": [
+    11,
+    12,
+    23
+   ],
+   "19": [
+    11,
+    12,
+    21
+   ],
+   "20": [
+    11,
+    12,
+    19
+   ],
+   "21": [
+    20,
+    11,
+    21
+   ],
+   "22": [
+    15,
+    12,
+    16
+   ],
+   "23": [
+    15,
+    17,
+    6
+   ],
+   "24": [
+    11,
+    20,
+    12
+   ],
+   "25": [
+    19,
+    21,
+    20
+   ],
+   "26": [
+    20,
+    21
+   ],
+   "27": [
+    25,
+    15,
+    6
+   ],
+   "28": [
+    11,
+    12,
+    20
+   ],
+   "29": [
+    19,
+    10,
+    4
+   ],
+   "30": [
+    10,
+    21,
+    20
+   ],
+   "31": [
+    21,
+    20,
+    10
+   ],
+   "32": [
+    21,
+    20,
+    10
+   ],
+   "33": [
+    10,
+    1,
+    20
+   ],
+   "34": [
+    20,
+    26,
+    8
+   ],
+   "35": [
+    9,
+    17,
+    25
+   ],
+   "36": [
+    8,
+    17,
+    7
+   ],
+   "37": [
+    20,
+    26,
+    18
+   ],
+   "38": [
+    25,
+    9,
+    24
+   ],
+   "39": [
+    24,
+    26,
+    23
+   ],
+   "40": [
+    26,
+    24,
+    12
+   ],
+   "41": [
+    26,
+    24,
+    18
+   ],
+   "42": [
+    27,
+    18
+   ],
+   "43": [
+    27,
+    28,
+    17
+   ],
+   "44": [
+    28,
+    4,
+    27
+   ]
+  },
+  "en-ru": {
+   "1": [
+    3,
+    4,
+    2
+   ],
+   "2": [
+    5,
+    3,
+    2
+   ],
+   "3": [
+    8,
+    10,
+    11
+   ],
+   "4": [
+    7,
+    8,
+    11
+   ],
+   "5": [
+    8,
+    10,
+    7
+   ],
+   "6": [
+    8,
+    10,
+    7
+   ],
+   "7": [
+    8,
+    10,
+    11
+   ],
+   "8": [
+    8,
+    10,
+    7
+   ],
+   "9": [
+    10,
+    8,
+    7
+   ],
+   "10": [
+    3
+   ],
+   "11": [
+    3,
+    6
+   ],
+   "12": [
+    9,
+    7,
+    8
+   ],
+   "13": [
+    8,
+    7,
+    9
+   ],
+   "14": [
+    8,
+    11,
+    7
+   ],
+   "15": [
+    9,
+    7
+   ],
+   "16": [
+    3,
+    4,
+    11
+   ],
+   "17": [
+    9,
+    8,
+    10
+   ],
+   "18": [
+    9,
+    2,
+    11
+   ],
+   "19": [
+    9,
+    7,
+    2
+   ],
+   "20": [
+    9
+   ],
+   "21": [
+    9,
+    4,
+    2
+   ],
+   "22": [
+    8,
+    2,
+    10
+   ],
+   "23": [
+    5,
+    10,
+    2
+   ],
+   "24": [
+    9,
+    4,
+    2
+   ],
+   "25": [
+    5,
+    9
+   ],
+   "26": [
+    9
+   ],
+   "27": [
+    10,
+    11,
+    8
+   ],
+   "28": [
+    9,
+    10,
+    6
+   ],
+   "29": [
+    5,
+    9,
+    3
+   ],
+   "30": [
+    9
+   ],
+   "31": [
+    9,
+    11,
+    6
+   ],
+   "32": [
+    9,
+    6
+   ],
+   "33": [
+    9,
+    2,
+    6
+   ],
+   "34": [
+    8,
+    9,
+    7
+   ],
+   "35": [
+    8,
+    7,
+    11
+   ],
+   "36": [
+    8,
+    10,
+    11
+   ],
+   "37": [
+    11,
+    7,
+    9
+   ],
+   "38": [
+    8,
+    11,
+    10
+   ],
+   "39": [
+    11,
+    8,
+    2
+   ],
+   "40": [
+    4,
+    3
+   ],
+   "41": [
+    11,
+    2,
+    4
+   ],
+   "42": [],
+   "43": [
+    6,
+    11,
+    2
+   ],
+   "44": [
+    6,
+    5,
+    3
+   ]
+  },
+  "en-nl": {
+   "1": [
+    1,
+    2,
+    4
+   ],
+   "2": [
+    2,
+    1,
+    4
+   ],
+   "3": [
+    3,
+    12,
+    5
+   ],
+   "4": [
+    4,
+    9,
+    5
+   ],
+   "5": [
+    5,
+    4,
+    9
+   ],
+   "6": [
+    5,
+    11,
+    3
+   ],
+   "7": [
+    12,
+    8,
+    3
+   ],
+   "8": [
+    12,
+    8,
+    11
+   ],
+   "9": [
+    12,
+    8,
+    11
+   ],
+   "10": [
+    11,
+    1,
+    2
+   ],
+   "11": [
+    1,
+    8,
+    2
+   ],
+   "12": [
+    7,
+    4,
+    9
+   ],
+   "13": [
+    8,
+    11,
+    12
+   ],
+   "14": [
+    6,
+    4,
+    5
+   ],
+   "15": [
+    7,
+    3,
+    10
+   ],
+   "16": [
+    1,
+    6,
+    7
+   ],
+   "17": [
+    7,
+    13,
+    3
+   ],
+   "18": [
+    7,
+    6,
+    10
+   ],
+   "19": [
+    7,
+    6,
+    4
+   ],
+   "20": [
+    7,
+    8,
+    1
+   ],
+   "21": [
+    7,
+    8,
+    6
+   ],
+   "22": [
+    4,
+    13,
+    6
+   ],
+   "23": [
+    8,
+    11,
+    13
+   ],
+   "24": [
+    7,
+    12,
+    2
+   ],
+   "25": [
+    2,
+    7
+   ],
+   "26": [
+    7
+   ],
+   "27": [
+    8,
+    10,
+    5
+   ],
+   "28": [
+    8,
+    7,
+    3
+   ],
+   "29": [
+    2,
+    7,
+    1
+   ],
+   "30": [
+    7
+   ],
+   "31": [
+    7,
+    6,
+    10
+   ],
+   "32": [
+    7,
+    6
+   ],
+   "33": [
+    7,
+    9,
+    4
+   ],
+   "34": [
+    11,
+    13,
+    8
+   ],
+   "35": [
+    11,
+    5,
+    3
+   ],
+   "36": [
+    9,
+    12,
+    4
+   ],
+   "37": [
+    11,
+    10,
+    8
+   ],
+   "38": [
+    5,
+    3,
+    11
+   ],
+   "39": [
+    4,
+    13,
+    6
+   ],
+   "40": [
+    3,
+    13,
+    2
+   ],
+   "41": [
+    10,
+    13,
+    11
+   ],
+   "42": [],
+   "43": [
+    9,
+    4,
+    10
+   ],
+   "44": [
+    2,
+    1,
+    9
+   ]
+  },
+  "en-pl": {
+   "1": [
+    2,
+    3,
+    4
+   ],
+   "2": [
+    3,
+    2,
+    4
+   ],
+   "3": [
+    5,
+    6,
+    1
+   ],
+   "4": [
+    4,
+    1,
+    5
+   ],
+   "5": [
+    5,
+    6,
+    4
+   ],
+   "6": [
+    6,
+    5,
+    4
+   ],
+   "7": [
+    6,
+    5,
+    4
+   ],
+   "8": [
+    6,
+    5,
+    4
+   ],
+   "9": [
+    6,
+    5,
+    1
+   ],
+   "10": [
+    2,
+    3
+   ],
+   "11": [
+    2,
+    3
+   ],
+   "12": [
+    4,
+    5,
+    6
+   ],
+   "13": [
+    6,
+    5,
+    4
+   ],
+   "14": [
+    6,
+    5,
+    4
+   ],
+   "15": [
+    2,
+    4
+   ],
+   "16": [
+    2,
+    6,
+    3
+   ],
+   "17": [
+    6,
+    5,
+    4
+   ],
+   "18": [
+    3,
+    4,
+    1
+   ],
+   "19": [
+    4,
+    5,
+    6
+   ],
+   "20": [
+    2
+   ],
+   "21": [
+    6,
+    1,
+    4
+   ],
+   "22": [
+    5,
+    4,
+    6
+   ],
+   "23": [
+    5,
+    3,
+    1
+   ],
+   "24": [
+    3,
+    1,
+    6
+   ],
+   "25": [],
+   "26": [],
+   "27": [
+    5,
+    2,
+    6
+   ],
+   "28": [],
+   "29": [
+    3,
+    2
+   ],
+   "30": [],
+   "31": [
+    4,
+    1,
+    6
+   ],
+   "32": [
+    6
+   ],
+   "33": [
+    1,
+    4,
+    3
+   ],
+   "34": [
+    6,
+    1,
+    5
+   ],
+   "35": [
+    5,
+    6,
+    4
+   ],
+   "36": [
+    5,
+    4,
+    6
+   ],
+   "37": [
+    4,
+    6,
+    5
+   ],
+   "38": [
+    6,
+    5,
+    1
+   ],
+   "39": [
+    5,
+    4,
+    6
+   ],
+   "40": [
+    3,
+    2,
+    6
+   ],
+   "41": [
+    3,
+    2,
+    1
+   ],
+   "42": [],
+   "43": [
+    2,
+    1,
+    5
+   ],
+   "44": [
+    3,
+    2,
+    1
+   ]
+  },
+  "en-ja": {
+   "1": [
+    1,
+    2,
+    4
+   ],
+   "2": [
+    2,
+    1,
+    4
+   ],
+   "3": [
+    3,
+    4,
+    1
+   ],
+   "4": [
+    4,
+    1,
+    3
+   ],
+   "5": [
+    4,
+    3,
+    1
+   ],
+   "6": [
+    3,
+    4,
+    1
+   ],
+   "7": [
+    3,
+    4,
+    1
+   ],
+   "8": [
+    3,
+    4
+   ],
+   "9": [
+    3
+   ],
+   "10": [
+    1,
+    2
+   ],
+   "11": [
+    1,
+    2
+   ],
+   "12": [
+    3,
+    4,
+    1
+   ],
+   "13": [
+    3
+   ],
+   "14": [
+    3
+   ],
+   "15": [
+    3
+   ],
+   "16": [
+    1
+   ],
+   "17": [
+    3,
+    4,
+    1
+   ],
+   "18": [
+    2,
+    3,
+    4
+   ],
+   "19": [
+    1,
+    2,
+    4
+   ],
+   "20": [
+    1,
+    3
+   ],
+   "21": [
+    3,
+    4,
+    2
+   ],
+   "22": [
+    4,
+    3,
+    2
+   ],
+   "23": [
+    4,
+    3,
+    2
+   ],
+   "24": [
+    3,
+    2,
+    4
+   ],
+   "25": [],
+   "26": [],
+   "27": [
+    1,
+    3,
+    4
+   ],
+   "28": [
+    3,
+    4
+   ],
+   "29": [
+    2,
+    1
+   ],
+   "30": [],
+   "31": [
+    3,
+    2,
+    1
+   ],
+   "32": [],
+   "33": [
+    2,
+    4,
+    1
+   ],
+   "34": [
+    4,
+    3,
+    2
+   ],
+   "35": [
+    3
+   ],
+   "36": [
+    4,
+    3,
+    1
+   ],
+   "37": [
+    3,
+    1,
+    2
+   ],
+   "38": [
+    3,
+    4
+   ],
+   "39": [
+    4,
+    1,
+    2
+   ],
+   "40": [
+    3,
+    2
+   ],
+   "41": [
+    2,
+    1,
+    3
+   ],
+   "42": [],
+   "43": [
+    1,
+    2,
+    4
+   ],
+   "44": [
+    2,
+    1,
+    4
+   ]
+  },
+  "it-fr": {
+   "1": [
+    1,
+    2,
+    4
+   ],
+   "2": [
+    2,
+    1,
+    4
+   ],
+   "3": [
+    2,
+    1,
+    13
+   ],
+   "4": [
+    5,
+    7,
+    6
+   ],
+   "5": [
+    5,
+    6,
+    3
+   ],
+   "6": [
+    3,
+    5,
+    6
+   ],
+   "7": [
+    4,
+    5,
+    7
+   ],
+   "8": [
+    8,
+    9,
+    12
+   ],
+   "9": [
+    12,
+    3,
+    13
+   ],
+   "10": [
+    5,
+    13,
+    7
+   ],
+   "11": [
+    5,
+    7,
+    6
+   ],
+   "12": [
+    9,
+    8,
+    11
+   ],
+   "13": [
+    9,
+    8,
+    12
+   ],
+   "14": [
+    5,
+    7,
+    8
+   ],
+   "15": [
+    5,
+    4,
+    7
+   ],
+   "16": [
+    6,
+    3,
+    5
+   ],
+   "17": [
+    5,
+    7,
+    6
+   ],
+   "18": [
+    3,
+    6,
+    5
+   ],
+   "19": [
+    7,
+    6,
+    5
+   ],
+   "20": [
+    3,
+    5,
+    4
+   ],
+   "21": [
+    8,
+    2,
+    9
+   ],
+   "22": [
+    10,
+    12,
+    8
+   ],
+   "23": [
+    13,
+    12,
+    5
+   ],
+   "24": [
+    11,
+    13,
+    5
+   ],
+   "25": [
+    11,
+    13,
+    12
+   ],
+   "26": [
+    2,
+    1,
+    13
+   ],
+   "27": [
+    2,
+    1,
+    7
+   ]
+  },
+  "it-de": {
+   "1": [
+    1,
+    2,
+    3
+   ],
+   "2": [
+    2,
+    1,
+    3
+   ],
+   "3": [
+    3,
+    1,
+    2
+   ],
+   "4": [
+    6,
+    5,
+    1
+   ],
+   "5": [
+    5,
+    6,
+    4
+   ],
+   "6": [
+    6,
+    5,
+    4
+   ],
+   "7": [
+    4,
+    6,
+    1
+   ],
+   "8": [
+    6,
+    5,
+    1
+   ],
+   "9": [
+    6,
+    5
+   ],
+   "10": [
+    5,
+    6,
+    4
+   ],
+   "11": [
+    1,
+    3,
+    5
+   ],
+   "12": [
+    6,
+    4,
+    5
+   ],
+   "13": [
+    6,
+    4,
+    5
+   ],
+   "14": [
+    1,
+    3,
+    6
+   ],
+   "15": [
+    1,
+    6,
+    3
+   ],
+   "16": [
+    6,
+    5,
+    4
+   ],
+   "17": [
+    4,
+    6,
+    5
+   ],
+   "18": [
+    5,
+    6,
+    4
+   ],
+   "19": [
+    6,
+    4,
+    5
+   ],
+   "20": [
+    6,
+    5,
+    4
+   ],
+   "21": [
+    2,
+    1,
+    3
+   ],
+   "22": [
+    3,
+    2,
+    1
+   ],
+   "23": [
+    3,
+    1,
+    6
+   ],
+   "24": [
+    4,
+    3,
+    6
+   ],
+   "25": [
+    3,
+    4,
+    5
+   ],
+   "26": [
+    3,
+    2,
+    1
+   ],
+   "27": [
+    3,
+    2,
+    1
+   ]
+  },
+  "it-es": {
+   "1": [
+    3,
+    4,
+    5
+   ],
+   "2": [
+    4,
+    3,
+    19
+   ],
+   "3": [
+    28,
+    27,
+    2
+   ],
+   "4": [
+    5,
+    22,
+    10
+   ],
+   "5": [
+    9,
+    8,
+    6
+   ],
+   "6": [
+    9,
+    8,
+    6
+   ],
+   "7": [
+    7,
+    8,
+    16
+   ],
+   "8": [
+    19,
+    10,
+    11
+   ],
+   "9": [
+    9,
+    15,
+    6
+   ],
+   "10": [
+    9,
+    26,
+    23
+   ],
+   "11": [
+    3,
+    2,
+    13
+   ],
+   "12": [
+    11,
+    12,
+    20
+   ],
+   "13": [
+    12,
+    11,
+    20
+   ],
+   "14": [
+    13,
+    14,
+    3
+   ],
+   "15": [
+    14,
+    13,
+    16
+   ],
+   "16": [
+    15,
+    9,
+    6
+   ],
+   "17": [
+    16,
+    7,
+    8
+   ],
+   "18": [
+    17,
+    6,
+    9
+   ],
+   "19": [
+    18,
+    8,
+    7
+   ],
+   "20": [
+    22,
+    5,
+    6
+   ],
+   "21": [
+    19,
+    10,
+    4
+   ],
+   "22": [
+    23,
+    28,
+    20
+   ],
+   "23": [
+    23,
+    26,
+    24
+   ],
+   "24": [
+    25,
+    24,
+    26
+   ],
+   "25": [
+    26,
+    24,
+    27
+   ],
+   "26": [
+    28,
+    2,
+    24
+   ],
+   "27": [
+    4,
+    28,
+    3
+   ]
+  },
+  "it-ru": {
+   "1": [
+    3,
+    5,
+    4
+   ],
+   "2": [
+    5,
+    3,
+    4
+   ],
+   "3": [
+    6,
+    3,
+    4
+   ],
+   "4": [
+    9,
+    11,
+    10
+   ],
+   "5": [
+    8,
+    10,
+    7
+   ],
+   "6": [
+    8,
+    10,
+    7
+   ],
+   "7": [
+    7,
+    11,
+    10
+   ],
+   "8": [
+    9,
+    10,
+    3
+   ],
+   "9": [
+    8,
+    10,
+    7
+   ],
+   "10": [
+    8,
+    7,
+    11
+   ],
+   "11": [
+    3,
+    4,
+    8
+   ],
+   "12": [
+    9,
+    6,
+    7
+   ],
+   "13": [
+    9,
+    6,
+    7
+   ],
+   "14": [
+    3,
+    7,
+    11
+   ],
+   "15": [
+    7,
+    8,
+    11
+   ],
+   "16": [
+    10,
+    8,
+    7
+   ],
+   "17": [
+    8,
+    7,
+    11
+   ],
+   "18": [
+    10,
+    8,
+    11
+   ],
+   "19": [
+    11,
+    10,
+    8
+   ],
+   "20": [
+    9,
+    6,
+    11
+   ],
+   "21": [
+    9,
+    5,
+    3
+   ],
+   "22": [
+    6,
+    9,
+    1
+   ],
+   "23": [
+    11,
+    9,
+    10
+   ],
+   "24": [
+    11,
+    2,
+    8
+   ],
+   "25": [
+    4,
+    6,
+    1
+   ],
+   "26": [
+    6,
+    4,
+    5
+   ],
+   "27": [
+    3,
+    5,
+    6
+   ]
+  },
+  "it-nl": {
+   "1": [
+    1,
+    2,
+    9
+   ],
+   "2": [
+    2,
+    1,
+    9
+   ],
+   "3": [
+    1,
+    2,
+    7
+   ],
+   "4": [
+    4,
+    7,
+    9
+   ],
+   "5": [
+    5,
+    4,
+    3
+   ],
+   "6": [
+    5,
+    11,
+    8
+   ],
+   "7": [
+    9,
+    4,
+    6
+   ],
+   "8": [
+    7,
+    11,
+    8
+   ],
+   "9": [
+    8,
+    11,
+    10
+   ],
+   "10": [
+    6,
+    5,
+    4
+   ],
+   "11": [
+    4,
+    9,
+    5
+   ],
+   "12": [
+    7,
+    8,
+    6
+   ],
+   "13": [
+    7,
+    6,
+    8
+   ],
+   "14": [
+    4,
+    1,
+    9
+   ],
+   "15": [
+    4,
+    6,
+    9
+   ],
+   "16": [
+    8,
+    5,
+    12
+   ],
+   "17": [
+    4,
+    9,
+    5
+   ],
+   "18": [
+    12,
+    3,
+    8
+   ],
+   "19": [
+    10,
+    9,
+    4
+   ],
+   "20": [
+    3,
+    4,
+    9
+   ],
+   "21": [
+    7,
+    2,
+    1
+   ],
+   "22": [
+    7,
+    6,
+    4
+   ],
+   "23": [
+    7,
+    4,
+    9
+   ],
+   "24": [
+    10,
+    6,
+    9
+   ],
+   "25": [
+    6,
+    7,
+    13
+   ],
+   "26": [
+    2,
+    7,
+    1
+   ],
+   "27": [
+    1,
+    2,
+    4
+   ]
+  },
+  "it-pl": {
+   "1": [
+    2,
+    3,
+    1
+   ],
+   "2": [
+    3,
+    2,
+    1
+   ],
+   "3": [
+    2,
+    3,
+    1
+   ],
+   "4": [
+    1,
+    4,
+    5
+   ],
+   "5": [
+    5,
+    6,
+    4
+   ],
+   "6": [
+    6,
+    5,
+    4
+   ],
+   "7": [
+    1,
+    4,
+    6
+   ],
+   "8": [
+    2,
+    6,
+    5
+   ],
+   "9": [
+    6,
+    5,
+    4
+   ],
+   "10": [
+    6,
+    5,
+    4
+   ],
+   "11": [
+    5,
+    2,
+    4
+   ],
+   "12": [
+    1,
+    4,
+    6
+   ],
+   "13": [
+    1,
+    4,
+    6
+   ],
+   "14": [
+    2,
+    4,
+    5
+   ],
+   "15": [
+    1,
+    4,
+    6
+   ],
+   "16": [
+    5,
+    6,
+    4
+   ],
+   "17": [
+    5,
+    4,
+    6
+   ],
+   "18": [
+    5,
+    6,
+    4
+   ],
+   "19": [
+    4,
+    5,
+    6
+   ],
+   "20": [
+    1,
+    4,
+    6
+   ],
+   "21": [
+    3,
+    2,
+    1
+   ],
+   "22": [
+    1,
+    3,
+    4
+   ],
+   "23": [
+    1,
+    5,
+    4
+   ],
+   "24": [
+    1,
+    6,
+    5
+   ],
+   "25": [
+    1,
+    6,
+    5
+   ],
+   "26": [
+    1,
+    3,
+    2
+   ],
+   "27": [
+    2,
+    3,
+    1
+   ]
+  },
+  "it-ja": {
+   "1": [
+    1,
+    2,
+    4
+   ],
+   "2": [
+    2,
+    1,
+    4
+   ],
+   "3": [
+    1,
+    2,
+    4
+   ],
+   "4": [
+    4,
+    3,
+    1
+   ],
+   "5": [
+    4,
+    3,
+    1
+   ],
+   "6": [
+    3,
+    4,
+    1
+   ],
+   "7": [
+    4,
+    1,
+    3
+   ],
+   "8": [
+    3,
+    4,
+    1
+   ],
+   "9": [
+    3,
+    4
+   ],
+   "10": [
+    3
+   ],
+   "11": [
+    1,
+    4,
+    2
+   ],
+   "12": [
+    3,
+    4,
+    2
+   ],
+   "13": [
+    3,
+    4,
+    2
+   ],
+   "14": [
+    1,
+    4,
+    2
+   ],
+   "15": [
+    4,
+    1,
+    3
+   ],
+   "16": [
+    3,
+    4,
+    1
+   ],
+   "17": [
+    4,
+    1,
+    3
+   ],
+   "18": [
+    3,
+    4,
+    2
+   ],
+   "19": [
+    3,
+    1,
+    2
+   ],
+   "20": [
+    3,
+    4,
+    1
+   ],
+   "21": [
+    2,
+    1,
+    4
+   ],
+   "22": [
+    2,
+    4,
+    1
+   ],
+   "23": [
+    4,
+    1,
+    2
+   ],
+   "24": [
+    4,
+    3,
+    1
+   ],
+   "25": [
+    4
+   ],
+   "26": [
+    2,
+    1,
+    4
+   ],
+   "27": [
+    2,
+    1,
+    4
+   ]
+  },
+  "fr-de": {
+   "1": [
+    1,
+    2,
+    4
+   ],
+   "2": [
+    2,
+    3,
+    1
+   ],
+   "3": [
+    5,
+    6,
+    4
+   ],
+   "4": [
+    4,
+    1,
+    6
+   ],
+   "5": [
+    6,
+    4,
+    5
+   ],
+   "6": [
+    6,
+    5,
+    4
+   ],
+   "7": [
+    4,
+    6,
+    1
+   ],
+   "8": [
+    6,
+    4,
+    1
+   ],
+   "9": [
+    6,
+    4,
+    5
+   ],
+   "10": [
+    6,
+    5,
+    3
+   ],
+   "11": [
+    4,
+    6,
+    3
+   ],
+   "12": [
+    6,
+    4,
+    3
+   ],
+   "13": [
+    3,
+    4,
+    6
+   ]
+  },
+  "fr-es": {
+   "1": [
+    3,
+    4,
+    19
+   ],
+   "2": [
+    4,
+    28,
+    27
+   ],
+   "3": [
+    6,
+    9,
+    17
+   ],
+   "4": [
+    1,
+    2,
+    16
+   ],
+   "5": [
+    9,
+    7,
+    8
+   ],
+   "6": [
+    8,
+    15,
+    17
+   ],
+   "7": [
+    18,
+    8,
+    7
+   ],
+   "8": [
+    10,
+    23,
+    19
+   ],
+   "9": [
+    11,
+    12,
+    20
+   ],
+   "10": [
+    20,
+    22,
+    19
+   ],
+   "11": [
+    26,
+    20,
+    21
+   ],
+   "12": [
+    26,
+    20,
+    21
+   ],
+   "13": [
+    23,
+    26,
+    24
+   ]
+  },
+  "fr-ru": {
+   "1": [
+    3,
+    4,
+    5
+   ],
+   "2": [
+    5,
+    6,
+    3
+   ],
+   "3": [
+    8,
+    10,
+    11
+   ],
+   "4": [
+    2,
+    1,
+    7
+   ],
+   "5": [
+    8,
+    7,
+    11
+   ],
+   "6": [
+    10,
+    8,
+    11
+   ],
+   "7": [
+    11,
+    8,
+    10
+   ],
+   "8": [
+    9,
+    7,
+    11
+   ],
+   "9": [
+    9,
+    6,
+    2
+   ],
+   "10": [
+    6,
+    9,
+    7
+   ],
+   "11": [
+    9,
+    11,
+    2
+   ],
+   "12": [
+    9,
+    11,
+    6
+   ],
+   "13": [
+    11,
+    10,
+    2
+   ]
+  },
+  "fr-nl": {
+   "1": [
+    1,
+    2,
+    9
+   ],
+   "2": [
+    2,
+    1,
+    9
+   ],
+   "3": [
+    3,
+    12,
+    5
+   ],
+   "4": [
+    13,
+    9,
+    4
+   ],
+   "5": [
+    4,
+    6,
+    5
+   ],
+   "6": [
+    8,
+    5,
+    9
+   ],
+   "7": [
+    10,
+    9,
+    4
+   ],
+   "8": [
+    7,
+    9,
+    6
+   ],
+   "9": [
+    7,
+    6,
+    10
+   ],
+   "10": [
+    13,
+    7,
+    10
+   ],
+   "11": [
+    7,
+    10,
+    13
+   ],
+   "12": [
+    7,
+    10,
+    6
+   ],
+   "13": [
+    10,
+    7,
+    4
+   ]
+  },
+  "fr-pl": {
+   "1": [
+    2,
+    3,
+    4
+   ],
+   "2": [
+    3,
+    2,
+    1
+   ],
+   "3": [
+    5,
+    6,
+    1
+   ],
+   "4": [
+    1,
+    4,
+    2
+   ],
+   "5": [
+    6,
+    5,
+    4
+   ],
+   "6": [
+    5,
+    6,
+    4
+   ],
+   "7": [
+    4,
+    5,
+    6
+   ],
+   "8": [
+    4,
+    5,
+    2
+   ],
+   "9": [
+    3,
+    4,
+    1
+   ],
+   "10": [
+    4,
+    1,
+    6
+   ],
+   "11": [
+    1,
+    6,
+    4
+   ],
+   "12": [
+    1,
+    4,
+    6
+   ],
+   "13": [
+    4,
+    5,
+    3
+   ]
+  },
+  "fr-ja": {
+   "1": [
+    1,
+    2,
+    4
+   ],
+   "2": [
+    2,
+    1,
+    4
+   ],
+   "3": [
+    3,
+    4,
+    1
+   ],
+   "4": [
+    4,
+    1,
+    3
+   ],
+   "5": [
+    4,
+    3,
+    1
+   ],
+   "6": [
+    3,
+    1,
+    4
+   ],
+   "7": [
+    1,
+    2,
+    4
+   ],
+   "8": [
+    1,
+    2,
+    4
+   ],
+   "9": [
+    3,
+    2,
+    4
+   ],
+   "10": [
+    3,
+    4,
+    2
+   ],
+   "11": [
+    4,
+    3,
+    2
+   ],
+   "12": [
+    3,
+    4,
+    2
+   ],
+   "13": [
+    2,
+    1,
+    4
+   ]
+  },
+  "de-es": {
+   "1": [
+    3,
+    13,
+    4
+   ],
+   "2": [
+    4,
+    19,
+    3
+   ],
+   "3": [
+    28,
+    27,
+    23
+   ],
+   "4": [
+    1,
+    2,
+    16
+   ],
+   "5": [
+    6,
+    9,
+    17
+   ],
+   "6": [
+    15,
+    8,
+    9
+   ]
+  },
+  "de-ru": {
+   "1": [
+    3,
+    4,
+    7
+   ],
+   "2": [
+    5,
+    3,
+    4
+   ],
+   "3": [
+    6,
+    3,
+    4
+   ],
+   "4": [
+    2,
+    1,
+    7
+   ],
+   "5": [
+    8,
+    10,
+    11
+   ],
+   "6": [
+    10,
+    8,
+    11
+   ]
+  },
+  "de-nl": {
+   "1": [
+    1,
+    4,
+    2
+   ],
+   "2": [
+    2,
+    1,
+    4
+   ],
+   "3": [
+    7,
+    1,
+    2
+   ],
+   "4": [
+    13,
+    9,
+    4
+   ],
+   "5": [
+    3,
+    12,
+    5
+   ],
+   "6": [
+    8,
+    12,
+    5
+   ]
+  },
+  "de-pl": {
+   "1": [
+    2,
+    4,
+    3
+   ],
+   "2": [
+    3,
+    2,
+    1
+   ],
+   "3": [
+    2,
+    1,
+    3
+   ],
+   "4": [
+    1,
+    4,
+    6
+   ],
+   "5": [
+    5,
+    6,
+    1
+   ],
+   "6": [
+    6,
+    5,
+    4
+   ]
+  },
+  "de-ja": {
+   "1": [
+    1,
+    4,
+    2
+   ],
+   "2": [
+    2,
+    1,
+    4
+   ],
+   "3": [
+    1,
+    2,
+    4
+   ],
+   "4": [
+    4,
+    1,
+    3
+   ],
+   "5": [
+    3,
+    4,
+    1
+   ],
+   "6": [
+    3,
+    4,
+    1
+   ]
+  },
+  "es-ru": {
+   "1": [
+    2,
+    9,
+    1
+   ],
+   "2": [
+    1,
+    2,
+    3
+   ],
+   "3": [
+    3,
+    4,
+    5
+   ],
+   "4": [
+    5,
+    3,
+    2
+   ],
+   "5": [
+    9,
+    3,
+    4
+   ],
+   "6": [
+    10,
+    8,
+    11
+   ],
+   "7": [
+    7,
+    8,
+    10
+   ],
+   "8": [
+    8,
+    10,
+    11
+   ],
+   "9": [
+    8,
+    10,
+    7
+   ],
+   "10": [
+    9,
+    7,
+    10
+   ],
+   "11": [
+    9,
+    6,
+    5
+   ],
+   "12": [
+    9,
+    6,
+    5
+   ],
+   "13": [
+    3,
+    11,
+    7
+   ],
+   "14": [
+    7,
+    8,
+    3
+   ],
+   "15": [
+    10,
+    8,
+    7
+   ],
+   "16": [
+    7,
+    8,
+    11
+   ],
+   "17": [
+    10,
+    8,
+    9
+   ],
+   "18": [
+    11,
+    7,
+    10
+   ],
+   "19": [
+    5,
+    9,
+    6
+   ],
+   "20": [
+    9,
+    6,
+    7
+   ],
+   "21": [
+    9,
+    6,
+    7
+   ],
+   "22": [
+    6,
+    11,
+    10
+   ],
+   "23": [
+    11,
+    10,
+    9
+   ],
+   "24": [
+    11,
+    2,
+    4
+   ],
+   "25": [
+    11
+   ],
+   "26": [
+    11,
+    4,
+    2
+   ],
+   "27": [
+    6,
+    11,
+    10
+   ],
+   "28": [
+    6,
+    5,
+    11
+   ]
+  },
+  "es-nl": {
+   "1": [
+    13,
+    7,
+    9
+   ],
+   "2": [
+    13,
+    1,
+    4
+   ],
+   "3": [
+    1,
+    2,
+    4
+   ],
+   "4": [
+    2,
+    1,
+    9
+   ],
+   "5": [
+    1,
+    4,
+    2
+   ],
+   "6": [
+    3,
+    12,
+    5
+   ],
+   "7": [
+    4,
+    9,
+    5
+   ],
+   "8": [
+    5,
+    9,
+    11
+   ],
+   "9": [
+    5,
+    3,
+    11
+   ],
+   "10": [
+    7,
+    4,
+    9
+   ],
+   "11": [
+    7,
+    3,
+    8
+   ],
+   "12": [
+    7,
+    8,
+    3
+   ],
+   "13": [
+    4,
+    9,
+    1
+   ],
+   "14": [
+    4,
+    9,
+    5
+   ],
+   "15": [
+    8,
+    5,
+    4
+   ],
+   "16": [
+    9,
+    4,
+    10
+   ],
+   "17": [
+    12,
+    3,
+    9
+   ],
+   "18": [
+    10,
+    9,
+    4
+   ],
+   "19": [
+    2,
+    7,
+    1
+   ],
+   "20": [
+    7,
+    10,
+    8
+   ],
+   "21": [
+    7,
+    6,
+    10
+   ],
+   "22": [
+    10,
+    3,
+    8
+   ],
+   "23": [
+    7,
+    6,
+    9
+   ],
+   "24": [
+    7,
+    2,
+    6
+   ],
+   "25": [
+    10,
+    5
+   ],
+   "26": [
+    10,
+    8,
+    12
+   ],
+   "27": [
+    7,
+    9,
+    10
+   ],
+   "28": [
+    2,
+    10,
+    6
+   ]
+  },
+  "es-pl": {
+   "1": [
+    1,
+    4,
+    6
+   ],
+   "2": [
+    1,
+    2,
+    4
+   ],
+   "3": [
+    2,
+    3,
+    4
+   ],
+   "4": [
+    3,
+    2,
+    4
+   ],
+   "5": [
+    2,
+    4,
+    3
+   ],
+   "6": [
+    5,
+    6,
+    1
+   ],
+   "7": [
+    4,
+    5,
+    6
+   ],
+   "8": [
+    6,
+    5,
+    4
+   ],
+   "9": [
+    6,
+    5,
+    4
+   ],
+   "10": [
+    4,
+    2,
+    5
+   ],
+   "11": [
+    3,
+    4,
+    6
+   ],
+   "12": [
+    3,
+    4,
+    2
+   ],
+   "13": [
+    4,
+    2,
+    5
+   ],
+   "14": [
+    4,
+    5,
+    1
+   ],
+   "15": [
+    5,
+    4,
+    6
+   ],
+   "16": [
+    4,
+    5,
+    1
+   ],
+   "17": [
+    5,
+    4,
+    6
+   ],
+   "18": [
+    4,
+    5,
+    2
+   ],
+   "19": [
+    3,
+    2,
+    4
+   ],
+   "20": [
+    4,
+    3,
+    6
+   ],
+   "21": [
+    4,
+    1,
+    6
+   ],
+   "22": [
+    4,
+    1,
+    6
+   ],
+   "23": [
+    3,
+    4,
+    2
+   ],
+   "24": [
+    3,
+    2,
+    5
+   ],
+   "25": [],
+   "26": [
+    1,
+    6,
+    5
+   ],
+   "27": [
+    2,
+    1,
+    4
+   ],
+   "28": [
+    3,
+    1,
+    2
+   ]
+  },
+  "es-ja": {
+   "1": [
+    4,
+    2,
+    3
+   ],
+   "2": [
+    4,
+    1,
+    2
+   ],
+   "3": [
+    1,
+    2,
+    4
+   ],
+   "4": [
+    2,
+    1,
+    4
+   ],
+   "5": [
+    1,
+    2,
+    3
+   ],
+   "6": [
+    3,
+    4,
+    1
+   ],
+   "7": [
+    1,
+    4,
+    2
+   ],
+   "8": [
+    4,
+    3,
+    1
+   ],
+   "9": [
+    3,
+    4,
+    1
+   ],
+   "10": [
+    1,
+    2,
+    4
+   ],
+   "11": [
+    3,
+    2,
+    4
+   ],
+   "12": [
+    3,
+    2,
+    1
+   ],
+   "13": [
+    1,
+    2,
+    4
+   ],
+   "14": [
+    1,
+    4,
+    2
+   ],
+   "15": [
+    3,
+    4,
+    1
+   ],
+   "16": [
+    4,
+    1,
+    3
+   ],
+   "17": [
+    3,
+    1,
+    2
+   ],
+   "18": [
+    1,
+    2,
+    3
+   ],
+   "19": [
+    2,
+    1,
+    3
+   ],
+   "20": [
+    3,
+    2,
+    4
+   ],
+   "21": [
+    3,
+    2
+   ],
+   "22": [
+    3,
+    2,
+    1
+   ],
+   "23": [
+    2,
+    1,
+    4
+   ],
+   "24": [
+    2,
+    1,
+    4
+   ],
+   "25": [],
+   "26": [
+    4,
+    2,
+    3
+   ],
+   "27": [
+    1,
+    2,
+    4
+   ],
+   "28": [
+    2,
+    1,
+    4
+   ]
+  },
+  "ru-nl": {
+   "1": [
+    13,
+    4,
+    5
+   ],
+   "2": [
+    13,
+    9,
+    4
+   ],
+   "3": [
+    1,
+    2,
+    4
+   ],
+   "4": [
+    1,
+    6,
+    9
+   ],
+   "5": [
+    2,
+    1,
+    13
+   ],
+   "6": [
+    7,
+    3,
+    2
+   ],
+   "7": [
+    4,
+    9,
+    5
+   ],
+   "8": [
+    5,
+    4,
+    3
+   ],
+   "9": [
+    7,
+    4,
+    5
+   ],
+   "10": [
+    8,
+    12,
+    5
+   ],
+   "11": [
+    10,
+    9,
+    4
+   ]
+  },
+  "ru-pl": {
+   "1": [
+    1,
+    5,
+    6
+   ],
+   "2": [
+    1,
+    2,
+    4
+   ],
+   "3": [
+    2,
+    3,
+    1
+   ],
+   "4": [
+    2,
+    1,
+    6
+   ],
+   "5": [
+    3,
+    2,
+    1
+   ],
+   "6": [
+    1,
+    3,
+    2
+   ],
+   "7": [
+    4,
+    1,
+    6
+   ],
+   "8": [
+    5,
+    6,
+    4
+   ],
+   "9": [
+    4,
+    5,
+    6
+   ],
+   "10": [
+    5,
+    6,
+    4
+   ],
+   "11": [
+    4,
+    5,
+    1
+   ]
+  },
+  "ru-ja": {
+   "1": [
+    4,
+    1,
+    2
+   ],
+   "2": [
+    4,
+    1,
+    2
+   ],
+   "3": [
+    1,
+    2,
+    4
+   ],
+   "4": [
+    1,
+    4,
+    2
+   ],
+   "5": [
+    2,
+    1,
+    4
+   ],
+   "6": [
+    3,
+    2,
+    1
+   ],
+   "7": [
+    4,
+    1,
+    3
+   ],
+   "8": [
+    4,
+    3,
+    1
+   ],
+   "9": [
+    4,
+    3,
+    1
+   ],
+   "10": [
+    3,
+    4,
+    1
+   ],
+   "11": [
+    3,
+    4,
+    1
+   ]
+  },
+  "nl-pl": {
+   "1": [
+    2,
+    3,
+    1
+   ],
+   "2": [
+    3,
+    2,
+    1
+   ],
+   "3": [
+    5,
+    6,
+    1
+   ],
+   "4": [
+    4,
+    5,
+    1
+   ],
+   "5": [
+    5,
+    6,
+    4
+   ],
+   "6": [
+    6,
+    4,
+    1
+   ],
+   "7": [
+    1,
+    4,
+    2
+   ],
+   "8": [
+    6,
+    5,
+    1
+   ],
+   "9": [
+    4,
+    1,
+    6
+   ],
+   "10": [
+    1,
+    4,
+    6
+   ],
+   "11": [
+    6,
+    5,
+    1
+   ],
+   "12": [
+    1,
+    6,
+    5
+   ],
+   "13": [
+    1,
+    4,
+    2
+   ]
+  },
+  "nl-ja": {
+   "1": [
+    1,
+    2,
+    4
+   ],
+   "2": [
+    2,
+    1,
+    4
+   ],
+   "3": [
+    3,
+    4,
+    1
+   ],
+   "4": [
+    4,
+    1,
+    2
+   ],
+   "5": [
+    4,
+    3,
+    1
+   ],
+   "6": [
+    4,
+    3,
+    1
+   ],
+   "7": [
+    4,
+    1,
+    2
+   ],
+   "8": [
+    3,
+    4,
+    1
+   ],
+   "9": [
+    4,
+    1,
+    2
+   ],
+   "10": [
+    3,
+    4,
+    1
+   ],
+   "11": [
+    3,
+    4,
+    1
+   ],
+   "12": [
+    3,
+    4,
+    1
+   ],
+   "13": [
+    4,
+    1,
+    2
+   ]
+  },
+  "pl-ja": {
+   "1": [
+    4,
+    3,
+    1
+   ],
+   "2": [
+    1,
+    2,
+    4
+   ],
+   "3": [
+    2,
+    1,
+    3
+   ],
+   "4": [
+    1,
+    4,
+    3
+   ],
+   "5": [
+    3,
+    4,
+    1
+   ],
+   "6": [
+    3,
+    4,
+    1
+   ]
+  }
+ },
+ "clusters": [
+  {
+   "id": 1,
+   "n_langs": 9,
+   "label": "Agrippina the Elder was born in 14 BC.",
+   "members": {
+    "en": [
+     1
+    ],
+    "it": [
+     1
+    ],
+    "fr": [
+     1
+    ],
+    "de": [
+     1
+    ],
+    "es": [
+     3
+    ],
+    "ru": [
+     3,
+     4
+    ],
+    "nl": [
+     1
+    ],
+    "pl": [
+     2
+    ],
+    "ja": [
+     1
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "n_langs": 9,
+   "label": "Agrippina the Elder died in AD 33.",
+   "members": {
+    "en": [
+     2,
+     43,
+     44
+    ],
+    "it": [
+     2,
+     3,
+     25,
+     26
+    ],
+    "fr": [
+     2
+    ],
+    "de": [
+     2,
+     3
+    ],
+    "es": [
+     4,
+     27,
+     28
+    ],
+    "ru": [
+     5,
+     6
+    ],
+    "nl": [
+     2
+    ],
+    "pl": [
+     3
+    ],
+    "ja": [
+     2
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "n_langs": 7,
+   "label": "The Latin form of Agrippina the Elder's name is given as Agrippina maior.",
+   "members": {
+    "fr": [
+     4
+    ],
+    "de": [
+     4
+    ],
+    "es": [
+     2
+    ],
+    "ru": [
+     1,
+     2
+    ],
+    "nl": [
+     13
+    ],
+    "pl": [
+     1
+    ],
+    "ja": [
+     4
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "n_langs": 6,
+   "label": "Agrippina the Elder was a prominent member of the Julio-Claudian dynasty.",
+   "members": {
+    "en": [
+     3
+    ],
+    "fr": [
+     3
+    ],
+    "de": [
+     5
+    ],
+    "es": [
+     6
+    ],
+    "nl": [
+     3
+    ],
+    "ja": [
+     3
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "n_langs": 6,
+   "label": "Agrippina the Elder was the daughter of Marcus Vipsanius Agrippa.",
+   "members": {
+    "en": [
+     4
+    ],
+    "it": [
+     7
+    ],
+    "es": [
+     7
+    ],
+    "ru": [
+     7
+    ],
+    "nl": [
+     4
+    ],
+    "pl": [
+     4
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "n_langs": 6,
+   "label": "Agrippina the Elder was the daughter of Julia the Elder.",
+   "members": {
+    "en": [
+     5
+    ],
+    "it": [
+     5
+    ],
+    "es": [
+     8
+    ],
+    "ru": [
+     8
+    ],
+    "nl": [
+     5
+    ],
+    "pl": [
+     5
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "n_langs": 6,
+   "label": "Germanicus was a second cousin of Agrippina the Elder.",
+   "members": {
+    "en": [
+     12,
+     17,
+     29
+    ],
+    "it": [
+     8,
+     21
+    ],
+    "fr": [
+     8
+    ],
+    "es": [
+     10,
+     19
+    ],
+    "ru": [
+     9
+    ],
+    "nl": [
+     7
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "n_langs": 6,
+   "label": "Julia the Elder was the daughter of the first Roman emperor, Augustus.",
+   "members": {
+    "en": [
+     6
+    ],
+    "it": [
+     6
+    ],
+    "fr": [
+     5
+    ],
+    "es": [
+     9
+    ],
+    "nl": [
+     6
+    ],
+    "pl": [
+     6
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "n_langs": 6,
+   "label": "Caligula, the future emperor, was a son of Vipsania Agrippina.",
+   "members": {
+    "it": [
+     16
+    ],
+    "fr": [
+     6
+    ],
+    "de": [
+     6
+    ],
+    "es": [
+     15
+    ],
+    "ru": [
+     10
+    ],
+    "nl": [
+     8
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "n_langs": 4,
+   "label": "Agrippina the Elder travelled with Germanicus throughout his career.",
+   "members": {
+    "en": [
+     18
+    ],
+    "it": [
+     12,
+     13
+    ],
+    "fr": [
+     9
+    ],
+    "es": [
+     12
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "n_langs": 3,
+   "label": "Lucius Aelius Sejanus was the Praetorian prefect.",
+   "members": {
+    "en": [
+     38,
+     39,
+     41
+    ],
+    "it": [
+     24
+    ],
+    "es": [
+     24,
+     25,
+     26
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "n_langs": 3,
+   "label": "Agrippina the Elder was the grandmother of Nero.",
+   "members": {
+    "fr": [
+     7
+    ],
+    "ru": [
+     11
+    ],
+    "nl": [
+     10
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "n_langs": 3,
+   "label": "Agrippina the Younger was a daughter of Vipsania Agrippina.",
+   "members": {
+    "it": [
+     17
+    ],
+    "es": [
+     16
+    ],
+    "nl": [
+     9
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "n_langs": 2,
+   "label": "Following the deaths of Lucius and Gaius Caesar, Germanicus was made the adoptive son of Tiberius.",
+   "members": {
+    "en": [
+     13,
+     15
+    ],
+    "it": [
+     9
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "n_langs": 2,
+   "label": "Agrippina the Elder transported the ashes of Germanicus to Rome.",
+   "members": {
+    "en": [
+     31
+    ],
+    "es": [
+     20,
+     21
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "n_langs": 2,
+   "label": "Agrippina the Elder was vocal in claims that Germanicus was murdered.",
+   "members": {
+    "en": [
+     33
+    ],
+    "fr": [
+     10
+    ]
+   }
+  },
+  {
+   "id": 17,
+   "n_langs": 2,
+   "label": "Vipsania Agrippina gave birth to nine children.",
+   "members": {
+    "it": [
+     14,
+     15
+    ],
+    "es": [
+     13,
+     14
+    ]
+   }
+  },
+  {
+   "id": 18,
+   "n_langs": 2,
+   "label": "Agrippina the Younger was the wife of the emperor Claudius.",
+   "members": {
+    "it": [
+     18
+    ],
+    "es": [
+     17
+    ]
+   }
+  },
+  {
+   "id": 19,
+   "n_langs": 2,
+   "label": "Agrippina the Younger was the mother of the emperor Nero.",
+   "members": {
+    "it": [
+     19
+    ],
+    "es": [
+     18
+    ]
+   }
+  },
+  {
+   "id": 20,
+   "n_langs": 2,
+   "label": "Vipsania Agrippina was one of the most important women of the Roman Empire.",
+   "members": {
+    "it": [
+     20
+    ],
+    "es": [
+     22
+    ]
+   }
+  },
+  {
+   "id": 21,
+   "n_langs": 2,
+   "label": "Vipsania Agrippina became an enemy of Tiberius.",
+   "members": {
+    "it": [
+     23
+    ],
+    "es": [
+     23
+    ]
+   }
+  },
+  {
+   "id": 22,
+   "n_langs": 1,
+   "label": "Lucius and Gaius Caesar were brothers of Agrippina the Elder.",
+   "members": {
+    "en": [
+     7
+    ]
+   }
+  },
+  {
+   "id": 23,
+   "n_langs": 1,
+   "label": "Lucius and Gaius Caesar were the adoptive sons of Augustus.",
+   "members": {
+    "en": [
+     8
+    ]
+   }
+  },
+  {
+   "id": 24,
+   "n_langs": 1,
+   "label": "Lucius and Gaius Caesar were the heirs of Augustus until their deaths.",
+   "members": {
+    "en": [
+     9
+    ]
+   }
+  },
+  {
+   "id": 25,
+   "n_langs": 1,
+   "label": "Lucius Caesar died in AD 2.",
+   "members": {
+    "en": [
+     10
+    ]
+   }
+  },
+  {
+   "id": 26,
+   "n_langs": 1,
+   "label": "Gaius Caesar died in AD 4.",
+   "members": {
+    "en": [
+     11
+    ]
+   }
+  },
+  {
+   "id": 27,
+   "n_langs": 1,
+   "label": "Tiberius was the stepson of Augustus.",
+   "members": {
+    "en": [
+     14
+    ]
+   }
+  },
+  {
+   "id": 28,
+   "n_langs": 1,
+   "label": "In AD 4, Tiberius was adopted by Augustus.",
+   "members": {
+    "en": [
+     16
+    ]
+   }
+  },
+  {
+   "id": 29,
+   "n_langs": 1,
+   "label": "Agrippina the Elder took her children wherever she and Germanicus went.",
+   "members": {
+    "en": [
+     19
+    ]
+   }
+  },
+  {
+   "id": 30,
+   "n_langs": 1,
+   "label": "In AD 14, Germanicus was deployed in Gaul as a governor and general.",
+   "members": {
+    "en": [
+     20
+    ]
+   }
+  },
+  {
+   "id": 31,
+   "n_langs": 1,
+   "label": "While Germanicus was in Gaul, Augustus sent Gaius to stay with Agrippina the Elder.",
+   "members": {
+    "en": [
+     21
+    ]
+   }
+  },
+  {
+   "id": 32,
+   "n_langs": 1,
+   "label": "Agrippina the Elder dressed her son Gaius in a little soldier's outfit.",
+   "members": {
+    "en": [
+     22
+    ]
+   }
+  },
+  {
+   "id": 33,
+   "n_langs": 1,
+   "label": "Gaius earned the nickname \"Caligula\" (\"little soldier's boots\").",
+   "members": {
+    "en": [
+     23
+    ]
+   }
+  },
+  {
+   "id": 34,
+   "n_langs": 1,
+   "label": "Agrippina the Elder and Germanicus spent three years in Gaul before returning to Rome.",
+   "members": {
+    "en": [
+     24
+    ]
+   }
+  },
+  {
+   "id": 35,
+   "n_langs": 1,
+   "label": "Germanicus was awarded a triumph on 26 May AD 17 to commemorate his victories.",
+   "members": {
+    "en": [
+     25
+    ]
+   }
+  },
+  {
+   "id": 36,
+   "n_langs": 1,
+   "label": "The year after the triumph, Germanicus was sent to govern the eastern provinces.",
+   "members": {
+    "en": [
+     26
+    ]
+   }
+  },
+  {
+   "id": 37,
+   "n_langs": 1,
+   "label": "Gnaeus Calpurnius Piso was governor of Syria.",
+   "members": {
+    "en": [
+     27
+    ]
+   }
+  },
+  {
+   "id": 38,
+   "n_langs": 1,
+   "label": "While Germanicus was active in his administration, Gnaeus Calpurnius Piso began feuding with Germanicus.",
+   "members": {
+    "en": [
+     28
+    ]
+   }
+  },
+  {
+   "id": 39,
+   "n_langs": 1,
+   "label": "Germanicus was cremated in Antioch.",
+   "members": {
+    "en": [
+     30
+    ]
+   }
+  },
+  {
+   "id": 40,
+   "n_langs": 1,
+   "label": "The ashes of Germanicus were interred at the Mausoleum of Augustus.",
+   "members": {
+    "en": [
+     32
+    ]
+   }
+  },
+  {
+   "id": 41,
+   "n_langs": 1,
+   "label": "Agrippina the Elder's claims that Germanicus was murdered were intended to promote Drusus Julius Caesar as heir.",
+   "members": {
+    "en": [
+     34
+    ]
+   }
+  },
+  {
+   "id": 42,
+   "n_langs": 1,
+   "label": "Drusus Julius Caesar was the son of Tiberius.",
+   "members": {
+    "en": [
+     35
+    ]
+   }
+  },
+  {
+   "id": 43,
+   "n_langs": 1,
+   "label": "Livia was the stepgrandmother of Agrippina the Elder.",
+   "members": {
+    "en": [
+     36
+    ]
+   }
+  },
+  {
+   "id": 44,
+   "n_langs": 1,
+   "label": "After Germanicus's death, Agrippina the Elder supported the cause of her sons Nero and Drusus Caesar.",
+   "members": {
+    "en": [
+     37
+    ]
+   }
+  },
+  {
+   "id": 45,
+   "n_langs": 1,
+   "label": "Beginning in AD 26, Sejanus eliminated supporters of Agrippina the Elder's family with accusations of treason and sexual misconduct.",
+   "members": {
+    "en": [
+     40
+    ]
+   }
+  },
+  {
+   "id": 46,
+   "n_langs": 1,
+   "label": "Nero was exiled to Pontia.",
+   "members": {
+    "en": [
+     42
+    ]
+   }
+  },
+  {
+   "id": 47,
+   "n_langs": 1,
+   "label": "Agripina la Mayor is also known in Latin as Agrippina Germanici.",
+   "members": {
+    "es": [
+     1
+    ]
+   }
+  },
+  {
+   "id": 48,
+   "n_langs": 1,
+   "label": "Agripina la Mayor was a Roman woman of the 1st century AD.",
+   "members": {
+    "es": [
+     5
+    ]
+   }
+  },
+  {
+   "id": 49,
+   "n_langs": 1,
+   "label": "Agripina la Mayor accompanied Germanicus in his civil and military postings in Germania.",
+   "members": {
+    "es": [
+     11
+    ]
+   }
+  },
+  {
+   "id": 50,
+   "n_langs": 1,
+   "label": "Agrippina the Elder's claim about Germanicus's assassination earned her the anger of the praetorian prefect Sejanus.",
+   "members": {
+    "fr": [
+     11
+    ]
+   }
+  },
+  {
+   "id": 51,
+   "n_langs": 1,
+   "label": "Agrippina the Elder's claim about Germanicus's assassination earned her the anger of Emperor Tiberius.",
+   "members": {
+    "fr": [
+     12
+    ]
+   }
+  },
+  {
+   "id": 52,
+   "n_langs": 1,
+   "label": "Emperor Tiberius had Agrippina the Elder exiled.",
+   "members": {
+    "fr": [
+     13
+    ]
+   }
+  },
+  {
+   "id": 53,
+   "n_langs": 1,
+   "label": "Vipsania Agrippina was a Roman noblewoman.",
+   "members": {
+    "it": [
+     4
+    ]
+   }
+  },
+  {
+   "id": 54,
+   "n_langs": 1,
+   "label": "Tiberius was the adoptive son and heir of Augustus.",
+   "members": {
+    "it": [
+     10
+    ]
+   }
+  },
+  {
+   "id": 55,
+   "n_langs": 1,
+   "label": "Vipsania Agrippina was of noble birth.",
+   "members": {
+    "it": [
+     11
+    ]
+   }
+  },
+  {
+   "id": 56,
+   "n_langs": 1,
+   "label": "After her husband's death, Vipsania Agrippina fell out of favor.",
+   "members": {
+    "it": [
+     22
+    ]
+   }
+  },
+  {
+   "id": 57,
+   "n_langs": 1,
+   "label": "Vipsania Agrippina died at about forty-seven years of age.",
+   "members": {
+    "it": [
+     27
+    ]
+   }
+  },
+  {
+   "id": 58,
+   "n_langs": 1,
+   "label": "Vipsania Agrippina maior was the mother of Nero Julius Caesar, Drusus Julius Caesar, Caligula, Agrippina the Younger, Julia Drusilla and Julia Livilla.",
+   "members": {
+    "nl": [
+     11
+    ]
+   }
+  },
+  {
+   "id": 59,
+   "n_langs": 1,
+   "label": "Vipsania Agrippina maior was the sister-in-law of Claudius and of Livilla.",
+   "members": {
+    "nl": [
+     12
+    ]
+   }
+  }
+ ],
+ "contrasts": [
+  {
+   "a_lang": "ru",
+   "b_lang": "ja",
+   "a_id": 1,
+   "b_id": 4,
+   "relation": "contradiction",
+   "field": "name",
+   "a_value": "Vipsania Agrippina",
+   "b_value": "Julia Vipsania Agrippina"
+  }
+ ],
+ "contrast_topics": [
+  {
+   "field": "name",
+   "fields": [
+    "name"
+   ],
+   "label": "The article subject's full name is Vipsania Agrippina (Випсания Агриппина).",
+   "n_pairs": 1,
+   "languages": [
+    {
+     "lang": "ru",
+     "values": [
+      {
+       "value": "Vipsania Agrippina",
+       "quote": "Випса́ния Агриппи́на (Vipsania Agrippina, часто — Агриппи́на Ста́ршая; 14 год до н. э., Афины, Древняя Греция — 18 10 33, Пандатерия, Римская империя) — дочь Марка Випсания Агриппы и Юлии Старшей, жена Германика, мать императора Калигулы, бабушка императора Нерона."
+      }
+     ]
+    },
+    {
+     "lang": "ja",
+     "values": [
+      {
+       "value": "Julia Vipsania Agrippina",
+       "quote": "正式な名前はユリア・ウィプサニア・アグリッピーナ（Julia Vipsania Agrippina）。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "hedged": [
+  {
+   "lang": "it",
+   "id": 8,
+   "fact": "Vipsania Agrippina married Germanicus Julius Caesar at about twenty years of age.",
+   "quote": "Figlia di Giulia maggiore, a sua volta figlia del primo imperatore romano Augusto, e del generale Marco Vipsanio Agrippa, Agrippina maggiore andò in sposa all'età di circa vent'anni a Germanico Giulio Cesare, figlio adottivo del futuro imperatore Tiberio, a sua volta figlio adottivo ed erede di Augusto."
+  },
+  {
+   "lang": "it",
+   "id": 27,
+   "fact": "Vipsania Agrippina died at about forty-seven years of age.",
+   "quote": "Dopo essere stata una delle donne più importanti dell'impero, cadde in disgrazia in seguito alla prematura morte del marito, avvenuta nel 19. Agrippina finì per inimicarsi il suocero Tiberio e il suo prefetto del pretorio Seiano e, a causa delle trame di quest'ultimo, fu esiliata a Ventotene, dove morì all'età di circa quarantasette anni."
+  },
+  {
+   "lang": "nl",
+   "id": 1,
+   "fact": "Vipsania Agrippina maior was born around 14 BC.",
+   "quote": "Geboorte - dood: ca. 14 v.Chr.-33 na Chr. Namen-bij geboorte-kortweg: -Vipsania Agrippina maior-Agrippina de Oudere-Agrippina maior Dochter van: AgrippaJulia Caesaris maior Gehuwd met: Germanicus Moeder van: -Nero Julius Caesar-Drusus Julius Caesar-Caligula-Agrippina de Jongere-Julia Drusilla-Julia Livilla Grootmoeder van: Nero Schoonzuster van: -Claudius-Livilla Vipsania Agrippina maior (ca. 14 v.Chr. — 18 oktober 33 n.Chr.) was een belangrijk lid van de Julisch-Claudische dynastie als dochter van Agrippa en Julia, kleindochter van Augustus langs moederskant, echtgenote van Germanicus, moeder van de latere princeps Gaius Caesar \"Caligula\" en Agrippina minor, en grootmoeder van de latere princeps Nero."
+  },
+  {
+   "lang": "pl",
+   "id": 2,
+   "fact": "Agrippina the Elder was born circa 14 BC.",
+   "quote": "Vipsania Agrippina Maior, ur. ok. 14 p.n.e., zm. 18 października 33 n.e.) – córka Marka Agrypy i Julii, córki Augusta."
+  }
+ ],
+ "params": {
+  "k": 3,
+  "min_sim": 0.35,
+  "model": "anthropic/claude-haiku-5.5",
+  "judge_model": "anthropic/claude-haiku-5.5",
+  "judge_mode": "pairwise"
+ },
+ "qid": "Q229413"
+}

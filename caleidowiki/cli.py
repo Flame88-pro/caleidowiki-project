@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 from collections import Counter
 import os
 import re
@@ -300,8 +301,8 @@ def cmd_history(args: argparse.Namespace) -> int:
 
 def cmd_run(args: argparse.Namespace) -> int:
     """The whole chain on one article: the layers without a model, then (if a
-    key is available) lead and body within a spending cap, the edit history,
-    and the report.
+    key is available) lead, body and the judgement of the edit history within
+    one spending cap, and the report.
 
     Output, read by the web page (web.py): a header line
     `== CaleidoWiki on <QID>: ...`, then one line per step,
@@ -317,24 +318,44 @@ def cmd_run(args: argparse.Namespace) -> int:
     since = args.since or (date.today() - timedelta(days=730)).isoformat()
     has_key = bool(os.environ.get("OPENROUTER_API_KEY") or os.environ.get("ANTHROPIC_API_KEY"))
     use_model = has_key and not args.no_model
-    steps: list[tuple[str, list[str]]] = [
-        ("structure", ["structure", *common]),
-        ("tables", ["tables", *common]),
-        ("work lists", ["works", *common]),
+    hist_langs = [x.strip() for x in args.history_langs.split(",") if x.strip()]
+    # One cap for the whole analysis. The lead takes at most a quarter, each
+    # edit history keeps a reserve for judging rewritten sentences, the body
+    # gets what is left; what a step does not spend passes to the next ones.
+    hist_reserve = min(0.10, args.max_usd / 10) if use_model else 0.0
+    steps: list[tuple[str, list[str], str]] = [
+        ("structure", ["structure", *common], ""),
+        ("tables", ["tables", *common], ""),
+        ("work lists", ["works", *common], ""),
     ]
     if use_model:
-        lead_cap = min(0.3, args.max_usd / 4)
-        steps.append(("lead", ["incipit", *common, "--max-usd", f"{lead_cap:.2f}"]))
-        steps.append(("body", ["body", *common, "--max-usd", f"{args.max_usd - lead_cap:.2f}", "--workers", str(args.workers)]))
-    for l in [x.strip() for x in args.history_langs.split(",") if x.strip()]:
-        h = ["history", qid, "--lang", l, "--since", since, "--out", args.out]
-        if use_model:
-            h += ["--judge", "--max-usd", "0.10"]
-        steps.append((f"history {l}", h))
+        steps.append(("lead", ["incipit", *common], "lead"))
+        steps.append(("body", ["body", *common, "--workers", str(args.workers)], "body"))
+    for l in hist_langs:
+        steps.append((f"history {l}", ["history", qid, "--lang", l, "--since", since, "--out", args.out],
+                      "history" if use_model else ""))
     print(f"== CaleidoWiki on {qid}: languages {args.langs}, pivot {args.pivot}"
           + (f", model within {args.max_usd:.2f} $" if use_model else ", no model (no key, or --no-model)"))
-    failed = []
-    for name, argv in steps:
+    cents = lambda x: math.floor(max(0.0, x) * 100 + 1e-6) / 100
+    spent, hist_left, failed = 0.0, len(hist_langs), []
+    for name, argv, kind in steps:
+        left = args.max_usd - spent
+        if kind == "lead":
+            cap = cents(min(0.3, args.max_usd / 4, left - hist_reserve * hist_left))
+        elif kind == "body":
+            cap = cents(left - hist_reserve * hist_left)
+        elif kind == "history":
+            cap = cents(min(0.10, left / hist_left))
+            hist_left -= 1
+        if kind in ("lead", "body") and cap < 0.01:
+            print(f"  {name:18} FAILED")
+            print("      spending cap of the analysis used up")
+            failed.append(name)
+            continue
+        if kind == "history" and cap >= 0.01:
+            argv = [*argv, "--judge"]
+        if kind and cap >= 0.01:
+            argv = [*argv, "--max-usd", f"{cap:.2f}"]
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
             try:
@@ -344,11 +365,19 @@ def cmd_run(args: argparse.Namespace) -> int:
                 print(f"error: {type(ex).__name__}: {ex}")
         lines = [x for x in buf.getvalue().splitlines() if x.strip()]
         cost = next((x for x in reversed(lines) if " via " in x and "$" in x), "")
+        m = re.search(r"([\d.]+) \$ (?:charged|estimated)", cost)
+        if m:
+            spent += float(m.group(1))
         print(f"  {name:18} {'ok' if rc == 0 else 'FAILED'}" + (f"  ({cost.strip()})" if cost else ""))
         if rc != 0:
             failed.append(name)
             print("      " + (lines[-1][:200] if lines else ""))
     rc = main(base + ["report", "--data", args.out, "--out", args.site, "--lang", args.lang])   # all articles: the index stays complete
+    if use_model:
+        print(f"model spending of the analysis: {spent:.4f} $ of {args.max_usd:.2f} $")
+    if args.record_spend:   # runs outside the web page count towards its daily and monthly caps
+        from .web import append_spend
+        append_spend(Path(args.out) / "web_spend.jsonl", qid, args.ref, spent, "failed" if failed else "done")
     if failed:
         print("failed steps: " + ", ".join(failed))
     return 1 if failed else rc
@@ -550,7 +579,7 @@ def cmd_golden(args: argparse.Namespace) -> int:
             rows = golden.read_human(rev) if rev.exists() else []
             if rows:
                 print(f"  human review: {golden.human_agreement(rows)}")
-            if args.data == "data":   # the files in golden/ describe the reference pipeline, not the experiments
+            if Path(args.data) == out / "runs":   # the files in golden/ describe the published runs, not the experiments
                 (d / "scores.txt").write_text(golden.format_scores(sc) + "\n", encoding="utf-8")
                 if not rows:
                     golden.write_review(rev, res, annotations)
@@ -675,7 +704,10 @@ def main(argv: list[str] | None = None) -> int:
     a.add_argument("ref", help="as for fetch")
     a.add_argument("--langs", default=DEFAULT_LANGS)
     a.add_argument("--pivot", default="en")
-    a.add_argument("--max-usd", type=float, default=0.5, help="overall spending cap for lead and body (default 0.50)")
+    a.add_argument("--max-usd", type=float, default=0.5, help="spending cap of the whole analysis: lead, body and edit history (default 0.50)")
+    a.add_argument("--record-spend", action="store_true",
+                   help="add the spending to the ledger of the web page (web_spend.jsonl in --out), "
+                        "so that it counts towards its daily and monthly caps")
     a.add_argument("--no-model", action="store_true", help="only the layers without a model")
     a.add_argument("--history-langs", default="it,en", help="languages whose edit history is analysed (default it,en)")
     a.add_argument("--since", help="start of the edit history, YYYY-MM-DD (default: two years ago)")

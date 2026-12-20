@@ -193,6 +193,19 @@ def run_command(job: Job, data: str, site: str, cache: str | None, lang: str = "
                    "--max-usd", f"{job.max_usd:.2f}", "--out", data, "--site", site, "--lang", norm(lang)]
 
 
+def append_spend(ledger, qid: str, ref: str, usd: float, state: str, now: datetime | None = None) -> None:
+    """Add one analysis to the spending ledger. Only the analysis itself is
+    recorded (UTC date and time, article, amount, outcome): nothing about who
+    asked for it."""
+    ledger = Path(ledger)
+    ledger.parent.mkdir(parents=True, exist_ok=True)
+    now = now or datetime.now(timezone.utc)
+    row = {"date": now.date().isoformat(), "time": now.strftime("%H:%M"), "qid": qid,
+           "ref": ref, "usd": round(usd, 4), "state": state}
+    with ledger.open("a", encoding="utf-8") as f:
+        f.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+
 class Runner:
     """Queue of analyses: one at a time, in a child process.
 
@@ -260,13 +273,7 @@ class Runner:
             return self._budget()["refused"]
 
     def _record(self, job: Job) -> None:
-        # Only the analysis itself is recorded: nothing about who asked for it.
-        self.ledger.parent.mkdir(parents=True, exist_ok=True)
-        now = self.now()
-        row = {"date": now.date().isoformat(), "time": now.strftime("%H:%M"), "qid": job.qid,
-               "ref": job.ref, "usd": round(job.usd, 4), "state": job.state}
-        with self.ledger.open("a", encoding="utf-8") as f:
-            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+        append_spend(self.ledger, job.qid, job.ref, job.usd, job.state, self.now())
 
     # -- queue -----------------------------------------------------------
     def submit(self, ref: str, langs: str, history_langs: str, max_usd: float | None = None) -> Job:

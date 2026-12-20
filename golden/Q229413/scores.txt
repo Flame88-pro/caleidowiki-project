@@ -1,26 +1,25 @@
 direction        facts linked  pair=  judg.=    extr.miss   retr.miss judg.none   spur.  contr.gold/found contr.pipe/true
-en->it              44     17  76.5%   84.6%            0           1         3       3     0/0         0/0
-it->en              27     20  65.0%   46.2%            0           0         0       0     0/0         0/0
-en->de              44      4 100.0%   75.0%            0           0         0       1     0/0         0/0
+en->it              44     17  88.2%   80.0%            0           1         1       3     0/0         0/0
+it->en              27     20  70.0%   71.4%            0           0         0       0     0/0         0/0
+en->de              44      4 100.0%   75.0%            0           0         0       0     0/0         0/0
 de->en               6      5  80.0%   50.0%            1           0         0       0     0/0         0/0
 en->ru              44      6 100.0%   83.3%            0           0         0       0     0/0         0/0
 ru->en              11      7  85.7%   83.3%            2           0         0       0     0/0         0/0
-it->es              27     23  95.7%   72.7%            0           0         0       1     0/0         0/0
-es->it              28     23  95.7%   68.2%            1           0         0       0     0/0         0/0
-TOTAL              231    105  85.7%   70.0%            4           1         3       5     0/0         0/0
+it->es              27     23  95.7%   68.2%            0           0         0       1     0/0         0/0
+es->it              28     23  95.7%   77.3%            1           0         0       0     0/0         0/0
+TOTAL              231    105  88.6%   74.2%            4           1         1       4     0/0         0/0
 
 confusion (gold|pipeline) on matching pairs:
-  same|same                                32
-  a_more_specific|a_more_specific          12
+  same|same                                33
+  a_more_specific|a_more_specific          15
   b_more_specific|b_more_specific          11
-  complementary|complementary              8
-  same|b_more_specific                     7
-  a_more_specific|complementary            4
+  complementary|complementary              10
+  same|b_more_specific                     8
   a_more_specific|same                     4
   b_more_specific|same                     4
   complementary|b_more_specific            3
+  a_more_specific|complementary            1
   complementary|same                       1
-  same|complementary                       1
   complementary|a_more_specific            1
-  b_more_specific|a_more_specific          1
+  b_more_specific|complementary            1
   same|a_more_specific                     1

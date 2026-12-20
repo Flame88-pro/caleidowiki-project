@@ -1,0 +1,3382 @@
+{
+ "languages": {
+  "en": {
+   "title": "Coin grading",
+   "revid": 1375171239,
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375171239",
+   "lead_text": "Coin grading is the process of determining the grade or condition of a coin, one of the key factors in determining its collectible value. Several grading systems have been developed. Certification services professionally grade coins for tiered fees. The grading scale ranges from 1-70.",
+   "sentences": [
+    "Coin grading is the process of determining the grade or condition of a coin, one of the key factors in determining its collectible value.",
+    "Several grading systems have been developed.",
+    "Certification services professionally grade coins for tiered fees.",
+    "The grading scale ranges from 1-70."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "Coin grading is the process of determining the grade or condition of a coin.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Coin grading is the process of determining the grade or condition of a coin, one of the key factors in determining its collectible value."
+    },
+    {
+     "id": 2,
+     "sent": [
+      1
+     ],
+     "fact": "The grade or condition of a coin is one of the key factors in determining its collectible value.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Coin grading is the process of determining the grade or condition of a coin, one of the key factors in determining its collectible value."
+    },
+    {
+     "id": 3,
+     "sent": [
+      2
+     ],
+     "fact": "Several grading systems for coins have been developed.",
+     "type": "number",
+     "hedged": false,
+     "quote": "Several grading systems have been developed."
+    },
+    {
+     "id": 4,
+     "sent": [
+      3
+     ],
+     "fact": "Certification services professionally grade coins for tiered fees.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Certification services professionally grade coins for tiered fees."
+    },
+    {
+     "id": 5,
+     "sent": [
+      4
+     ],
+     "fact": "The grading scale for coins ranges from 1 to 70.",
+     "type": "number",
+     "hedged": false,
+     "quote": "The grading scale ranges from 1-70."
+    }
+   ]
+  },
+  "it": {
+   "title": "Conservazione (numismatica)",
+   "revid": 148847673,
+   "url": "https://it.wikipedia.org/w/index.php?oldid=148847673",
+   "lead_text": "Lo stato di conservazione di una moneta o di una banconota è indice delle condizioni di una moneta e influisce fortemente sul suo valore e collezionabilità.",
+   "sentences": [
+    "Lo stato di conservazione di una moneta o di una banconota è indice delle condizioni di una moneta e influisce fortemente sul suo valore e collezionabilità."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "The state of conservation of a coin or banknote is an indicator of the condition of the coin or banknote.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Lo stato di conservazione di una moneta o di una banconota è indice delle condizioni di una moneta e influisce fortemente sul suo valore e collezionabilità."
+    },
+    {
+     "id": 2,
+     "sent": [
+      1
+     ],
+     "fact": "The state of conservation of a coin or banknote strongly affects its value.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Lo stato di conservazione di una moneta o di una banconota è indice delle condizioni di una moneta e influisce fortemente sul suo valore e collezionabilità."
+    },
+    {
+     "id": 3,
+     "sent": [
+      1
+     ],
+     "fact": "The state of conservation of a coin or banknote strongly affects its collectability.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Lo stato di conservazione di una moneta o di una banconota è indice delle condizioni di una moneta e influisce fortemente sul suo valore e collezionabilità."
+    }
+   ]
+  },
+  "fr": {
+   "title": "État de conservation numismatique",
+   "revid": 227797979,
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=227797979",
+   "lead_text": "L'état de conservation d'une monnaie est un des paramètres déterminant son prix sur le marché de la numismatique de collection. L'évaluation d'un état est plus un art qu'une science. Néanmoins, elle est devenue un véritable enjeu sur le marché américain notamment, où la variation des prix d'un état à l'autre est importante. Des services d'évaluation sont apparus (PCGS, NGC, ANACS, PCI, ICG, etc.) et assurent une mise en coque des monnaies qui leur sont confiées avec annotation de leur état de conservation. Ces services permettent ainsi de sécuriser, d'évaluer et d'authentifier les objets numismatiques. Ils utilisent l'échelle de Sheldon.\n\nMalgré le succès incontesté de ces nouvelles pratiques, chaque marché national de la numismatique de collection conserve sa propre échelle des états de conservation.",
+   "sentences": [
+    "L'état de conservation d'une monnaie est un des paramètres déterminant son prix sur le marché de la numismatique de collection.",
+    "L'évaluation d'un état est plus un art qu'une science.",
+    "Néanmoins, elle est devenue un véritable enjeu sur le marché américain notamment, où la variation des prix d'un état à l'autre est importante.",
+    "Des services d'évaluation sont apparus (PCGS, NGC, ANACS, PCI, ICG, etc.) et assurent une mise en coque des monnaies qui leur sont confiées avec annotation de leur état de conservation.",
+    "Ces services permettent ainsi de sécuriser, d'évaluer et d'authentifier les objets numismatiques.",
+    "Ils utilisent l'échelle de Sheldon.",
+    "Malgré le succès incontesté de ces nouvelles pratiques, chaque marché national de la numismatique de collection conserve sa propre échelle des états de conservation."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "The condition (état de conservation) of a coin is one of the parameters determining its price on the collector numismatic market.",
+     "type": "property",
+     "hedged": false,
+     "quote": "L'état de conservation d'une monnaie est un des paramètres déterminant son prix sur le marché de la numismatique de collection."
+    },
+    {
+     "id": 2,
+     "sent": [
+      2
+     ],
+     "fact": "The evaluation of a coin's condition grade is described as more an art than a science.",
+     "type": "other",
+     "hedged": false,
+     "quote": "L'évaluation d'un état est plus un art qu'une science."
+    },
+    {
+     "id": 3,
+     "sent": [
+      3
+     ],
+     "fact": "The condition grade of coins has become a real issue on the American numismatic market.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Néanmoins, elle est devenue un véritable enjeu sur le marché américain notamment, où la variation des prix d'un état à l'autre est importante."
+    },
+    {
+     "id": 4,
+     "sent": [
+      3
+     ],
+     "fact": "On the American market, the variation in prices from one condition grade to another is significant.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Néanmoins, elle est devenue un véritable enjeu sur le marché américain notamment, où la variation des prix d'un état à l'autre est importante."
+    },
+    {
+     "id": 5,
+     "sent": [
+      4
+     ],
+     "fact": "Grading services such as PCGS, NGC, ANACS, PCI and ICG, among others, have appeared.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Des services d'évaluation sont apparus (PCGS, NGC, ANACS, PCI, ICG, etc.) et assurent une mise en coque des monnaies qui leur sont confiées avec annotation de leur état de conservation."
+    },
+    {
+     "id": 6,
+     "sent": [
+      4
+     ],
+     "fact": "Grading services encapsulate the coins entrusted to them and annotate each coin with its condition grade.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Des services d'évaluation sont apparus (PCGS, NGC, ANACS, PCI, ICG, etc.) et assurent une mise en coque des monnaies qui leur sont confiées avec annotation de leur état de conservation."
+    },
+    {
+     "id": 7,
+     "sent": [
+      5
+     ],
+     "fact": "Grading services allow numismatic objects to be secured, evaluated and authenticated.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Ces services permettent ainsi de sécuriser, d'évaluer et d'authentifier les objets numismatiques."
+    },
+    {
+     "id": 8,
+     "sent": [
+      6
+     ],
+     "fact": "Grading services such as PCGS, NGC, ANACS, PCI and ICG use the Sheldon scale.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Ils utilisent l'échelle de Sheldon."
+    },
+    {
+     "id": 9,
+     "sent": [
+      7
+     ],
+     "fact": "The new grading practices have had an undisputed success.",
+     "type": "event",
+     "hedged": false,
+     "quote": "Malgré le succès incontesté de ces nouvelles pratiques, chaque marché national de la numismatique de collection conserve sa propre échelle des états de conservation."
+    },
+    {
+     "id": 10,
+     "sent": [
+      7
+     ],
+     "fact": "Each national collector numismatic market keeps its own scale of condition grades.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Malgré le succès incontesté de ces nouvelles pratiques, chaque marché national de la numismatique de collection conserve sa propre échelle des états de conservation."
+    }
+   ]
+  },
+  "de": {
+   "title": "Erhaltungsgrade von Münzen",
+   "revid": 251468403,
+   "url": "https://de.wikipedia.org/w/index.php?oldid=251468403",
+   "lead_text": "Der Erhaltungsgrad einer Münze gibt an, wie stark eine Münze durch Umlauf (und sonstigen Umgang mit ihr) abgenutzt ist. Münzensammler bevorzugen Münzen mit hohem Erhaltungsgrad, d. h. geringen oder keinen Umlaufspuren. Deshalb hat der Erhaltungsgrad einen starken Einfluss auf den Sammlerwert einer Münze.\n\nIn diesem Artikel werden auch die beiden als „Polierte Platte“ und „Spiegelglanz“ bezeichneten Herstellungsverfahren behandelt, die oft als Erhaltungsgrade angesehen werden.\n\nFür den Erhaltungsgrad existiert eine Skala mit definierten Abstufungen, welche in Worten (unzirkuliert, sehr schön, gering erhalten etc.) oder mit Abkürzungen (unz, ss, ge etc.) angegeben werden. Oft werden Zwischenstufen verwendet (–ss = fast sehr schön, ss+ = etwas besser als sehr schön, ss-vz = sehr schön bis vorzüglich). \n\nWährend es in Europa keine zentrale Organisation gibt, welche die Bewertungsskala festlegt, existieren in den USA mehrere private Unternehmen, wie die Numismatic Guarantee Corporation (NGC) und der Professional Coin Grading Service (PCGS), welche die Bestimmung des Erhaltungsgrades als Dienstleistung anbieten und wegen ihrer Bedeutung einen normativen Charakter haben. Unabhängig davon, wie strikt die Bewertung definiert ist, enthält sie immer eine subjektive Komponente, da sie nicht gemessen werden kann, sondern „von Auge“ geschätzt werden muss.\n\nDie Bezeichnungen der geringeren Erhaltungsgrade („sehr gut“) sind euphemistisch geprägt, um den Handel mit entsprechenden Münzen nicht zu behindern.",
+   "sentences": [
+    "Der Erhaltungsgrad einer Münze gibt an, wie stark eine Münze durch Umlauf (und sonstigen Umgang mit ihr) abgenutzt ist.",
+    "Münzensammler bevorzugen Münzen mit hohem Erhaltungsgrad, d. h. geringen oder keinen Umlaufspuren.",
+    "Deshalb hat der Erhaltungsgrad einen starken Einfluss auf den Sammlerwert einer Münze.",
+    "In diesem Artikel werden auch die beiden als „Polierte Platte“ und „Spiegelglanz“ bezeichneten Herstellungsverfahren behandelt, die oft als Erhaltungsgrade angesehen werden.",
+    "Für den Erhaltungsgrad existiert eine Skala mit definierten Abstufungen, welche in Worten (unzirkuliert, sehr schön, gering erhalten etc.) oder mit Abkürzungen (unz, ss, ge etc.) angegeben werden.",
+    "Oft werden Zwischenstufen verwendet (–ss = fast sehr schön, ss+ = etwas besser als sehr schön, ss-vz = sehr schön bis vorzüglich).",
+    "Während es in Europa keine zentrale Organisation gibt, welche die Bewertungsskala festlegt, existieren in den USA mehrere private Unternehmen, wie die Numismatic Guarantee Corporation (NGC) und der Professional Coin Grading Service (PCGS), welche die Bestimmung des Erhaltungsgrades als Dienstleistung anbieten und wegen ihrer Bedeutung einen normativen Charakter haben.",
+    "Unabhängig davon, wie strikt die Bewertung definiert ist, enthält sie immer eine subjektive Komponente, da sie nicht gemessen werden kann, sondern „von Auge“ geschätzt werden muss.",
+    "Die Bezeichnungen der geringeren Erhaltungsgrade („sehr gut“) sind euphemistisch geprägt, um den Handel mit entsprechenden Münzen nicht zu behindern."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "The Erhaltungsgrad of a coin indicates how strongly the coin is worn from circulation and other handling.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Der Erhaltungsgrad einer Münze gibt an, wie stark eine Münze durch Umlauf (und sonstigen Umgang mit ihr) abgenutzt ist."
+    },
+    {
+     "id": 2,
+     "sent": [
+      2
+     ],
+     "fact": "Coin collectors prefer coins with a high Erhaltungsgrad, meaning few or no traces of circulation.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Münzensammler bevorzugen Münzen mit hohem Erhaltungsgrad, d. h. geringen oder keinen Umlaufspuren."
+    },
+    {
+     "id": 3,
+     "sent": [
+      3
+     ],
+     "fact": "The Erhaltungsgrad of a coin has a strong influence on the collector value of that coin.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Deshalb hat der Erhaltungsgrad einen starken Einfluss auf den Sammlerwert einer Münze."
+    },
+    {
+     "id": 4,
+     "sent": [
+      4
+     ],
+     "fact": "The article covers the two production methods called \"Polierte Platte\" and \"Spiegelglanz\" (Erhaltungsgrad article).",
+     "type": "other",
+     "hedged": false,
+     "quote": "In diesem Artikel werden auch die beiden als „Polierte Platte“ und „Spiegelglanz“ bezeichneten Herstellungsverfahren behandelt, die oft als Erhaltungsgrade angesehen werden."
+    },
+    {
+     "id": 5,
+     "sent": [
+      4
+     ],
+     "fact": "The production methods \"Polierte Platte\" and \"Spiegelglanz\" are often regarded as Erhaltungsgrade.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "In diesem Artikel werden auch die beiden als „Polierte Platte“ und „Spiegelglanz“ bezeichneten Herstellungsverfahren behandelt, die oft als Erhaltungsgrade angesehen werden."
+    },
+    {
+     "id": 6,
+     "sent": [
+      5
+     ],
+     "fact": "For the Erhaltungsgrad there exists a scale with defined gradations.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Für den Erhaltungsgrad existiert eine Skala mit definierten Abstufungen, welche in Worten (unzirkuliert, sehr schön, gering erhalten etc.) oder mit Abkürzungen (unz, ss, ge etc.) angegeben werden."
+    },
+    {
+     "id": 7,
+     "sent": [
+      5
+     ],
+     "fact": "The gradations of the Erhaltungsgrad scale are given in words such as \"unzirkuliert\", \"sehr schön\" and \"gering erhalten\", or in abbreviations such as \"unz\", \"ss\" and \"ge\".",
+     "type": "other",
+     "hedged": false,
+     "quote": "Für den Erhaltungsgrad existiert eine Skala mit definierten Abstufungen, welche in Worten (unzirkuliert, sehr schön, gering erhalten etc.) oder mit Abkürzungen (unz, ss, ge etc.) angegeben werden."
+    },
+    {
+     "id": 8,
+     "sent": [
+      6
+     ],
+     "fact": "Intermediate grades are often used in the Erhaltungsgrad scale.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Oft werden Zwischenstufen verwendet (–ss = fast sehr schön, ss+ = etwas besser als sehr schön, ss-vz = sehr schön bis vorzüglich)."
+    },
+    {
+     "id": 9,
+     "sent": [
+      6
+     ],
+     "fact": "The intermediate grade \"–ss\" means almost \"sehr schön\".",
+     "type": "other",
+     "hedged": false,
+     "quote": "Oft werden Zwischenstufen verwendet (–ss = fast sehr schön, ss+ = etwas besser als sehr schön, ss-vz = sehr schön bis vorzüglich)."
+    },
+    {
+     "id": 10,
+     "sent": [
+      6
+     ],
+     "fact": "The intermediate grade \"ss+\" means slightly better than \"sehr schön\".",
+     "type": "other",
+     "hedged": false,
+     "quote": "Oft werden Zwischenstufen verwendet (–ss = fast sehr schön, ss+ = etwas besser als sehr schön, ss-vz = sehr schön bis vorzüglich)."
+    },
+    {
+     "id": 11,
+     "sent": [
+      6
+     ],
+     "fact": "The intermediate grade \"ss-vz\" means between \"sehr schön\" and \"vorzüglich\".",
+     "type": "other",
+     "hedged": false,
+     "quote": "Oft werden Zwischenstufen verwendet (–ss = fast sehr schön, ss+ = etwas besser als sehr schön, ss-vz = sehr schön bis vorzüglich)."
+    },
+    {
+     "id": 12,
+     "sent": [
+      7
+     ],
+     "fact": "In Europe there is no central organization that establishes the grading scale for the Erhaltungsgrad.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Während es in Europa keine zentrale Organisation gibt, welche die Bewertungsskala festlegt, existieren in den USA mehrere private Unternehmen, wie die Numismatic Guarantee Corporation (NGC) und der Professional Coin Grading Service (PCGS), welche die Bestimmung des Erhaltungsgrades als Dienstleistung anbieten und wegen ihrer Bedeutung einen normativen Charakter haben."
+    },
+    {
+     "id": 13,
+     "sent": [
+      7
+     ],
+     "fact": "In the USA several private companies exist that determine the Erhaltungsgrad of coins as a service.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Während es in Europa keine zentrale Organisation gibt, welche die Bewertungsskala festlegt, existieren in den USA mehrere private Unternehmen, wie die Numismatic Guarantee Corporation (NGC) und der Professional Coin Grading Service (PCGS), welche die Bestimmung des Erhaltungsgrades als Dienstleistung anbieten und wegen ihrer Bedeutung einen normativen Charakter haben."
+    },
+    {
+     "id": 14,
+     "sent": [
+      7
+     ],
+     "fact": "The Numismatic Guarantee Corporation (NGC) is a private company in the USA that offers determination of the Erhaltungsgrad as a service.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Während es in Europa keine zentrale Organisation gibt, welche die Bewertungsskala festlegt, existieren in den USA mehrere private Unternehmen, wie die Numismatic Guarantee Corporation (NGC) und der Professional Coin Grading Service (PCGS), welche die Bestimmung des Erhaltungsgrades als Dienstleistung anbieten und wegen ihrer Bedeutung einen normativen Charakter haben."
+    },
+    {
+     "id": 15,
+     "sent": [
+      7
+     ],
+     "fact": "The Professional Coin Grading Service (PCGS) is a private company in the USA that offers determination of the Erhaltungsgrad as a service.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Während es in Europa keine zentrale Organisation gibt, welche die Bewertungsskala festlegt, existieren in den USA mehrere private Unternehmen, wie die Numismatic Guarantee Corporation (NGC) und der Professional Coin Grading Service (PCGS), welche die Bestimmung des Erhaltungsgrades als Dienstleistung anbieten und wegen ihrer Bedeutung einen normativen Charakter haben."
+    },
+    {
+     "id": 16,
+     "sent": [
+      7
+     ],
+     "fact": "The grading services of NGC and PCGS have a normative character because of their importance.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Während es in Europa keine zentrale Organisation gibt, welche die Bewertungsskala festlegt, existieren in den USA mehrere private Unternehmen, wie die Numismatic Guarantee Corporation (NGC) und der Professional Coin Grading Service (PCGS), welche die Bestimmung des Erhaltungsgrades als Dienstleistung anbieten und wegen ihrer Bedeutung einen normativen Charakter haben."
+    },
+    {
+     "id": 17,
+     "sent": [
+      8
+     ],
+     "fact": "The Erhaltungsgrad assessment always contains a subjective component, regardless of how strictly it is defined.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Unabhängig davon, wie strikt die Bewertung definiert ist, enthält sie immer eine subjektive Komponente, da sie nicht gemessen werden kann, sondern „von Auge“ geschätzt werden muss."
+    },
+    {
+     "id": 18,
+     "sent": [
+      8
+     ],
+     "fact": "The Erhaltungsgrad cannot be measured and must be estimated visually (\"von Auge\").",
+     "type": "property",
+     "hedged": false,
+     "quote": "Unabhängig davon, wie strikt die Bewertung definiert ist, enthält sie immer eine subjektive Komponente, da sie nicht gemessen werden kann, sondern „von Auge“ geschätzt werden muss."
+    },
+    {
+     "id": 19,
+     "sent": [
+      9
+     ],
+     "fact": "The designations of the lower Erhaltungsgrade are euphemistically coined.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Die Bezeichnungen der geringeren Erhaltungsgrade („sehr gut“) sind euphemistisch geprägt, um den Handel mit entsprechenden Münzen nicht zu behindern."
+    },
+    {
+     "id": 20,
+     "sent": [
+      9
+     ],
+     "fact": "The euphemistic designation \"sehr gut\" is used for a lower Erhaltungsgrad.",
+     "type": "name",
+     "hedged": false,
+     "quote": "Die Bezeichnungen der geringeren Erhaltungsgrade („sehr gut“) sind euphemistisch geprägt, um den Handel mit entsprechenden Münzen nicht zu behindern."
+    },
+    {
+     "id": 21,
+     "sent": [
+      9
+     ],
+     "fact": "The euphemistic designations of lower Erhaltungsgrade are intended not to hinder trade in such coins.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Die Bezeichnungen der geringeren Erhaltungsgrade („sehr gut“) sind euphemistisch geprägt, um den Handel mit entsprechenden Münzen nicht zu behindern."
+    }
+   ]
+  },
+  "es": {
+   "title": "Grado de conservación de las monedas",
+   "revid": 172209616,
+   "url": "https://es.wikipedia.org/w/index.php?oldid=172209616",
+   "lead_text": "El grado de conservación de las monedas o estado de conservación de las monedas es el proceso de determinar el grado o el estado de una moneda, uno de los factores clave para determinar su valor de colección.\n\nEl grado de una moneda se determina generalmente en función de seis criterios: acuñación, conservación, lustre, color, atractivo y, en ocasiones, el país en el que se acuñó. Se han desarrollado varios sistemas de clasificación. Los servicios profesionales de certificación clasifican las monedas a cambio de unas tarifas escalonadas.",
+   "sentences": [
+    "El grado de conservación de las monedas o estado de conservación de las monedas es el proceso de determinar el grado o el estado de una moneda, uno de los factores clave para determinar su valor de colección.",
+    "El grado de una moneda se determina generalmente en función de seis criterios: acuñación, conservación, lustre, color, atractivo y, en ocasiones, el país en el que se acuñó.",
+    "Se han desarrollado varios sistemas de clasificación.",
+    "Los servicios profesionales de certificación clasifican las monedas a cambio de unas tarifas escalonadas."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "The grading of coins (grado de conservación de las monedas) is the process of determining the grade or condition of a coin.",
+     "type": "event",
+     "hedged": false,
+     "quote": "El grado de conservación de las monedas o estado de conservación de las monedas es el proceso de determinar el grado o el estado de una moneda, uno de los factores clave para determinar su valor de colección."
+    },
+    {
+     "id": 2,
+     "sent": [
+      1
+     ],
+     "fact": "The grade or condition of a coin is one of the key factors for determining its collector value.",
+     "type": "property",
+     "hedged": false,
+     "quote": "El grado de conservación de las monedas o estado de conservación de las monedas es el proceso de determinar el grado o el estado de una moneda, uno de los factores clave para determinar su valor de colección."
+    },
+    {
+     "id": 3,
+     "sent": [
+      2
+     ],
+     "fact": "The grade of a coin is generally determined on the basis of six criteria.",
+     "type": "number",
+     "hedged": false,
+     "quote": "El grado de una moneda se determina generalmente en función de seis criterios: acuñación, conservación, lustre, color, atractivo y, en ocasiones, el país en el que se acuñó."
+    },
+    {
+     "id": 4,
+     "sent": [
+      2
+     ],
+     "fact": "The six criteria used to determine the grade of a coin are minting, preservation, luster, color, eye appeal, and, occasionally, the country where it was minted.",
+     "type": "other",
+     "hedged": false,
+     "quote": "El grado de una moneda se determina generalmente en función de seis criterios: acuñación, conservación, lustre, color, atractivo y, en ocasiones, el país en el que se acuñó."
+    },
+    {
+     "id": 5,
+     "sent": [
+      2
+     ],
+     "fact": "The country in which a coin was minted is occasionally a criterion used to determine its grade.",
+     "type": "property",
+     "hedged": true,
+     "quote": "El grado de una moneda se determina generalmente en función de seis criterios: acuñación, conservación, lustre, color, atractivo y, en ocasiones, el país en el que se acuñó."
+    },
+    {
+     "id": 6,
+     "sent": [
+      3
+     ],
+     "fact": "Several coin grading classification systems have been developed.",
+     "type": "other",
+     "hedged": false,
+     "quote": "Se han desarrollado varios sistemas de clasificación."
+    },
+    {
+     "id": 7,
+     "sent": [
+      4
+     ],
+     "fact": "Professional certification services grade coins in exchange for tiered fees.",
+     "type": "other",
+     "hedged": false,
+     "quote": "Los servicios profesionales de certificación clasifican las monedas a cambio de unas tarifas escalonadas."
+    }
+   ]
+  },
+  "ru": {
+   "title": "Состояние монет",
+   "revid": 149876046,
+   "url": "https://ru.wikipedia.org/w/index.php?oldid=149876046",
+   "lead_text": "Состояние монет — это показатель, отражающий, главным образом, наличие и степень износа (потёртости), а также других повреждений и недостатков у монет, используемый специалистами в области нумизматики для коллекционных и коммерческих целей.",
+   "sentences": [
+    "Состояние монет — это показатель, отражающий, главным образом, наличие и степень износа (потёртости), а также других повреждений и недостатков у монет, используемый специалистами в области нумизматики для коллекционных и коммерческих целей."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "The coin condition (состояние монет) is an indicator that mainly reflects the presence and degree of wear (потёртости) on coins.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Состояние монет — это показатель, отражающий, главным образом, наличие и степень износа (потёртости), а также других повреждений и недостатков у монет, используемый специалистами в области нумизматики для коллекционных и коммерческих целей."
+    },
+    {
+     "id": 2,
+     "sent": [
+      1
+     ],
+     "fact": "The coin condition indicator also reflects other damage and defects of coins.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Состояние монет — это показатель, отражающий, главным образом, наличие и степень износа (потёртости), а также других повреждений и недостатков у монет, используемый специалистами в области нумизматики для коллекционных и коммерческих целей."
+    },
+    {
+     "id": 3,
+     "sent": [
+      1
+     ],
+     "fact": "The coin condition indicator is used by numismatic specialists for collecting and commercial purposes.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Состояние монет — это показатель, отражающий, главным образом, наличие и степень износа (потёртости), а также других повреждений и недостатков у монет, используемый специалистами в области нумизматики для коллекционных и коммерческих целей."
+    }
+   ]
+  },
+  "nl": {
+   "title": "Kwaliteit (numismatiek)",
+   "revid": 71883282,
+   "url": "https://nl.wikipedia.org/w/index.php?oldid=71883282",
+   "lead_text": "In de numismatiek wordt de kwaliteit of staat van bewaring van een muntstuk en bankbiljet bepaald aan de hand van zes internationaal aanvaarde kwaliteitsaanduidingen. Dit kan vervolgens verfijnd worden met een minteken (-), plusteken (+) of een schuine streep (/). Net als de Sheldon beoordelingsschaal van de Verenigde Staten en Canada zijn er in Europa meer dan dertig kwaliteitstrappen mogelijk om de staat van bewaring van een munt of bankbiljet te bepalen.\n\nDaarnaast worden muntstukken ook geslagen in een bepaalde uitvoeringskwaliteit of muntslagkwaliteit door munthuizen, zoals circulatiemunten voor chartaal betalingsverkeer en verzamelaarsmunten voor numismaten. De hoogst mogelijke verzamelkwaliteit is Proof of Gepolijste Stempel en wordt doorgaans als eerste kwaliteitstrap weergegeven omdat ze in een betere kwaliteit zijn aangemunt dan reguliere muntstukken.",
+   "sentences": [
+    "In de numismatiek wordt de kwaliteit of staat van bewaring van een muntstuk en bankbiljet bepaald aan de hand van zes internationaal aanvaarde kwaliteitsaanduidingen.",
+    "Dit kan vervolgens verfijnd worden met een minteken (-), plusteken (+) of een schuine streep (/).",
+    "Net als de Sheldon beoordelingsschaal van de Verenigde Staten en Canada zijn er in Europa meer dan dertig kwaliteitstrappen mogelijk om de staat van bewaring van een munt of bankbiljet te bepalen.",
+    "Daarnaast worden muntstukken ook geslagen in een bepaalde uitvoeringskwaliteit of muntslagkwaliteit door munthuizen, zoals circulatiemunten voor chartaal betalingsverkeer en verzamelaarsmunten voor numismaten.",
+    "De hoogst mogelijke verzamelkwaliteit is Proof of Gepolijste Stempel en wordt doorgaans als eerste kwaliteitstrap weergegeven omdat ze in een betere kwaliteit zijn aangemunt dan reguliere muntstukken."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "In numismatics, the quality or condition of a coin and banknote is determined by six internationally accepted quality designations.",
+     "type": "number",
+     "hedged": false,
+     "quote": "In de numismatiek wordt de kwaliteit of staat van bewaring van een muntstuk en bankbiljet bepaald aan de hand van zes internationaal aanvaarde kwaliteitsaanduidingen."
+    },
+    {
+     "id": 2,
+     "sent": [
+      2
+     ],
+     "fact": "The quality designations in numismatics can be refined with a minus sign (-), a plus sign (+) or a slash (/).",
+     "type": "other",
+     "hedged": false,
+     "quote": "Dit kan vervolgens verfijnd worden met een minteken (-), plusteken (+) of een schuine streep (/)."
+    },
+    {
+     "id": 3,
+     "sent": [
+      3
+     ],
+     "fact": "The Sheldon grading scale is used in the United States and Canada to determine the condition of a coin or banknote.",
+     "type": "attribution",
+     "hedged": false,
+     "quote": "Net als de Sheldon beoordelingsschaal van de Verenigde Staten en Canada zijn er in Europa meer dan dertig kwaliteitstrappen mogelijk om de staat van bewaring van een munt of bankbiljet te bepalen."
+    },
+    {
+     "id": 4,
+     "sent": [
+      3
+     ],
+     "fact": "In Europe, more than thirty quality grades are possible for determining the condition of a coin or banknote.",
+     "type": "number",
+     "hedged": false,
+     "quote": "Net als de Sheldon beoordelingsschaal van de Verenigde Staten en Canada zijn er in Europa meer dan dertig kwaliteitstrappen mogelijk om de staat van bewaring van een munt of bankbiljet te bepalen."
+    },
+    {
+     "id": 5,
+     "sent": [
+      4
+     ],
+     "fact": "Coins are struck by mints in a specific execution quality, also called minting quality.",
+     "type": "other",
+     "hedged": false,
+     "quote": "Daarnaast worden muntstukken ook geslagen in een bepaalde uitvoeringskwaliteit of muntslagkwaliteit door munthuizen, zoals circulatiemunten voor chartaal betalingsverkeer en verzamelaarsmunten voor numismaten."
+    },
+    {
+     "id": 6,
+     "sent": [
+      4
+     ],
+     "fact": "Circulation coins are struck for legal tender payment transactions, and collector coins are struck for numismatists.",
+     "type": "other",
+     "hedged": false,
+     "quote": "Daarnaast worden muntstukken ook geslagen in een bepaalde uitvoeringskwaliteit of muntslagkwaliteit door munthuizen, zoals circulatiemunten voor chartaal betalingsverkeer en verzamelaarsmunten voor numismaten."
+    },
+    {
+     "id": 7,
+     "sent": [
+      5
+     ],
+     "fact": "The highest possible collector quality is Proof of Gepolijste Stempel (polished die proof).",
+     "type": "other",
+     "hedged": false,
+     "quote": "De hoogst mogelijke verzamelkwaliteit is Proof of Gepolijste Stempel en wordt doorgaans als eerste kwaliteitstrap weergegeven omdat ze in een betere kwaliteit zijn aangemunt dan reguliere muntstukken."
+    },
+    {
+     "id": 8,
+     "sent": [
+      5
+     ],
+     "fact": "The Proof of Gepolijste Stempel quality is usually listed as the first quality grade.",
+     "type": "other",
+     "hedged": false,
+     "quote": "De hoogst mogelijke verzamelkwaliteit is Proof of Gepolijste Stempel en wordt doorgaans als eerste kwaliteitstrap weergegeven omdat ze in een betere kwaliteit zijn aangemunt dan reguliere muntstukken."
+    },
+    {
+     "id": 9,
+     "sent": [
+      5
+     ],
+     "fact": "Proof coins are struck in a better quality than regular coins.",
+     "type": "property",
+     "hedged": false,
+     "quote": "De hoogst mogelijke verzamelkwaliteit is Proof of Gepolijste Stempel en wordt doorgaans als eerste kwaliteitstrap weergegeven omdat ze in een betere kwaliteit zijn aangemunt dan reguliere muntstukken."
+    }
+   ]
+  },
+  "pl": {
+   "title": "Grading (numizmatyka)",
+   "revid": 78389382,
+   "url": "https://pl.wikipedia.org/w/index.php?oldid=78389382",
+   "lead_text": "Grading – stopniowanie, szacowanie, określanie kategorii stopnia, stanu zachowania numizmatu (monety) lub banknotu. Monetę wkłada się do plastikowego pudełka, zwanego slabem. Przy ocenie monety używana jest tzw. skala Sheldona (zapoczątkowana w USA) posługuje się ocenami od 1 do 70, gdzie 70 oznacza perfekcyjny stan zachowania, podczas gdy 1 przypisana jest dla niemal nierozpoznawalnego ze względu na swój stan zachowania numizmatu.\n\nNa świecie istnieje kilka liczących się firm gradingowych, np. Professional Coin Grading Service (PCGS), Numismatic Guaranty Corporation (NGC), American Numismatic Association Certification Service (ANACS) oraz Independent Coin Graders (ICG). Polskie firmy gradingujące: Krakowski Salon Numizmatyczny Gibon (Gibon – Grading), Gliwickie Centrum Numizmatyczne (GCN ECC), Polskie Centrum Gradingu (PCG), DGG GRADING. Mankamentami polskich firm gradingowych jest nieduże doświadczenie, częste pomyłki przy określeniu oryginalności monet, jawna sprzedaż swoich własnych slabów oraz nagminne zawyżanie stanu. Kolejnym problemem jest fakt, że monety kolekcjonerskie bite stemplem lustrzanym, są oceniane często na najwyższą skale, która nie zawsze wiąże się ze stanem zachowania monet, które posiadają np. patynę. Grading monet za granicą to usługa coraz bardziej popularna, gdyż monety ocenione przez firmy profesjonalnie zajmujące się tą dziedziną osiągają wyższe ceny na aukcjach oraz uzyskują gwarancję autentyczności, a wysyłką i zabezpieczeniem monet do podróży zajmuje się wiele polskich sklepów numizmatycznych, które odgrywają rolę pośrednika.\n\nMonety poddane ekspertyzie pakowane są w tak zwane slaby, na których znajduje się logo firmy, kod kreskowy oraz hologram. Tak chronione numizmaty zapewniają większą autentyczność, zwłaszcza podczas większych aukcji w domach aukcyjnych.",
+   "sentences": [
+    "Grading – stopniowanie, szacowanie, określanie kategorii stopnia, stanu zachowania numizmatu (monety) lub banknotu.",
+    "Monetę wkłada się do plastikowego pudełka, zwanego slabem.",
+    "Przy ocenie monety używana jest tzw. skala Sheldona (zapoczątkowana w USA) posługuje się ocenami od 1 do 70, gdzie 70 oznacza perfekcyjny stan zachowania, podczas gdy 1 przypisana jest dla niemal nierozpoznawalnego ze względu na swój stan zachowania numizmatu.",
+    "Na świecie istnieje kilka liczących się firm gradingowych, np.",
+    "Professional Coin Grading Service (PCGS), Numismatic Guaranty Corporation (NGC), American Numismatic Association Certification Service (ANACS) oraz Independent Coin Graders (ICG).",
+    "Polskie firmy gradingujące: Krakowski Salon Numizmatyczny Gibon (Gibon – Grading), Gliwickie Centrum Numizmatyczne (GCN ECC), Polskie Centrum Gradingu (PCG), DGG GRADING.",
+    "Mankamentami polskich firm gradingowych jest nieduże doświadczenie, częste pomyłki przy określeniu oryginalności monet, jawna sprzedaż swoich własnych slabów oraz nagminne zawyżanie stanu.",
+    "Kolejnym problemem jest fakt, że monety kolekcjonerskie bite stemplem lustrzanym, są oceniane często na najwyższą skale, która nie zawsze wiąże się ze stanem zachowania monet, które posiadają np. patynę.",
+    "Grading monet za granicą to usługa coraz bardziej popularna, gdyż monety ocenione przez firmy profesjonalnie zajmujące się tą dziedziną osiągają wyższe ceny na aukcjach oraz uzyskują gwarancję autentyczności, a wysyłką i zabezpieczeniem monet do podróży zajmuje się wiele polskich sklepów numizmatycznych, które odgrywają rolę pośrednika.",
+    "Monety poddane ekspertyzie pakowane są w tak zwane slaby, na których znajduje się logo firmy, kod kreskowy oraz hologram.",
+    "Tak chronione numizmaty zapewniają większą autentyczność, zwłaszcza podczas większych aukcji w domach aukcyjnych."
+   ],
+   "facts": [
+    {
+     "id": 1,
+     "sent": [
+      1
+     ],
+     "fact": "Grading in numismatics is the estimation of the condition category of a coin or banknote.",
+     "type": "other",
+     "hedged": false,
+     "quote": "Grading – stopniowanie, szacowanie, określanie kategorii stopnia, stanu zachowania numizmatu (monety) lub banknotu."
+    },
+    {
+     "id": 2,
+     "sent": [
+      2
+     ],
+     "fact": "Coins are placed in a plastic box called a slab.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Monetę wkłada się do plastikowego pudełka, zwanego slabem."
+    },
+    {
+     "id": 3,
+     "sent": [
+      3
+     ],
+     "fact": "The Sheldon scale used in coin grading originated in the USA.",
+     "type": "place",
+     "hedged": false,
+     "quote": "Przy ocenie monety używana jest tzw. skala Sheldona (zapoczątkowana w USA) posługuje się ocenami od 1 do 70, gdzie 70 oznacza perfekcyjny stan zachowania, podczas gdy 1 przypisana jest dla niemal nierozpoznawalnego ze względu na swój stan zachowania numizmatu."
+    },
+    {
+     "id": 4,
+     "sent": [
+      3
+     ],
+     "fact": "The Sheldon scale uses grades from 1 to 70.",
+     "type": "number",
+     "hedged": false,
+     "quote": "Przy ocenie monety używana jest tzw. skala Sheldona (zapoczątkowana w USA) posługuje się ocenami od 1 do 70, gdzie 70 oznacza perfekcyjny stan zachowania, podczas gdy 1 przypisana jest dla niemal nierozpoznawalnego ze względu na swój stan zachowania numizmatu."
+    },
+    {
+     "id": 5,
+     "sent": [
+      3
+     ],
+     "fact": "On the Sheldon scale, a grade of 70 denotes perfect condition.",
+     "type": "number",
+     "hedged": false,
+     "quote": "Przy ocenie monety używana jest tzw. skala Sheldona (zapoczątkowana w USA) posługuje się ocenami od 1 do 70, gdzie 70 oznacza perfekcyjny stan zachowania, podczas gdy 1 przypisana jest dla niemal nierozpoznawalnego ze względu na swój stan zachowania numizmatu."
+    },
+    {
+     "id": 6,
+     "sent": [
+      3
+     ],
+     "fact": "On the Sheldon scale, a grade of 1 is assigned to a coin that is nearly unrecognizable due to its condition.",
+     "type": "number",
+     "hedged": false,
+     "quote": "Przy ocenie monety używana jest tzw. skala Sheldona (zapoczątkowana w USA) posługuje się ocenami od 1 do 70, gdzie 70 oznacza perfekcyjny stan zachowania, podczas gdy 1 przypisana jest dla niemal nierozpoznawalnego ze względu na swój stan zachowania numizmatu."
+    },
+    {
+     "id": 7,
+     "sent": [
+      4
+     ],
+     "fact": "There are several significant grading companies in the world.",
+     "type": "number",
+     "hedged": false,
+     "quote": "Na świecie istnieje kilka liczących się firm gradingowych, np."
+    },
+    {
+     "id": 8,
+     "sent": [
+      5
+     ],
+     "fact": "Professional Coin Grading Service (PCGS) is one of the grading companies in the world.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Professional Coin Grading Service (PCGS), Numismatic Guaranty Corporation (NGC), American Numismatic Association Certification Service (ANACS) oraz Independent Coin Graders (ICG)."
+    },
+    {
+     "id": 9,
+     "sent": [
+      5
+     ],
+     "fact": "Numismatic Guaranty Corporation (NGC) is one of the grading companies in the world.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Professional Coin Grading Service (PCGS), Numismatic Guaranty Corporation (NGC), American Numismatic Association Certification Service (ANACS) oraz Independent Coin Graders (ICG)."
+    },
+    {
+     "id": 10,
+     "sent": [
+      5
+     ],
+     "fact": "American Numismatic Association Certification Service (ANACS) is one of the grading companies in the world.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Professional Coin Grading Service (PCGS), Numismatic Guaranty Corporation (NGC), American Numismatic Association Certification Service (ANACS) oraz Independent Coin Graders (ICG)."
+    },
+    {
+     "id": 11,
+     "sent": [
+      5
+     ],
+     "fact": "Independent Coin Graders (ICG) is one of the grading companies in the world.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Professional Coin Grading Service (PCGS), Numismatic Guaranty Corporation (NGC), American Numismatic Association Certification Service (ANACS) oraz Independent Coin Graders (ICG)."
+    },
+    {
+     "id": 12,
+     "sent": [
+      6
+     ],
+     "fact": "Krakowski Salon Numizmatyczny Gibon, under the name Gibon – Grading, is a Polish grading firm.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Polskie firmy gradingujące: Krakowski Salon Numizmatyczny Gibon (Gibon – Grading), Gliwickie Centrum Numizmatyczne (GCN ECC), Polskie Centrum Gradingu (PCG), DGG GRADING."
+    },
+    {
+     "id": 13,
+     "sent": [
+      6
+     ],
+     "fact": "Gliwickie Centrum Numizmatyczne, under the name GCN ECC, is a Polish grading firm.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Polskie firmy gradingujące: Krakowski Salon Numizmatyczny Gibon (Gibon – Grading), Gliwickie Centrum Numizmatyczne (GCN ECC), Polskie Centrum Gradingu (PCG), DGG GRADING."
+    },
+    {
+     "id": 14,
+     "sent": [
+      6
+     ],
+     "fact": "Polskie Centrum Gradingu (PCG) is a Polish grading firm.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Polskie firmy gradingujące: Krakowski Salon Numizmatyczny Gibon (Gibon – Grading), Gliwickie Centrum Numizmatyczne (GCN ECC), Polskie Centrum Gradingu (PCG), DGG GRADING."
+    },
+    {
+     "id": 15,
+     "sent": [
+      6
+     ],
+     "fact": "DGG GRADING is a Polish grading firm.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Polskie firmy gradingujące: Krakowski Salon Numizmatyczny Gibon (Gibon – Grading), Gliwickie Centrum Numizmatyczne (GCN ECC), Polskie Centrum Gradingu (PCG), DGG GRADING."
+    },
+    {
+     "id": 16,
+     "sent": [
+      7
+     ],
+     "fact": "Polish grading firms have relatively little experience.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Mankamentami polskich firm gradingowych jest nieduże doświadczenie, częste pomyłki przy określeniu oryginalności monet, jawna sprzedaż swoich własnych slabów oraz nagminne zawyżanie stanu."
+    },
+    {
+     "id": 17,
+     "sent": [
+      7
+     ],
+     "fact": "Polish grading firms frequently make mistakes in determining the originality of coins.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Mankamentami polskich firm gradingowych jest nieduże doświadczenie, częste pomyłki przy określeniu oryginalności monet, jawna sprzedaż swoich własnych slabów oraz nagminne zawyżanie stanu."
+    },
+    {
+     "id": 18,
+     "sent": [
+      7
+     ],
+     "fact": "Polish grading firms openly sell their own slabs.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Mankamentami polskich firm gradingowych jest nieduże doświadczenie, częste pomyłki przy określeniu oryginalności monet, jawna sprzedaż swoich własnych slabów oraz nagminne zawyżanie stanu."
+    },
+    {
+     "id": 19,
+     "sent": [
+      7
+     ],
+     "fact": "Polish grading firms widely overstate the condition of coins.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Mankamentami polskich firm gradingowych jest nieduże doświadczenie, częste pomyłki przy określeniu oryginalności monet, jawna sprzedaż swoich własnych slabów oraz nagminne zawyżanie stanu."
+    },
+    {
+     "id": 20,
+     "sent": [
+      8
+     ],
+     "fact": "Collector coins struck with mirror dies are often graded at the highest point of the scale.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Kolejnym problemem jest fakt, że monety kolekcjonerskie bite stemplem lustrzanym, są oceniane często na najwyższą skale, która nie zawsze wiąże się ze stanem zachowania monet, które posiadają np. patynę."
+    },
+    {
+     "id": 21,
+     "sent": [
+      8
+     ],
+     "fact": "The highest grade given to mirror-struck collector coins does not always correspond to the condition of coins that have patina.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Kolejnym problemem jest fakt, że monety kolekcjonerskie bite stemplem lustrzanym, są oceniane często na najwyższą skale, która nie zawsze wiąże się ze stanem zachowania monet, które posiadają np. patynę."
+    },
+    {
+     "id": 22,
+     "sent": [
+      9
+     ],
+     "fact": "Grading coins abroad is an increasingly popular service.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Grading monet za granicą to usługa coraz bardziej popularna, gdyż monety ocenione przez firmy profesjonalnie zajmujące się tą dziedziną osiągają wyższe ceny na aukcjach oraz uzyskują gwarancję autentyczności, a wysyłką i zabezpieczeniem monet do podróży zajmuje się wiele polskich sklepów numizmatycznych, które odgrywają rolę pośrednika."
+    },
+    {
+     "id": 23,
+     "sent": [
+      9
+     ],
+     "fact": "Coins graded by professional firms achieve higher prices at auctions.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Grading monet za granicą to usługa coraz bardziej popularna, gdyż monety ocenione przez firmy profesjonalnie zajmujące się tą dziedziną osiągają wyższe ceny na aukcjach oraz uzyskują gwarancję autentyczności, a wysyłką i zabezpieczeniem monet do podróży zajmuje się wiele polskich sklepów numizmatycznych, które odgrywają rolę pośrednika."
+    },
+    {
+     "id": 24,
+     "sent": [
+      9
+     ],
+     "fact": "Coins graded by professional firms obtain an authenticity guarantee.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Grading monet za granicą to usługa coraz bardziej popularna, gdyż monety ocenione przez firmy profesjonalnie zajmujące się tą dziedziną osiągają wyższe ceny na aukcjach oraz uzyskują gwarancję autentyczności, a wysyłką i zabezpieczeniem monet do podróży zajmuje się wiele polskich sklepów numizmatycznych, które odgrywają rolę pośrednika."
+    },
+    {
+     "id": 25,
+     "sent": [
+      9
+     ],
+     "fact": "Many Polish numismatic shops handle shipping and securing of coins for travel.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Grading monet za granicą to usługa coraz bardziej popularna, gdyż monety ocenione przez firmy profesjonalnie zajmujące się tą dziedziną osiągają wyższe ceny na aukcjach oraz uzyskują gwarancję autentyczności, a wysyłką i zabezpieczeniem monet do podróży zajmuje się wiele polskich sklepów numizmatycznych, które odgrywają rolę pośrednika."
+    },
+    {
+     "id": 26,
+     "sent": [
+      9
+     ],
+     "fact": "Polish numismatic shops act as intermediaries in sending coins for grading abroad.",
+     "type": "role",
+     "hedged": false,
+     "quote": "Grading monet za granicą to usługa coraz bardziej popularna, gdyż monety ocenione przez firmy profesjonalnie zajmujące się tą dziedziną osiągają wyższe ceny na aukcjach oraz uzyskują gwarancję autentyczności, a wysyłką i zabezpieczeniem monet do podróży zajmuje się wiele polskich sklepów numizmatycznych, które odgrywają rolę pośrednika."
+    },
+    {
+     "id": 27,
+     "sent": [
+      10
+     ],
+     "fact": "Coins that undergo expert assessment are packed in slabs.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Monety poddane ekspertyzie pakowane są w tak zwane slaby, na których znajduje się logo firmy, kod kreskowy oraz hologram."
+    },
+    {
+     "id": 28,
+     "sent": [
+      10
+     ],
+     "fact": "Slabs bear the logo of the grading company.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Monety poddane ekspertyzie pakowane są w tak zwane slaby, na których znajduje się logo firmy, kod kreskowy oraz hologram."
+    },
+    {
+     "id": 29,
+     "sent": [
+      10
+     ],
+     "fact": "Slabs bear a barcode.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Monety poddane ekspertyzie pakowane są w tak zwane slaby, na których znajduje się logo firmy, kod kreskowy oraz hologram."
+    },
+    {
+     "id": 30,
+     "sent": [
+      10
+     ],
+     "fact": "Slabs bear a hologram.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Monety poddane ekspertyzie pakowane są w tak zwane slaby, na których znajduje się logo firmy, kod kreskowy oraz hologram."
+    },
+    {
+     "id": 31,
+     "sent": [
+      11
+     ],
+     "fact": "Coins protected in slabs provide greater authenticity, especially during larger auctions in auction houses.",
+     "type": "property",
+     "hedged": false,
+     "quote": "Tak chronione numizmaty zapewniają większą autentyczność, zwłaszcza podczas większych aukcji w domach aukcyjnych."
+    }
+   ]
+  }
+ },
+ "relations": [
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 2,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "it",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 2,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 3,
+   "b_id": 5,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 4,
+   "b_id": 6,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "fr",
+   "a_id": 4,
+   "b_id": 7,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "de",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "de",
+   "a_id": 2,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "de",
+   "a_id": 4,
+   "b_id": 15,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "de",
+   "a_id": 5,
+   "b_id": 6,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 3,
+   "b_id": 6,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "es",
+   "a_id": 4,
+   "b_id": 7,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "nl",
+   "a_id": 1,
+   "b_id": 3,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "nl",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "nl",
+   "a_id": 1,
+   "b_id": 4,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "pl",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "en",
+   "b_lang": "pl",
+   "a_id": 5,
+   "b_id": 4,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 2,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 2,
+   "b_id": 4,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "fr",
+   "a_id": 3,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "de",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "de",
+   "a_id": 2,
+   "b_id": 3,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "de",
+   "a_id": 3,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "de",
+   "a_id": 3,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 2,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "es",
+   "a_id": 3,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ru",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "ru",
+   "a_id": 1,
+   "b_id": 2,
+   "relation": "b_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "it",
+   "b_lang": "pl",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "de",
+   "a_id": 1,
+   "b_id": 3,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "de",
+   "a_id": 2,
+   "b_id": 17,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "de",
+   "a_id": 5,
+   "b_id": 15,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "de",
+   "a_id": 6,
+   "b_id": 15,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "de",
+   "a_id": 6,
+   "b_id": 14,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "de",
+   "a_id": 7,
+   "b_id": 14,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 1,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 6,
+   "b_id": 7,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "es",
+   "a_id": 7,
+   "b_id": 7,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "nl",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "nl",
+   "a_id": 8,
+   "b_id": 3,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "pl",
+   "a_id": 5,
+   "b_id": 8,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "pl",
+   "a_id": 6,
+   "b_id": 27,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "fr",
+   "b_lang": "pl",
+   "a_id": 7,
+   "b_id": 24,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "es",
+   "a_id": 3,
+   "b_id": 2,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "es",
+   "a_id": 6,
+   "b_id": 6,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "ru",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "ru",
+   "a_id": 1,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "nl",
+   "a_id": 7,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "nl",
+   "a_id": 10,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "nl",
+   "a_id": 11,
+   "b_id": 2,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "nl",
+   "a_id": 12,
+   "b_id": 4,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "pl",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "pl",
+   "a_id": 13,
+   "b_id": 7,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "pl",
+   "a_id": 13,
+   "b_id": 10,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "pl",
+   "a_id": 14,
+   "b_id": 9,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "de",
+   "b_lang": "pl",
+   "a_id": 15,
+   "b_id": 8,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "ru",
+   "a_id": 2,
+   "b_id": 3,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 1,
+   "b_id": 3,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 1,
+   "b_id": 4,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 3,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "nl",
+   "a_id": 4,
+   "b_id": 1,
+   "relation": "a_more_specific",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "es",
+   "b_lang": "pl",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "same",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "pl",
+   "a_id": 1,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "ru",
+   "b_lang": "pl",
+   "a_id": 2,
+   "b_id": 1,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "nl",
+   "b_lang": "pl",
+   "a_id": 3,
+   "b_id": 3,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  },
+  {
+   "a_lang": "nl",
+   "b_lang": "pl",
+   "a_id": 3,
+   "b_id": 4,
+   "relation": "complementary",
+   "field": null,
+   "a_value": null,
+   "b_value": null
+  }
+ ],
+ "candidates": {
+  "en-it": {
+   "1": [
+    1,
+    2,
+    3
+   ],
+   "2": [
+    3,
+    2,
+    1
+   ],
+   "3": [],
+   "4": [],
+   "5": []
+  },
+  "en-fr": {
+   "1": [
+    2,
+    1,
+    6
+   ],
+   "2": [
+    1,
+    3,
+    4
+   ],
+   "3": [
+    9,
+    5,
+    3
+   ],
+   "4": [
+    6,
+    7
+   ],
+   "5": [
+    1
+   ]
+  },
+  "en-de": {
+   "1": [
+    1,
+    3,
+    15
+   ],
+   "2": [
+    3,
+    1,
+    17
+   ],
+   "3": [
+    13,
+    6
+   ],
+   "4": [
+    15,
+    16
+   ],
+   "5": [
+    11,
+    6
+   ]
+  },
+  "en-es": {
+   "1": [
+    1,
+    2,
+    5
+   ],
+   "2": [
+    2,
+    5,
+    1
+   ],
+   "3": [
+    6,
+    3,
+    1
+   ],
+   "4": [
+    7,
+    3
+   ],
+   "5": [
+    3,
+    1
+   ]
+  },
+  "en-ru": {
+   "1": [
+    1,
+    2
+   ],
+   "2": [
+    1,
+    2,
+    3
+   ],
+   "3": [],
+   "4": [
+    3
+   ],
+   "5": []
+  },
+  "en-nl": {
+   "1": [
+    3,
+    1,
+    4
+   ],
+   "2": [
+    1,
+    3,
+    4
+   ],
+   "3": [],
+   "4": [
+    9,
+    6,
+    5
+   ],
+   "5": []
+  },
+  "en-pl": {
+   "1": [
+    1,
+    19,
+    14
+   ],
+   "2": [
+    1,
+    6,
+    21
+   ],
+   "3": [
+    7,
+    25
+   ],
+   "4": [
+    24,
+    23,
+    27
+   ],
+   "5": [
+    4,
+    5,
+    6
+   ]
+  },
+  "it-fr": {
+   "1": [
+    1,
+    2,
+    3
+   ],
+   "2": [
+    1,
+    4,
+    3
+   ],
+   "3": [
+    1,
+    10,
+    3
+   ]
+  },
+  "it-de": {
+   "1": [
+    1,
+    3
+   ],
+   "2": [
+    3,
+    1,
+    2
+   ],
+   "3": [
+    3,
+    1,
+    2
+   ]
+  },
+  "it-es": {
+   "1": [
+    1,
+    2,
+    5
+   ],
+   "2": [
+    2,
+    1,
+    5
+   ],
+   "3": [
+    2,
+    1,
+    5
+   ]
+  },
+  "it-ru": {
+   "1": [
+    1,
+    2,
+    3
+   ],
+   "2": [
+    1,
+    2
+   ],
+   "3": [
+    1,
+    2
+   ]
+  },
+  "it-nl": {
+   "1": [
+    3,
+    1,
+    4
+   ],
+   "2": [
+    1,
+    4,
+    3
+   ],
+   "3": [
+    4,
+    1,
+    3
+   ]
+  },
+  "it-pl": {
+   "1": [
+    1,
+    21
+   ],
+   "2": [
+    1,
+    19
+   ],
+   "3": [
+    1,
+    19,
+    25
+   ]
+  },
+  "fr-de": {
+   "1": [
+    3,
+    1,
+    14
+   ],
+   "2": [
+    10,
+    17,
+    1
+   ],
+   "3": [
+    3,
+    13,
+    14
+   ],
+   "4": [
+    13
+   ],
+   "5": [
+    16,
+    15,
+    7
+   ],
+   "6": [
+    15,
+    1,
+    14
+   ],
+   "7": [
+    14,
+    16,
+    15
+   ],
+   "8": [
+    16,
+    5,
+    15
+   ],
+   "9": [
+    19
+   ],
+   "10": [
+    13,
+    3,
+    17
+   ]
+  },
+  "fr-es": {
+   "1": [
+    2,
+    1,
+    5
+   ],
+   "2": [
+    1,
+    3,
+    2
+   ],
+   "3": [
+    2,
+    1,
+    5
+   ],
+   "4": [
+    2,
+    3,
+    1
+   ],
+   "5": [
+    6
+   ],
+   "6": [
+    7,
+    1,
+    5
+   ],
+   "7": [
+    7,
+    1
+   ],
+   "8": [
+    4
+   ],
+   "9": [
+    6
+   ],
+   "10": [
+    5,
+    3,
+    2
+   ]
+  },
+  "fr-ru": {
+   "1": [
+    1,
+    3,
+    2
+   ],
+   "2": [
+    1
+   ],
+   "3": [
+    1,
+    3
+   ],
+   "4": [],
+   "5": [],
+   "6": [
+    1,
+    2,
+    3
+   ],
+   "7": [],
+   "8": [],
+   "9": [],
+   "10": [
+    3
+   ]
+  },
+  "fr-nl": {
+   "1": [
+    1
+   ],
+   "2": [
+    8,
+    9,
+    4
+   ],
+   "3": [
+    1,
+    3
+   ],
+   "4": [
+    4,
+    3,
+    1
+   ],
+   "5": [
+    2
+   ],
+   "6": [
+    5,
+    6,
+    1
+   ],
+   "7": [
+    2,
+    1
+   ],
+   "8": [
+    3
+   ],
+   "9": [],
+   "10": [
+    1,
+    8
+   ]
+  },
+  "fr-pl": {
+   "1": [
+    1,
+    9,
+    11
+   ],
+   "2": [
+    1,
+    6,
+    2
+   ],
+   "3": [
+    1,
+    3,
+    22
+   ],
+   "4": [
+    6
+   ],
+   "5": [
+    8,
+    14,
+    13
+   ],
+   "6": [
+    24,
+    21,
+    27
+   ],
+   "7": [
+    24,
+    10
+   ],
+   "8": [
+    14,
+    4,
+    13
+   ],
+   "9": [
+    16,
+    7
+   ],
+   "10": [
+    18,
+    19,
+    26
+   ]
+  },
+  "de-es": {
+   "1": [
+    1,
+    2,
+    5
+   ],
+   "2": [
+    1
+   ],
+   "3": [
+    2,
+    1,
+    4
+   ],
+   "4": [
+    1
+   ],
+   "5": [
+    1,
+    4
+   ],
+   "6": [
+    6,
+    1,
+    5
+   ],
+   "7": [
+    4,
+    1
+   ],
+   "8": [
+    3,
+    5
+   ],
+   "9": [
+    1
+   ],
+   "10": [
+    1
+   ],
+   "11": [
+    1
+   ],
+   "12": [
+    5,
+    6,
+    1
+   ],
+   "13": [
+    6,
+    5,
+    1
+   ],
+   "14": [
+    1,
+    5
+   ],
+   "15": [
+    7,
+    1,
+    5
+   ],
+   "16": [
+    7,
+    2
+   ],
+   "17": [
+    5,
+    2,
+    3
+   ],
+   "18": [
+    1
+   ],
+   "19": [
+    6,
+    3
+   ],
+   "20": [
+    1
+   ],
+   "21": [
+    1
+   ]
+  },
+  "de-ru": {
+   "1": [
+    2,
+    1,
+    3
+   ],
+   "2": [
+    1,
+    3
+   ],
+   "3": [
+    1
+   ],
+   "4": [],
+   "5": [],
+   "6": [],
+   "7": [],
+   "8": [],
+   "9": [],
+   "10": [],
+   "11": [],
+   "12": [],
+   "13": [],
+   "14": [
+    1
+   ],
+   "15": [
+    1
+   ],
+   "16": [],
+   "17": [],
+   "18": [],
+   "19": [],
+   "20": [],
+   "21": [
+    3
+   ]
+  },
+  "de-nl": {
+   "1": [
+    5,
+    1,
+    3
+   ],
+   "2": [
+    9,
+    7,
+    5
+   ],
+   "3": [
+    7,
+    9,
+    5
+   ],
+   "4": [
+    7,
+    3,
+    8
+   ],
+   "5": [
+    7,
+    8,
+    3
+   ],
+   "6": [],
+   "7": [
+    2,
+    1
+   ],
+   "8": [
+    8,
+    3
+   ],
+   "9": [],
+   "10": [
+    2
+   ],
+   "11": [
+    2
+   ],
+   "12": [
+    4
+   ],
+   "13": [
+    1,
+    4,
+    3
+   ],
+   "14": [
+    1,
+    8
+   ],
+   "15": [
+    8,
+    1,
+    3
+   ],
+   "16": [
+    1,
+    8
+   ],
+   "17": [
+    8
+   ],
+   "18": [
+    7
+   ],
+   "19": [
+    8,
+    2
+   ],
+   "20": [
+    8
+   ],
+   "21": []
+  },
+  "de-pl": {
+   "1": [
+    1
+   ],
+   "2": [
+    21,
+    20,
+    31
+   ],
+   "3": [
+    21,
+    1,
+    20
+   ],
+   "4": [
+    14
+   ],
+   "5": [
+    14,
+    15,
+    17
+   ],
+   "6": [
+    6,
+    5,
+    15
+   ],
+   "7": [
+    4,
+    5
+   ],
+   "8": [
+    3,
+    4,
+    20
+   ],
+   "9": [
+    5,
+    4
+   ],
+   "10": [
+    5,
+    4,
+    14
+   ],
+   "11": [
+    5,
+    4
+   ],
+   "12": [
+    14,
+    7,
+    13
+   ],
+   "13": [
+    7,
+    10,
+    17
+   ],
+   "14": [
+    9,
+    10,
+    8
+   ],
+   "15": [
+    8,
+    10,
+    14
+   ],
+   "16": [
+    8,
+    9,
+    14
+   ],
+   "17": [
+    6,
+    5
+   ],
+   "18": [],
+   "19": [],
+   "20": [
+    5,
+    4
+   ],
+   "21": [
+    26,
+    1
+   ]
+  },
+  "es-ru": {
+   "1": [
+    1,
+    2,
+    3
+   ],
+   "2": [
+    1,
+    2,
+    3
+   ],
+   "3": [
+    1
+   ],
+   "4": [
+    1
+   ],
+   "5": [
+    1,
+    3
+   ],
+   "6": [],
+   "7": [
+    3
+   ]
+  },
+  "es-nl": {
+   "1": [
+    3,
+    1,
+    4
+   ],
+   "2": [
+    1,
+    3,
+    4
+   ],
+   "3": [
+    1,
+    8,
+    4
+   ],
+   "4": [
+    1,
+    3
+   ],
+   "5": [
+    3,
+    5,
+    4
+   ],
+   "6": [],
+   "7": [
+    9,
+    6,
+    5
+   ]
+  },
+  "es-pl": {
+   "1": [
+    1,
+    8,
+    12
+   ],
+   "2": [
+    1,
+    6,
+    21
+   ],
+   "3": [
+    6,
+    1,
+    5
+   ],
+   "4": [
+    21
+   ],
+   "5": [
+    3,
+    6,
+    17
+   ],
+   "6": [
+    7,
+    25,
+    16
+   ],
+   "7": [
+    23,
+    24,
+    27
+   ]
+  },
+  "ru-nl": {
+   "1": [
+    4,
+    1
+   ],
+   "2": [],
+   "3": [
+    6,
+    1,
+    3
+   ]
+  },
+  "ru-pl": {
+   "1": [
+    1,
+    21,
+    6
+   ],
+   "2": [
+    1
+   ],
+   "3": [
+    26,
+    23,
+    25
+   ]
+  },
+  "nl-pl": {
+   "1": [
+    1,
+    10,
+    9
+   ],
+   "2": [
+    1,
+    12
+   ],
+   "3": [
+    3,
+    4,
+    6
+   ],
+   "4": [
+    1,
+    5,
+    6
+   ],
+   "5": [
+    27,
+    2,
+    21
+   ],
+   "6": [
+    26,
+    25,
+    23
+   ],
+   "7": [
+    14,
+    15,
+    21
+   ],
+   "8": [
+    14,
+    8,
+    15
+   ],
+   "9": [
+    24,
+    23,
+    20
+   ]
+  }
+ },
+ "clusters": [
+  {
+   "id": 1,
+   "n_langs": 6,
+   "label": "Coin grading is the process of determining the grade or condition of a coin.",
+   "members": {
+    "en": [
+     1
+    ],
+    "it": [
+     1
+    ],
+    "de": [
+     1
+    ],
+    "es": [
+     1
+    ],
+    "ru": [
+     1,
+     2
+    ],
+    "pl": [
+     1
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "n_langs": 5,
+   "label": "Several grading systems for coins have been developed.",
+   "members": {
+    "en": [
+     3
+    ],
+    "fr": [
+     5
+    ],
+    "de": [
+     15
+    ],
+    "es": [
+     6
+    ],
+    "pl": [
+     8
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "n_langs": 5,
+   "label": "The grade or condition of a coin is one of the key factors in determining its collectible value.",
+   "members": {
+    "en": [
+     2
+    ],
+    "it": [
+     2,
+     3
+    ],
+    "fr": [
+     1
+    ],
+    "de": [
+     3
+    ],
+    "es": [
+     2
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "n_langs": 3,
+   "label": "The grading scale for coins ranges from 1 to 70.",
+   "members": {
+    "en": [
+     5
+    ],
+    "de": [
+     6
+    ],
+    "pl": [
+     4
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "n_langs": 2,
+   "label": "The Numismatic Guarantee Corporation (NGC) is a private company in the USA that offers determination of the Erhaltungsgrad as a service.",
+   "members": {
+    "de": [
+     14
+    ],
+    "pl": [
+     9
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "n_langs": 2,
+   "label": "Certification services professionally grade coins for tiered fees.",
+   "members": {
+    "en": [
+     4
+    ],
+    "es": [
+     7
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "n_langs": 2,
+   "label": "The grade of a coin is generally determined on the basis of six criteria.",
+   "members": {
+    "es": [
+     3,
+     4
+    ],
+    "nl": [
+     1
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "n_langs": 2,
+   "label": "Grading services encapsulate the coins entrusted to them and annotate each coin with its condition grade.",
+   "members": {
+    "fr": [
+     6
+    ],
+    "pl": [
+     27
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "n_langs": 2,
+   "label": "Grading services allow numismatic objects to be secured, evaluated and authenticated.",
+   "members": {
+    "fr": [
+     7
+    ],
+    "pl": [
+     24
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "n_langs": 1,
+   "label": "Coin collectors prefer coins with a high Erhaltungsgrad, meaning few or no traces of circulation.",
+   "members": {
+    "de": [
+     2
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "n_langs": 1,
+   "label": "The article covers the two production methods called \"Polierte Platte\" and \"Spiegelglanz\" (Erhaltungsgrad article).",
+   "members": {
+    "de": [
+     4
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "n_langs": 1,
+   "label": "The production methods \"Polierte Platte\" and \"Spiegelglanz\" are often regarded as Erhaltungsgrade.",
+   "members": {
+    "de": [
+     5
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "n_langs": 1,
+   "label": "The gradations of the Erhaltungsgrad scale are given in words such as \"unzirkuliert\", \"sehr schön\" and \"gering erhalten\", or in abbreviations such as \"unz\", \"ss\" and \"ge\".",
+   "members": {
+    "de": [
+     7
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "n_langs": 1,
+   "label": "Intermediate grades are often used in the Erhaltungsgrad scale.",
+   "members": {
+    "de": [
+     8
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "n_langs": 1,
+   "label": "The intermediate grade \"–ss\" means almost \"sehr schön\".",
+   "members": {
+    "de": [
+     9
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "n_langs": 1,
+   "label": "The intermediate grade \"ss+\" means slightly better than \"sehr schön\".",
+   "members": {
+    "de": [
+     10
+    ]
+   }
+  },
+  {
+   "id": 17,
+   "n_langs": 1,
+   "label": "The intermediate grade \"ss-vz\" means between \"sehr schön\" and \"vorzüglich\".",
+   "members": {
+    "de": [
+     11
+    ]
+   }
+  },
+  {
+   "id": 18,
+   "n_langs": 1,
+   "label": "In Europe there is no central organization that establishes the grading scale for the Erhaltungsgrad.",
+   "members": {
+    "de": [
+     12
+    ]
+   }
+  },
+  {
+   "id": 19,
+   "n_langs": 1,
+   "label": "In the USA several private companies exist that determine the Erhaltungsgrad of coins as a service.",
+   "members": {
+    "de": [
+     13
+    ]
+   }
+  },
+  {
+   "id": 20,
+   "n_langs": 1,
+   "label": "The grading services of NGC and PCGS have a normative character because of their importance.",
+   "members": {
+    "de": [
+     16
+    ]
+   }
+  },
+  {
+   "id": 21,
+   "n_langs": 1,
+   "label": "The Erhaltungsgrad assessment always contains a subjective component, regardless of how strictly it is defined.",
+   "members": {
+    "de": [
+     17
+    ]
+   }
+  },
+  {
+   "id": 22,
+   "n_langs": 1,
+   "label": "The Erhaltungsgrad cannot be measured and must be estimated visually (\"von Auge\").",
+   "members": {
+    "de": [
+     18
+    ]
+   }
+  },
+  {
+   "id": 23,
+   "n_langs": 1,
+   "label": "The designations of the lower Erhaltungsgrade are euphemistically coined.",
+   "members": {
+    "de": [
+     19
+    ]
+   }
+  },
+  {
+   "id": 24,
+   "n_langs": 1,
+   "label": "The euphemistic designation \"sehr gut\" is used for a lower Erhaltungsgrad.",
+   "members": {
+    "de": [
+     20
+    ]
+   }
+  },
+  {
+   "id": 25,
+   "n_langs": 1,
+   "label": "The euphemistic designations of lower Erhaltungsgrade are intended not to hinder trade in such coins.",
+   "members": {
+    "de": [
+     21
+    ]
+   }
+  },
+  {
+   "id": 26,
+   "n_langs": 1,
+   "label": "The country in which a coin was minted is occasionally a criterion used to determine its grade.",
+   "members": {
+    "es": [
+     5
+    ]
+   }
+  },
+  {
+   "id": 27,
+   "n_langs": 1,
+   "label": "The evaluation of a coin's condition grade is described as more an art than a science.",
+   "members": {
+    "fr": [
+     2
+    ]
+   }
+  },
+  {
+   "id": 28,
+   "n_langs": 1,
+   "label": "The condition grade of coins has become a real issue on the American numismatic market.",
+   "members": {
+    "fr": [
+     3
+    ]
+   }
+  },
+  {
+   "id": 29,
+   "n_langs": 1,
+   "label": "On the American market, the variation in prices from one condition grade to another is significant.",
+   "members": {
+    "fr": [
+     4
+    ]
+   }
+  },
+  {
+   "id": 30,
+   "n_langs": 1,
+   "label": "Grading services such as PCGS, NGC, ANACS, PCI and ICG use the Sheldon scale.",
+   "members": {
+    "fr": [
+     8
+    ]
+   }
+  },
+  {
+   "id": 31,
+   "n_langs": 1,
+   "label": "The new grading practices have had an undisputed success.",
+   "members": {
+    "fr": [
+     9
+    ]
+   }
+  },
+  {
+   "id": 32,
+   "n_langs": 1,
+   "label": "Each national collector numismatic market keeps its own scale of condition grades.",
+   "members": {
+    "fr": [
+     10
+    ]
+   }
+  },
+  {
+   "id": 33,
+   "n_langs": 1,
+   "label": "The quality designations in numismatics can be refined with a minus sign (-), a plus sign (+) or a slash (/).",
+   "members": {
+    "nl": [
+     2
+    ]
+   }
+  },
+  {
+   "id": 34,
+   "n_langs": 1,
+   "label": "The Sheldon grading scale is used in the United States and Canada to determine the condition of a coin or banknote.",
+   "members": {
+    "nl": [
+     3
+    ]
+   }
+  },
+  {
+   "id": 35,
+   "n_langs": 1,
+   "label": "In Europe, more than thirty quality grades are possible for determining the condition of a coin or banknote.",
+   "members": {
+    "nl": [
+     4
+    ]
+   }
+  },
+  {
+   "id": 36,
+   "n_langs": 1,
+   "label": "Coins are struck by mints in a specific execution quality, also called minting quality.",
+   "members": {
+    "nl": [
+     5
+    ]
+   }
+  },
+  {
+   "id": 37,
+   "n_langs": 1,
+   "label": "Circulation coins are struck for legal tender payment transactions, and collector coins are struck for numismatists.",
+   "members": {
+    "nl": [
+     6
+    ]
+   }
+  },
+  {
+   "id": 38,
+   "n_langs": 1,
+   "label": "The highest possible collector quality is Proof of Gepolijste Stempel (polished die proof).",
+   "members": {
+    "nl": [
+     7
+    ]
+   }
+  },
+  {
+   "id": 39,
+   "n_langs": 1,
+   "label": "The Proof of Gepolijste Stempel quality is usually listed as the first quality grade.",
+   "members": {
+    "nl": [
+     8
+    ]
+   }
+  },
+  {
+   "id": 40,
+   "n_langs": 1,
+   "label": "Proof coins are struck in a better quality than regular coins.",
+   "members": {
+    "nl": [
+     9
+    ]
+   }
+  },
+  {
+   "id": 41,
+   "n_langs": 1,
+   "label": "Coins are placed in a plastic box called a slab.",
+   "members": {
+    "pl": [
+     2
+    ]
+   }
+  },
+  {
+   "id": 42,
+   "n_langs": 1,
+   "label": "The Sheldon scale used in coin grading originated in the USA.",
+   "members": {
+    "pl": [
+     3
+    ]
+   }
+  },
+  {
+   "id": 43,
+   "n_langs": 1,
+   "label": "On the Sheldon scale, a grade of 70 denotes perfect condition.",
+   "members": {
+    "pl": [
+     5
+    ]
+   }
+  },
+  {
+   "id": 44,
+   "n_langs": 1,
+   "label": "On the Sheldon scale, a grade of 1 is assigned to a coin that is nearly unrecognizable due to its condition.",
+   "members": {
+    "pl": [
+     6
+    ]
+   }
+  },
+  {
+   "id": 45,
+   "n_langs": 1,
+   "label": "There are several significant grading companies in the world.",
+   "members": {
+    "pl": [
+     7
+    ]
+   }
+  },
+  {
+   "id": 46,
+   "n_langs": 1,
+   "label": "American Numismatic Association Certification Service (ANACS) is one of the grading companies in the world.",
+   "members": {
+    "pl": [
+     10
+    ]
+   }
+  },
+  {
+   "id": 47,
+   "n_langs": 1,
+   "label": "Independent Coin Graders (ICG) is one of the grading companies in the world.",
+   "members": {
+    "pl": [
+     11
+    ]
+   }
+  },
+  {
+   "id": 48,
+   "n_langs": 1,
+   "label": "Krakowski Salon Numizmatyczny Gibon, under the name Gibon – Grading, is a Polish grading firm.",
+   "members": {
+    "pl": [
+     12
+    ]
+   }
+  },
+  {
+   "id": 49,
+   "n_langs": 1,
+   "label": "Gliwickie Centrum Numizmatyczne, under the name GCN ECC, is a Polish grading firm.",
+   "members": {
+    "pl": [
+     13
+    ]
+   }
+  },
+  {
+   "id": 50,
+   "n_langs": 1,
+   "label": "Polskie Centrum Gradingu (PCG) is a Polish grading firm.",
+   "members": {
+    "pl": [
+     14
+    ]
+   }
+  },
+  {
+   "id": 51,
+   "n_langs": 1,
+   "label": "DGG GRADING is a Polish grading firm.",
+   "members": {
+    "pl": [
+     15
+    ]
+   }
+  },
+  {
+   "id": 52,
+   "n_langs": 1,
+   "label": "Polish grading firms have relatively little experience.",
+   "members": {
+    "pl": [
+     16
+    ]
+   }
+  },
+  {
+   "id": 53,
+   "n_langs": 1,
+   "label": "Polish grading firms frequently make mistakes in determining the originality of coins.",
+   "members": {
+    "pl": [
+     17
+    ]
+   }
+  },
+  {
+   "id": 54,
+   "n_langs": 1,
+   "label": "Polish grading firms openly sell their own slabs.",
+   "members": {
+    "pl": [
+     18
+    ]
+   }
+  },
+  {
+   "id": 55,
+   "n_langs": 1,
+   "label": "Polish grading firms widely overstate the condition of coins.",
+   "members": {
+    "pl": [
+     19
+    ]
+   }
+  },
+  {
+   "id": 56,
+   "n_langs": 1,
+   "label": "Collector coins struck with mirror dies are often graded at the highest point of the scale.",
+   "members": {
+    "pl": [
+     20
+    ]
+   }
+  },
+  {
+   "id": 57,
+   "n_langs": 1,
+   "label": "The highest grade given to mirror-struck collector coins does not always correspond to the condition of coins that have patina.",
+   "members": {
+    "pl": [
+     21
+    ]
+   }
+  },
+  {
+   "id": 58,
+   "n_langs": 1,
+   "label": "Grading coins abroad is an increasingly popular service.",
+   "members": {
+    "pl": [
+     22
+    ]
+   }
+  },
+  {
+   "id": 59,
+   "n_langs": 1,
+   "label": "Coins graded by professional firms achieve higher prices at auctions.",
+   "members": {
+    "pl": [
+     23
+    ]
+   }
+  },
+  {
+   "id": 60,
+   "n_langs": 1,
+   "label": "Many Polish numismatic shops handle shipping and securing of coins for travel.",
+   "members": {
+    "pl": [
+     25
+    ]
+   }
+  },
+  {
+   "id": 61,
+   "n_langs": 1,
+   "label": "Polish numismatic shops act as intermediaries in sending coins for grading abroad.",
+   "members": {
+    "pl": [
+     26
+    ]
+   }
+  },
+  {
+   "id": 62,
+   "n_langs": 1,
+   "label": "Slabs bear the logo of the grading company.",
+   "members": {
+    "pl": [
+     28
+    ]
+   }
+  },
+  {
+   "id": 63,
+   "n_langs": 1,
+   "label": "Slabs bear a barcode.",
+   "members": {
+    "pl": [
+     29
+    ]
+   }
+  },
+  {
+   "id": 64,
+   "n_langs": 1,
+   "label": "Slabs bear a hologram.",
+   "members": {
+    "pl": [
+     30
+    ]
+   }
+  },
+  {
+   "id": 65,
+   "n_langs": 1,
+   "label": "Coins protected in slabs provide greater authenticity, especially during larger auctions in auction houses.",
+   "members": {
+    "pl": [
+     31
+    ]
+   }
+  },
+  {
+   "id": 66,
+   "n_langs": 1,
+   "label": "The coin condition indicator is used by numismatic specialists for collecting and commercial purposes.",
+   "members": {
+    "ru": [
+     3
+    ]
+   }
+  }
+ ],
+ "contrasts": [],
+ "contrast_topics": [],
+ "hedged": [
+  {
+   "lang": "es",
+   "id": 5,
+   "fact": "The country in which a coin was minted is occasionally a criterion used to determine its grade.",
+   "quote": "El grado de una moneda se determina generalmente en función de seis criterios: acuñación, conservación, lustre, color, atractivo y, en ocasiones, el país en el que se acuñó."
+  }
+ ],
+ "params": {
+  "k": 3,
+  "min_sim": 0.35,
+  "model": "anthropic/claude-haiku-5.5",
+  "judge_model": "anthropic/claude-haiku-5.5",
+  "judge_mode": "pairwise"
+ },
+ "qid": "Q581730"
+}
