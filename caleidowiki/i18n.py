@@ -390,13 +390,48 @@ MESSAGES: dict[str, dict[str, str]] = {
         "en": "Invalid list of languages: use codes separated by commas, for example en,it,fr.",
         "it": "Elenco di lingue non valido: servono codici separati da virgola, per esempio it,en,fr."},
     "web.msg.daily_cap": {
-        "en": "Today's spending cap has been reached: new analyses can start tomorrow, or restart the server with a higher cap.",
-        "it": "Il tetto di spesa di oggi è esaurito: nuove analisi da domani, oppure alza il tetto all'avvio."},
-    "web.msg.queue_full": {"en": "Too many analyses are already queued. Wait for them to finish.",
-                           "it": "Ci sono già troppe analisi in coda. Aspetta che finiscano."},
+        "en": "Today's budget for new analyses is used up. New analyses resume tomorrow (UTC).",
+        "it": "Il budget di oggi per nuove analisi è esaurito. Le nuove analisi riprendono domani (UTC)."},
+    "web.msg.monthly_cap": {
+        "en": "This month's budget for new analyses is used up. New analyses resume on the 1st of next month (UTC).",
+        "it": "Il budget di questo mese per nuove analisi è esaurito. Le nuove analisi riprendono il 1° del mese "
+              "prossimo (UTC)."},
+    "web.msg.queue_full": {"en": "Too many analyses are already queued. Try again when they have finished.",
+                           "it": "Ci sono già troppe analisi in coda. Riprova quando saranno finite."},
+    "web.msg.duplicate": {"en": "This article is already queued or being analysed with the same languages.",
+                          "it": "Questa voce è già in coda o in analisi con le stesse lingue."},
+    "web.msg.rate_limited": {"en": "An analysis was queued a moment ago. Try again in a few seconds.",
+                             "it": "Un'analisi è stata messa in coda poco fa. Riprova tra qualche secondo."},
     "web.msg.stopped": {"en": "Analysis stopped.", "it": "Analisi fermata."},
+    "web.msg.stop_disabled": {"en": "Stopping analyses is not available on this instance.",
+                              "it": "Su questa istanza non è possibile fermare le analisi."},
     "web.msg.bad_origin": {"en": "Request refused: it does not come from this page.",
                            "it": "Richiesta rifiutata: non arriva da questa pagina."},
+    "web.closed.title": {"en": "New analyses are paused.", "it": "Nuove analisi sospese."},
+    "web.closed.monthly_cap": {
+        "en": "This month's budget for new analyses is used up. The articles already analysed remain readable "
+              "below; new analyses resume on the 1st of next month (UTC).",
+        "it": "Il budget di questo mese per nuove analisi è esaurito. Le voci già analizzate restano consultabili "
+              "qui sotto; le nuove analisi riprendono il 1° del mese prossimo (UTC)."},
+    "web.closed.daily_cap": {
+        "en": "Today's budget for new analyses is used up. The articles already analysed remain readable below; "
+              "new analyses resume tomorrow (UTC).",
+        "it": "Il budget di oggi per nuove analisi è esaurito. Le voci già analizzate restano consultabili qui "
+              "sotto; le nuove analisi riprendono domani (UTC)."},
+    "web.about.title": {"en": "About.", "it": "Informazioni."},
+    "web.about.text": {
+        "en": "An analysis reads one Wikipedia article in several languages and over its recent history, and "
+              "publishes the comparison as a page on this site. The comparison of facts uses a paid language model, "
+              "within a fixed daily and monthly budget. The tool stores nothing about visitors: no cookies, no IP "
+              "addresses. Only public Wikipedia text is sent to the model. The results are a diagnosis for the reader "
+              "to verify, not a verdict.",
+        "it": "Un'analisi legge una voce di Wikipedia in più lingue e lungo la sua storia recente, e pubblica il "
+              "confronto come pagina di questo sito. Il confronto dei fatti usa un modello linguistico a pagamento, "
+              "entro un budget fisso giornaliero e mensile. Lo strumento non conserva nulla sui visitatori: niente "
+              "cookie, niente indirizzi IP. Al modello viene inviato solo testo pubblico di Wikipedia. I risultati "
+              "sono una diagnosi da verificare, non un verdetto."},
+    "web.source": {"en": "Source code", "it": "Codice sorgente"},
+    "web.terms": {"en": "Terms of use of the hosting service", "it": "Condizioni d'uso del servizio di hosting"},
     "web.form.title": {"en": "Analyse an article", "it": "Analizza una voce"},
     "web.form.ref": {"en": "Address of the Wikipedia article", "it": "Indirizzo della voce su Wikipedia"},
     "web.form.placeholder": {"en": "https://en.wikipedia.org/wiki/Battle_of_Caporetto",
@@ -422,6 +457,8 @@ MESSAGES: dict[str, dict[str, str]] = {
     # strings used by the page script
     "js.spend": {"en": "Spent today: {today} of {daily}. This month: {month}.",
                  "it": "Spesa di oggi: {today} su {daily}. Questo mese: {month}."},
+    "js.spend_month": {"en": "Spent today: {today} of {daily}. This month: {month} of {monthly}.",
+                       "it": "Spesa di oggi: {today} su {daily}. Questo mese: {month} su {monthly}."},
     "js.for": {"en": " for {s} s", "it": " da {s} s"},
     "js.job": {"en": "Languages {langs} · cap {cap} · spent {usd}", "it": "Lingue {langs} · tetto {cap} · spesi {usd}"},
     "js.step_ok": {"en": "done", "it": "fatto"},
@@ -441,6 +478,7 @@ MESSAGES: dict[str, dict[str, str]] = {
     "step.body": {"en": "body", "it": "corpo"},
     "step.history": {"en": "history", "it": "cronologia"},
     "step.launch failed": {"en": "launch failed", "it": "avvio non riuscito"},
+    "step.budget used up": {"en": "not started: budget used up", "it": "non avviata: budget esaurito"},
 }
 
 

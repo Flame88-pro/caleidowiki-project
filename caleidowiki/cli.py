@@ -371,22 +371,32 @@ def cmd_report(args: argparse.Namespace) -> int:
 def cmd_serve(args: argparse.Namespace) -> int:
     """The local web page: paste a link, get the report."""
     from .report import build_site
-    from .web import Runner, serve
+    from .web import Runner, env_settings, serve
 
-    data, site = Path(args.data), Path(args.site)
+    # Options left unset take the CALEIDOWIKI_* environment variables, with the
+    # defaults of a local instance (see caleidowiki.wsgi for the hosted one).
+    s = env_settings(hosted=False)
+    pick = lambda name: s[name] if getattr(args, name) is None else getattr(args, name)   # noqa: E731
+    data, site = Path(pick("data")), Path(pick("site"))
+    max_usd, daily_usd, monthly_usd = pick("max_usd"), pick("daily_usd"), pick("monthly_usd")
+    hosts = (tuple(h.strip().lower() for h in args.allowed_hosts.split(",") if h.strip())
+             if args.allowed_hosts else s["allowed_hosts"])
     data.mkdir(parents=True, exist_ok=True)
     build_site(data, site, lang=args.lang)      # up-to-date index, no model needed
-    runner = Runner(data=data, site=site, cache=args.cache, max_usd=args.max_usd, daily_usd=args.daily_usd, lang=args.lang)
+    runner = Runner(data=data, site=site, cache=args.cache, max_usd=max_usd, daily_usd=daily_usd,
+                    monthly_usd=monthly_usd, max_queue=pick("max_queue"), lang=args.lang,
+                    min_interval=pick("min_interval"), allow_stop=s["allow_stop"] and not args.no_stop)
     url = f"http://{args.host}:{args.port}/"
     has_key = bool(os.environ.get("OPENROUTER_API_KEY") or os.environ.get("ANTHROPIC_API_KEY"))
     print(f"CaleidoWiki listening on {url}  (Ctrl+C to stop)")
-    print(f"cap per analysis {args.max_usd:.2f} $, daily cap {args.daily_usd:.2f} $, "
+    monthly = f"monthly cap {monthly_usd:.2f} $" if monthly_usd is not None else "no monthly cap"
+    print(f"cap per analysis {max_usd:.2f} $, daily cap {daily_usd:.2f} $, {monthly}, "
           + ("model key found" if has_key else "no key: only the layers without a model"))
     if args.open:
         import webbrowser
         webbrowser.open(url)
     try:
-        serve(runner, args.host, args.port)
+        serve(runner, args.host, args.port, allowed_hosts=hosts, require_origin=s["require_origin"])
     except KeyboardInterrupt:
         print("stopped")
     return 0
@@ -678,10 +688,22 @@ def main(argv: list[str] | None = None) -> int:
     v = sub.add_parser("serve", help="local web page: paste the link of an article and read the report")
     v.add_argument("--host", default="127.0.0.1", help="listening address (default 127.0.0.1: this computer only)")
     v.add_argument("--port", type=int, default=8765)
-    v.add_argument("--data", default="data")
-    v.add_argument("--site", default="site")
-    v.add_argument("--max-usd", type=float, default=0.5, help="spending cap for each analysis (default 0.50)")
-    v.add_argument("--daily-usd", type=float, default=3.0, help="daily spending cap (default 3)")
+    # Unset options fall back to the CALEIDOWIKI_* environment variables (see cmd_serve).
+    v.add_argument("--data", help="data folder (default data, or CALEIDOWIKI_DATA)")
+    v.add_argument("--site", help="site folder (default site, or CALEIDOWIKI_SITE)")
+    v.add_argument("--max-usd", type=float, help="spending cap for each analysis (default 0.50, or CALEIDOWIKI_MAX_USD)")
+    v.add_argument("--daily-usd", type=float, help="spending cap per UTC day (default 3, or CALEIDOWIKI_DAILY_USD)")
+    v.add_argument("--monthly-usd", type=float,
+                   help="spending cap per UTC calendar month (default none, or CALEIDOWIKI_MONTHLY_USD); "
+                        "once reached, the page is read-only until the 1st of the next month")
+    v.add_argument("--max-queue", type=int, help="analyses queued or running at most (default 5, or CALEIDOWIKI_MAX_QUEUE)")
+    v.add_argument("--min-interval", type=float,
+                   help="minimum seconds between two accepted submissions (default 0, or CALEIDOWIKI_MIN_INTERVAL)")
+    v.add_argument("--allowed-hosts",
+                   help="comma-separated host names accepted in the Host header "
+                        "(default localhost,127.0.0.1,[::1], or CALEIDOWIKI_ALLOWED_HOSTS)")
+    v.add_argument("--no-stop", action="store_true",
+                   help="hide the stop button and refuse requests to stop an analysis (or CALEIDOWIKI_ALLOW_STOP=0)")
     v.add_argument("--open", action="store_true", help="open the page in the browser")
     v.add_argument("--lang", choices=UI_LANGS, default=default_lang(), help=lang_help.replace("report", "page and report"))
     v.set_defaults(func=cmd_serve)

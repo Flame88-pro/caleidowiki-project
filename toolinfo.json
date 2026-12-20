@@ -1,0 +1,17 @@
+{
+  "_schema": "/toolinfo/1.2.2",
+  "name": "caleidowiki",
+  "title": "CaleidoWiki",
+  "subtitle": "One Wikipedia article compared across languages and over time",
+  "description": "Read-only tool that compares the language versions of one Wikipedia article: section structure, tables, lists of works, and the facts of the lead and body, listing contradictions and facts found in a single language. It also groups the edit history of a language version into interventions and shows what each one removed, added or rewrote. Results are static HTML reports.",
+  "url": "https://caleidowiki.toolforge.org/",
+  "repository": "https://github.com/Flame88-pro/caleidowiki-project",
+  "bugtracker_url": "https://github.com/Flame88-pro/caleidowiki-project/issues",
+  "user_docs_url": "https://github.com/Flame88-pro/caleidowiki-project#readme",
+  "license": "AGPL-3.0-or-later",
+  "author": "CaleidoWiki contributors",
+  "tool_type": "web app",
+  "technology_used": ["Python", "MediaWiki Action API", "Wikidata", "LaBSE"],
+  "available_ui_languages": ["en", "it"],
+  "for_wikis": "*.wikipedia.org"
+}

@@ -1,0 +1,13 @@
+# Dependencies of the hosted instance (Toolforge Build Service).
+# The Python buildpack installs this file with `pip install -r requirements.txt`.
+# Local development uses pyproject.toml instead: pip install -e .[embed,dev]
+
+# CPU-only PyTorch wheels (no CUDA libraries): a much smaller image.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# CaleidoWiki itself, with the sentence-embedding layer (LaBSE).
+.[embed]
+torch>=2.2
+
+# WSGI server for the Procfile.
+gunicorn>=22

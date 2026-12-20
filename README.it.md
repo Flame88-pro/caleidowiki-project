@@ -43,97 +43,15 @@ Ogni differenza è etichettata, mai giudicata: condiviso da N lingue; raro; omis
 - **Il giudizio resta al lettore.** Lo strumento è un indice, non un giudice. Mostra interventi, non persone: gli indirizzi IP compaiono solo come intervalli /16, e nessuna frase attribuisce un errore a un utente.
 - **Rispetto per Wikimedia.** User-Agent identificativo, poche richieste simultanee, attesa in caso di HTTP 429, cache per revisione e link che rimandano a Wikipedia.
 
-## Per cominciare
+## Usarlo online
 
-Serve Python 3.10 o successivo.
+È in preparazione un'istanza pubblica su Wikimedia Toolforge; l'indirizzo previsto è `https://caleidowiki.toolforge.org/`, non ancora in servizio.
 
-```bash
-git clone https://github.com/Flame88-pro/caleidowiki-project
-cd caleidowiki-project
-pip install -e .[embed,dev]
-```
+Lì basterà incollare l'indirizzo di una voce di Wikipedia e attendere: dopo qualche minuto il report si apre nella stessa pagina. Non servono installazioni né account.
 
-L'extra `embed` installa sentence-transformers per il modello multilingue LaBSE, che gira in locale sulla CPU. Gli strati con modello ne hanno bisogno; gli strati di struttura e di cronologia lo usano se c'è.
+Ogni nuova analisi chiama un modello linguistico a pagamento per gli strati dell'incipit e del corpo, quindi l'istanza lavora entro un budget mensile; esaurito il budget, le nuove analisi sono rifiutate fino al mese successivo, mentre le voci già analizzate restano consultabili. Lo strumento non conserva nulla sui visitatori: sono conservate solo le analisi delle voci e i loro report.
 
-Questi comandi non richiedono né un modello né una chiave API:
-
-```bash
-caleidowiki structure Q581730 --out data
-caleidowiki tables Q581730 --out data
-caleidowiki history Q581730 --lang it --since 2024-04-01 --until 2024-05-31 --out data
-caleidowiki report --out site
-```
-
-Aprire `site/index.html` in un browser.
-
-Una voce si indica con l'id Wikidata (`Q581730`), con un URL di Wikipedia (`https://it.wikipedia.org/wiki/Bioetica`) o con `lingua:Titolo` (`it:Battaglia_di_Flondar`).
-
-Per eseguire tutti gli strati in una volta e costruire il report:
-
-```bash
-export OPENROUTER_API_KEY=...        # facoltativa; senza, girano solo gli strati senza modello
-caleidowiki run it:Lira_italiana --langs it,en,fr,de,es --max-usd 0.40
-```
-
-## La pagina web locale
-
-```bash
-caleidowiki serve --open
-```
-
-Avvia una pagina web raggiungibile solo da questo computer (`http://127.0.0.1:8765/`). Si incolla l'indirizzo di una voce di Wikipedia, si scelgono le lingue e un tetto di spesa e si preme il pulsante; dopo qualche minuto il report si apre dalla stessa pagina. La pagina esegue la stessa catena di `caleidowiki run`, un'analisi alla volta, in un processo separato che si può fermare. Mostra quanto si è speso oggi e nel mese.
-
-| Opzione | Default | Significato |
-|---|---|---|
-| `--max-usd` | 0.50 | tetto di spesa per ogni analisi, in dollari USA |
-| `--daily-usd` | 3.00 | tetto di spesa al giorno; raggiunto il tetto, le nuove analisi sono rifiutate fino al giorno dopo |
-| `--host`, `--port` | 127.0.0.1, 8765 | indirizzo di ascolto |
-| `--data`, `--site` | `data`, `site` | cartelle per i risultati degli strati e per le pagine HTML |
-
-La cronologia è analizzata nella lingua dell'indirizzo incollato e in inglese, sugli ultimi due anni. Le richieste da altre origini sono rifiutate e sono serviti solo i file dentro la cartella del sito. Senza chiave API la pagina esegue gli strati che non richiedono un modello.
-
-## Comandi
-
-Ogni comando accetta `--help`. L'opzione globale `--cache PERCORSO` (prima del nome del comando) indica il file di cache SQLite; il default è `cache/caleidowiki.sqlite`. I comandi che accettano `--langs` hanno come default `it,en,fr,de,es,ru,nl,pl,ja`; `--pivot` (default `en`) è la lingua di riferimento per la stampa e per il confronto del corpo, ed è sostituita dalla prima lingua disponibile quando la voce non esiste in quella lingua. Con `--out CARTELLA` i risultati sono scritti in `CARTELLA/<id Wikidata>/` come JSON e testo semplice.
-
-| Comando | Che cosa fa | Opzioni principali |
-|---|---|---|
-| `fetch RIF` | Scarica il wikitext corrente della voce in ogni lingua (via Wikidata e Action API) e lo mette in cache per revisione. | `--langs`, `--out` (un file `.wiki` per lingua e `manifest.json`) |
-| `structure RIF` | Albero delle sezioni per lingua con dimensioni, link (risolti in id Wikidata), tabelle, liste, note e immagini; allinea le sezioni di contenuto di ogni coppia di lingue ed elenca le sezioni senza corrispondenza. | `--pivot`, `--depth` (livelli stampati, default 2), `--threshold` (default 0.4), `--alignment-db`, `--no-embed`, `--no-content` |
-| `tables RIF` | Confronta le tabelle cella per cella, senza modello. Ogni cella diventa un insieme di sigle e numeri (intervalli espansi); le colonne si abbinano per le sigle che contengono, non per le intestazioni; le righe per le celle concordi. Celle discordi e varianti di scrittura sono elencate a parte. Funziona per tabelle di sigle e numeri, non di testo libero. | `--langs`, `--pivot` |
-| `works RIF` | Confronta gli elenchi di opere per titolo e anno, senza modello. I titoli si abbinano quando coincidono; due lingue senza alcun anno in comune per lo stesso titolo sono una contraddizione. Gli anni di premi e adattamenti sono tenuti separati da quelli di pubblicazione. | `--langs`, `--pivot` |
-| `incipit RIF` | Strato dell'incipit. Un modello estrae fatti atomici in inglese dall'incipit di ogni lingua indicando i numeri di frase; il codice ricostruisce la citazione originale parola per parola. Le coppie candidate si trovano con LaBSE, poi il modello giudica ogni coppia (uguale, più specifico, complementare, contraddizione, prospettiva, nessuna relazione). | `--model`, `--provider`, `--judge-model`, `--judge-mode` (`pairwise` default, oppure `best`), `--k` (3), `--min-sim` (0.35), `--workers` (6), `--max-usd` (0.30) |
-| `body RIF` | Strato del corpo: la stessa estrazione e lo stesso giudizio, limitati alle coppie di sezioni allineate tra il pivot e ogni altra lingua. Le tabelle sono lette come righe di testo "intestazione: cella". Ogni incipit è confrontato anche con tutto il corpo dell'altra versione. | `--model`, `--provider`, `--judge-mode`, `--threshold`, `--workers`, `--max-usd` (0.50) |
-| `history RIF` | Elenca le revisioni di una versione linguistica e raggruppa in interventi le modifiche più vicine di una finestra di tempo: date, numero di modifiche, autori (IP per intervallo), variazione netta e movimento complessivo in byte, annullamenti. Per gli interventi più grandi confronta la revisione prima e quella dopo: sezioni, note, celle di tabella, frasi tolte, aggiunte, spostate e riscritte, con il link al diff. Con `--judge` un modello etichetta solo le coppie di frasi riscritte (resa più vaga, contraddice, riformulata). | `--lang` (default `it`), `--since`, `--until` (AAAA-MM-GG), `--window-hours` (36), `--top` (5), `--min-bytes` (200), `--judge`, `--max-usd` (0.20) |
-| `report [RIF ...]` | Costruisce una pagina HTML statica per ogni voce presente nella cartella dei dati, più un indice. Ogni pagina è un unico file senza risorse esterne né script; i file JSON sono copiati in `site/data/`. Ogni pagina si chiude con una sezione che elenca che cosa lo strumento non ha verificato. | `--data` (default `data`), `--out` (default `site`) |
-| `run RIF` | Tutta la catena su una voce: struttura, tabelle, opere, incipit e corpo (se c'è una chiave), cronologia, report. Un passo che fallisce è segnalato e non ferma gli altri. | `--langs`, `--pivot`, `--max-usd` (0.50), `--no-model`, `--history-langs` (default `it,en`), `--since` (default: due anni fa), `--workers`, `--out` (`data`), `--site` (`site`) |
-| `serve` | La pagina web locale descritta sopra. | vedi sopra |
-| `golden AZIONE` | Strumenti di valutazione: `annotate`, `score`, `sample`, `human`, `inject`, `flags`. Vedi [golden/README.md](golden/README.md). | |
-
-L'allineamento delle sezioni migliora con il [dataset Section Alignment](https://analytics.wikimedia.org/published/datasets/one-off/section_alignment/) di Wikimedia (un file SQLite per wiki di partenza, alcuni GB). `tools/reduce_alignment.py` lo riduce alle lingue in uso; il risultato si legge da `data/section_alignment/alignment.sqlite` o da `--alignment-db`. Senza dataset, l'allineamento si basa su link in comune, titoli, posizione e similarità LaBSE di titoli e contenuto delle sezioni.
-
-### Variabili d'ambiente
-
-| Variabile | Uso |
-|---|---|
-| `OPENROUTER_API_KEY` | chiave per gli strati con modello via OpenRouter (provider di default) |
-| `ANTHROPIC_API_KEY` | chiave per l'API Anthropic, con `--provider anthropic` e `pip install -e .[llm]` |
-| `CALEIDOWIKI_MODEL`, `CALEIDOWIKI_PROVIDER` | modello e provider di default per gli strati con modello |
-| `CALEIDOWIKI_GOLDEN_MODEL` | modello usato da `golden annotate` |
-| `CALEIDOWIKI_CACHE` | percorso del file di cache |
-| `CALEIDOWIKI_ALIGNMENT_DB` | percorso del dataset Section Alignment ridotto |
-| `CALEIDOWIKI_CONTACT` | contatto nello User-Agent (default: l'indirizzo del repository) |
-| `CALEIDOWIKI_LANG` | lingua del report e della pagina web: inglese di default, `it` per l'italiano (come `--lang it` su `report`, `run` e `serve`) |
-
-Le chiavi API si leggono solo dall'ambiente e non sono mai scritte in un file.
-
-## Quanto costa
-
-Gli strati di struttura, tabelle, opere, cronologia (senza `--judge`) e report non chiamano alcun modello e non costano nulla oltre alle richieste alle API di Wikimedia.
-
-Gli strati dell'incipit e del corpo chiamano un modello linguistico tramite [OpenRouter](https://openrouter.ai/); il default è Claude Haiku 5.5, e `--model` accetta altri id di modello di OpenRouter. Ogni risposta del modello è in cache per modello e prompt, e ogni pagina per revisione, quindi rianalizzare una voce che non è cambiata non costa nulla. La spesa è stampata alla fine di ogni corsa.
-
-Costi osservati per un `run` completo, incipit e corpo compresi: circa 0,04 USD per una voce breve in sette lingue; da 0,09 a 0,33 USD ciascuna per quattro voci di lunghezza diversa (un'atleta, un liutaio, una battaglia, una guerra) in sette-nove lingue; tra 1 e 2 USD per una biografia lunga (Isaac Asimov) in nove lingue, quasi tutti per lo strato del corpo. Ogni comando si ferma prima della chiamata al modello che supererebbe il suo tetto `--max-usd`; con le richieste in parallelo il tetto può essere superato al massimo di una chiamata per thread. In `run`, `--max-usd` copre gli strati dell'incipit e del corpo; quando c'è una chiave, il giudizio della cronologia aggiunge fino a 0,10 USD per ogni lingua di cronologia.
+La stessa pagina web si può anche eseguire sul proprio computer; vedi [Eseguirlo in proprio](#eseguirlo-in-proprio-per-sviluppatori).
 
 ## Quanto funziona
 
@@ -175,9 +93,121 @@ I risultati finora sono limitati e vanno letti con le loro avvertenze. I numeri 
 
 - [docs/DESIGN.it.md](docs/DESIGN.it.md) — scopo, principi, categorie di differenza, architettura, metodo, lavori collegati, valutazione, modelli e costi, il report, infrastruttura e tabella di marcia, limiti e domande aperte ([English](docs/DESIGN.md)).
 - [docs/REFERENCES.md](docs/REFERENCES.md) — strumenti e articoli collegati (in inglese).
+- [docs/TOOLFORGE.md](docs/TOOLFORGE.md) — installazione e gestione dell'istanza pubblica su Wikimedia Toolforge (in inglese).
 - [golden/README.md](golden/README.md) — dati di valutazione e come riprodurre i punteggi (in inglese).
 
-## Test
+## Eseguirlo in proprio (per sviluppatori)
+
+Le sezioni che seguono riguardano l'esecuzione del codice sul proprio computer o server: da riga di comando, come pagina web locale o come istanza ospitata.
+
+### Requisiti e installazione
+
+Serve Python 3.10 o successivo.
+
+```bash
+git clone https://github.com/Flame88-pro/caleidowiki-project
+cd caleidowiki-project
+pip install -e .[embed,dev]
+```
+
+L'extra `embed` installa sentence-transformers per il modello multilingue LaBSE, che gira in locale sulla CPU. Gli strati con modello ne hanno bisogno; gli strati di struttura e di cronologia lo usano se c'è.
+
+Questi comandi non richiedono né un modello né una chiave API:
+
+```bash
+caleidowiki structure Q581730 --out data
+caleidowiki tables Q581730 --out data
+caleidowiki history Q581730 --lang it --since 2024-04-01 --until 2024-05-31 --out data
+caleidowiki report --out site
+```
+
+Aprire `site/index.html` in un browser.
+
+Una voce si indica con l'id Wikidata (`Q581730`), con un URL di Wikipedia (`https://it.wikipedia.org/wiki/Bioetica`) o con `lingua:Titolo` (`it:Battaglia_di_Flondar`).
+
+Per eseguire tutti gli strati in una volta e costruire il report:
+
+```bash
+export OPENROUTER_API_KEY=...        # facoltativa; senza, girano solo gli strati senza modello
+caleidowiki run it:Lira_italiana --langs it,en,fr,de,es --max-usd 0.40
+```
+
+### La pagina web locale
+
+```bash
+caleidowiki serve --open
+```
+
+Avvia una pagina web raggiungibile solo da questo computer (`http://127.0.0.1:8765/`). Si incolla l'indirizzo di una voce di Wikipedia, si scelgono le lingue e un tetto di spesa e si preme il pulsante; dopo qualche minuto il report si apre dalla stessa pagina. La pagina esegue la stessa catena di `caleidowiki run`, un'analisi alla volta, in un processo separato che si può fermare. Mostra quanto si è speso oggi e nel mese.
+
+| Opzione | Default | Significato |
+|---|---|---|
+| `--max-usd` | 0.50 | tetto di spesa per ogni analisi, in dollari USA |
+| `--daily-usd` | 3.00 | tetto di spesa al giorno; raggiunto il tetto, le nuove analisi sono rifiutate fino al giorno dopo |
+| `--monthly-usd` | nessuno | tetto di spesa al mese; raggiunto il tetto, le nuove analisi sono rifiutate fino al mese successivo |
+| `--host`, `--port` | 127.0.0.1, 8765 | indirizzo di ascolto |
+| `--data`, `--site` | `data`, `site` | cartelle per i risultati degli strati e per le pagine HTML |
+
+La cronologia è analizzata nella lingua dell'indirizzo incollato e in inglese, sugli ultimi due anni. Le richieste da altre origini sono rifiutate e sono serviti solo i file dentro la cartella del sito. Senza chiave API la pagina esegue gli strati che non richiedono un modello.
+
+La stessa pagina è disponibile come applicazione WSGI, `caleidowiki.wsgi:app`, per un'istanza ospitata; si configura con le variabili d'ambiente elencate più sotto. L'installazione su Toolforge è descritta in [docs/TOOLFORGE.md](docs/TOOLFORGE.md).
+
+### Comandi
+
+Ogni comando accetta `--help`. L'opzione globale `--cache PERCORSO` (prima del nome del comando) indica il file di cache SQLite; il default è `cache/caleidowiki.sqlite`. I comandi che accettano `--langs` hanno come default `it,en,fr,de,es,ru,nl,pl,ja`; `--pivot` (default `en`) è la lingua di riferimento per la stampa e per il confronto del corpo, ed è sostituita dalla prima lingua disponibile quando la voce non esiste in quella lingua. Con `--out CARTELLA` i risultati sono scritti in `CARTELLA/<id Wikidata>/` come JSON e testo semplice.
+
+| Comando | Che cosa fa | Opzioni principali |
+|---|---|---|
+| `fetch RIF` | Scarica il wikitext corrente della voce in ogni lingua (via Wikidata e Action API) e lo mette in cache per revisione. | `--langs`, `--out` (un file `.wiki` per lingua e `manifest.json`) |
+| `structure RIF` | Albero delle sezioni per lingua con dimensioni, link (risolti in id Wikidata), tabelle, liste, note e immagini; allinea le sezioni di contenuto di ogni coppia di lingue ed elenca le sezioni senza corrispondenza. | `--pivot`, `--depth` (livelli stampati, default 2), `--threshold` (default 0.4), `--alignment-db`, `--no-embed`, `--no-content` |
+| `tables RIF` | Confronta le tabelle cella per cella, senza modello. Ogni cella diventa un insieme di sigle e numeri (intervalli espansi); le colonne si abbinano per le sigle che contengono, non per le intestazioni; le righe per le celle concordi. Celle discordi e varianti di scrittura sono elencate a parte. Funziona per tabelle di sigle e numeri, non di testo libero. | `--langs`, `--pivot` |
+| `works RIF` | Confronta gli elenchi di opere per titolo e anno, senza modello. I titoli si abbinano quando coincidono; due lingue senza alcun anno in comune per lo stesso titolo sono una contraddizione. Gli anni di premi e adattamenti sono tenuti separati da quelli di pubblicazione. | `--langs`, `--pivot` |
+| `incipit RIF` | Strato dell'incipit. Un modello estrae fatti atomici in inglese dall'incipit di ogni lingua indicando i numeri di frase; il codice ricostruisce la citazione originale parola per parola. Le coppie candidate si trovano con LaBSE, poi il modello giudica ogni coppia (uguale, più specifico, complementare, contraddizione, prospettiva, nessuna relazione). | `--model`, `--provider`, `--judge-model`, `--judge-mode` (`pairwise` default, oppure `best`), `--k` (3), `--min-sim` (0.35), `--workers` (6), `--max-usd` (0.30) |
+| `body RIF` | Strato del corpo: la stessa estrazione e lo stesso giudizio, limitati alle coppie di sezioni allineate tra il pivot e ogni altra lingua. Le tabelle sono lette come righe di testo "intestazione: cella". Ogni incipit è confrontato anche con tutto il corpo dell'altra versione. | `--model`, `--provider`, `--judge-mode`, `--threshold`, `--workers`, `--max-usd` (0.50) |
+| `history RIF` | Elenca le revisioni di una versione linguistica e raggruppa in interventi le modifiche più vicine di una finestra di tempo: date, numero di modifiche, autori (IP per intervallo), variazione netta e movimento complessivo in byte, annullamenti. Per gli interventi più grandi confronta la revisione prima e quella dopo: sezioni, note, celle di tabella, frasi tolte, aggiunte, spostate e riscritte, con il link al diff. Con `--judge` un modello etichetta solo le coppie di frasi riscritte (resa più vaga, contraddice, riformulata). | `--lang` (default `it`), `--since`, `--until` (AAAA-MM-GG), `--window-hours` (36), `--top` (5), `--min-bytes` (200), `--judge`, `--max-usd` (0.20) |
+| `report [RIF ...]` | Costruisce una pagina HTML statica per ogni voce presente nella cartella dei dati, più un indice. Ogni pagina è un unico file senza risorse esterne né script; i file JSON sono copiati in `site/data/`. Ogni pagina si chiude con una sezione che elenca che cosa lo strumento non ha verificato. | `--data` (default `data`), `--out` (default `site`) |
+| `run RIF` | Tutta la catena su una voce: struttura, tabelle, opere, incipit e corpo (se c'è una chiave), cronologia, report. Un passo che fallisce è segnalato e non ferma gli altri. | `--langs`, `--pivot`, `--max-usd` (0.50), `--no-model`, `--history-langs` (default `it,en`), `--since` (default: due anni fa), `--workers`, `--out` (`data`), `--site` (`site`) |
+| `serve` | La pagina web locale descritta sopra. | vedi sopra |
+| `golden AZIONE` | Strumenti di valutazione: `annotate`, `score`, `sample`, `human`, `inject`, `flags`. Vedi [golden/README.md](golden/README.md). | |
+
+L'allineamento delle sezioni migliora con il [dataset Section Alignment](https://analytics.wikimedia.org/published/datasets/one-off/section_alignment/) di Wikimedia (un file SQLite per wiki di partenza, alcuni GB). `tools/reduce_alignment.py` lo riduce alle lingue in uso; il risultato si legge da `data/section_alignment/alignment.sqlite` o da `--alignment-db`. Senza dataset, l'allineamento si basa su link in comune, titoli, posizione e similarità LaBSE di titoli e contenuto delle sezioni.
+
+### Variabili d'ambiente
+
+| Variabile | Uso |
+|---|---|
+| `OPENROUTER_API_KEY` | chiave per gli strati con modello via OpenRouter (provider di default) |
+| `ANTHROPIC_API_KEY` | chiave per l'API Anthropic, con `--provider anthropic` e `pip install -e .[llm]` |
+| `CALEIDOWIKI_MODEL`, `CALEIDOWIKI_PROVIDER` | modello e provider di default per gli strati con modello |
+| `CALEIDOWIKI_GOLDEN_MODEL` | modello usato da `golden annotate` |
+| `CALEIDOWIKI_CACHE` | percorso del file di cache |
+| `CALEIDOWIKI_ALIGNMENT_DB` | percorso del dataset Section Alignment ridotto |
+| `CALEIDOWIKI_CONTACT` | contatto nello User-Agent (default: l'indirizzo del repository) |
+| `CALEIDOWIKI_LANG` | lingua del report e della pagina web: inglese di default, `it` per l'italiano (come `--lang it` su `report`, `run` e `serve`) |
+| `CALEIDOWIKI_MONTHLY_USD` | applicazione web ospitata: tetto di spesa al mese, in dollari USA; se non è impostata, nessun tetto mensile |
+| `CALEIDOWIKI_DAILY_USD` | applicazione web ospitata: tetto di spesa al giorno, in dollari USA |
+| `CALEIDOWIKI_MAX_USD` | applicazione web ospitata: tetto di spesa per ogni analisi, in dollari USA |
+| `CALEIDOWIKI_ALLOWED_HOSTS` | applicazione web ospitata: nomi host a cui l'applicazione risponde (intestazione `Host` della richiesta) |
+| `CALEIDOWIKI_DATA` | applicazione web ospitata: cartella per i risultati degli strati |
+| `CALEIDOWIKI_SITE` | applicazione web ospitata: cartella per le pagine HTML |
+| `CALEIDOWIKI_MAX_QUEUE` | applicazione web ospitata: numero massimo di analisi in coda o in corso (predefinito 5) |
+| `CALEIDOWIKI_MIN_INTERVAL` | applicazione web ospitata: secondi tra due richieste accettate, per tutti i visitatori insieme (predefinito 30) |
+| `CALEIDOWIKI_ALLOW_STOP` | applicazione web ospitata: mostra il pulsante di arresto (spento per impostazione predefinita) |
+| `CALEIDOWIKI_REQUIRE_ORIGIN` | applicazione web ospitata: rifiuta gli invii del modulo che non provengono dalla pagina stessa (acceso per impostazione predefinita) |
+| `CALEIDOWIKI_TERMS_URL` | applicazione web ospitata: indirizzo delle condizioni d'uso del servizio di hosting, collegato dalla pagina iniziale |
+| `HF_HOME` | cartella in cui viene scaricato il modello di embedding (cache di Hugging Face) |
+
+Le variabili indicate come "applicazione web ospitata" sono lette da `caleidowiki.wsgi:app`. Le chiavi API si leggono solo dall'ambiente e non sono mai scritte in un file.
+
+### Quanto costa
+
+Gli strati di struttura, tabelle, opere, cronologia (senza `--judge`) e report non chiamano alcun modello e non costano nulla oltre alle richieste alle API di Wikimedia.
+
+Gli strati dell'incipit e del corpo chiamano un modello linguistico tramite [OpenRouter](https://openrouter.ai/), con la propria chiave API; il default è Claude Haiku 5.5, e `--model` accetta altri id di modello di OpenRouter. Ogni risposta del modello è in cache per modello e prompt, e ogni pagina per revisione, quindi rianalizzare una voce che non è cambiata non costa nulla. La spesa è stampata alla fine di ogni corsa.
+
+Costi osservati per un `run` completo, incipit e corpo compresi: circa 0,04 USD per una voce breve in sette lingue; da 0,09 a 0,33 USD ciascuna per quattro voci di lunghezza diversa (un'atleta, un liutaio, una battaglia, una guerra) in sette-nove lingue; tra 1 e 2 USD per una biografia lunga (Isaac Asimov) in nove lingue, quasi tutti per lo strato del corpo. Ogni comando si ferma prima della chiamata al modello che supererebbe il suo tetto `--max-usd`; con le richieste in parallelo il tetto può essere superato al massimo di una chiamata per thread. In `run`, `--max-usd` copre gli strati dell'incipit e del corpo; quando c'è una chiave, il giudizio della cronologia aggiunge fino a 0,10 USD per ogni lingua di cronologia.
+
+### Test
 
 ```bash
 pip install -e .[dev]

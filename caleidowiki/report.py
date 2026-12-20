@@ -161,6 +161,15 @@ def _topics(topics: list[dict], revids: dict[str, int], source: str, ui: str) ->
     return "".join(out)
 
 
+SOURCE_URL = "https://github.com/Flame88-pro/caleidowiki-project"
+
+
+def source_link(ui: str) -> str:
+    """Link to the source of the program, shown in every footer next to the
+    licence note (AGPL-3.0, section 13)."""
+    return f" <a href=\"{e(SOURCE_URL)}\">{e(t('web.source', ui))}</a>"
+
+
 def build_page(qid: str, d: Path, lang: str = "en") -> tuple[str, dict]:
     ui = norm(lang)
     st, inc, body, tabs = _load(d, "structure.json"), _load(d, "incipit.json"), _load(d, "body.json"), _load(d, "tables.json")
@@ -436,7 +445,7 @@ def build_page(qid: str, d: Path, lang: str = "en") -> tuple[str, dict]:
             + (f"<h2 id=\"brief\">{t('brief.title', ui)}</h2><ul>{''.join(f'<li>{e(b)}</li>' for b in brief)}</ul>"
                f"<p class=\"small\">{t('brief.note', ui)}</p>" if brief else "")
             + f"<nav>{navh}</nav>{joined}"
-            f"<footer class=\"small\">{t('page.footer', ui)}</footer></main></body></html>")
+            f"<footer class=\"small\">{t('page.footer', ui)}{source_link(ui)}</footer></main></body></html>")
     return page, stats
 
 
@@ -455,7 +464,7 @@ def index_page(stats: list[dict], top: str = "", lang: str = "en") -> str:
             f"<th class=\"num\">{t('th.languages', ui)}</th><th class=\"num\">{t('th.contrasts', ui)}</th>"
             f"<th class=\"num\">{t('th.perspectives', ui)}</th><th class=\"num\">{t('th.interventions', ui)}</th></tr>{rows}</table></div>"
             f"<h2>{t('idx.howto', ui)}</h2><ul>{howto}</ul>"
-            f"<footer class=\"small\">{t('idx.footer', ui, date=date.today().isoformat())}</footer>"
+            f"<footer class=\"small\">{t('idx.footer', ui, date=date.today().isoformat())}{source_link(ui)}</footer>"
             f"</main></body></html>")
 
 
