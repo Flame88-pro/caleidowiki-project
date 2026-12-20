@@ -1,0 +1,24 @@
+direction        facts linked  pair=  judg.=    extr.miss   retr.miss judg.none   spur.  contr.gold/found contr.pipe/true
+en->it              36     11  72.7%   87.5%            0           2         1       4     0/0         0/0
+it->en              19     11  81.8%   55.6%            0           0         0       1     0/0         0/0
+en->de              36      8  87.5%   42.9%            0           0         1       6     0/0         0/0
+de->en               9      7  85.7%   50.0%            0           0         0       0     0/0         0/0
+en->ru              36     11  90.9%   90.0%            0           0         1       2     0/0         0/0
+ru->en              18      8 100.0%   87.5%            0           0         0       0     0/0         0/0
+it->es              19     14  85.7%   75.0%            0           1         1       0     0/0         0/0
+es->it              26     10  90.0%  100.0%            0           0         0       0     0/0         0/0
+TOTAL              199     80  86.2%   75.4%            0           3         4      13     0/0         0/0
+
+confusion (gold|pipeline) on matching pairs:
+  same|same                                16
+  complementary|complementary              15
+  a_more_specific|a_more_specific          11
+  b_more_specific|b_more_specific          10
+  same|complementary                       4
+  same|b_more_specific                     3
+  a_more_specific|complementary            3
+  complementary|b_more_specific            2
+  b_more_specific|complementary            2
+  a_more_specific|same                     1
+  complementary|a_more_specific            1
+  complementary|same                       1

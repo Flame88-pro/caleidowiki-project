@@ -1,0 +1,796 @@
+{
+ "groups": [
+  {
+   "qid": "Q33941",
+   "lang": "en",
+   "split": "dev",
+   "rows": [
+    {
+     "id": "G-en-date",
+     "kind": "date",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 8,
+     "hit_langs": 8,
+     "missed": {},
+     "facts": [
+      "Julian was born in 331.",
+      "Julian died on 26 June 365.",
+      "Julian was Caesar of Western Rome from 355 to 360.",
+      "Julian was Roman emperor from 361 to 363.",
+      "Julian was a notable philosopher and author in Greek."
+     ],
+     "extra": [
+      {
+       "mine": "Julian died on 26 June 365.",
+       "other": "it: Julian died suddenly in 363 during a military campaign in Persia.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "G-en-place",
+     "kind": "place",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 2,
+     "hit_langs": 2,
+     "missed": {},
+     "facts": [
+      "In 355, Constantius II appointed Julian to govern Hispania.",
+      "Julian's rule in Hispania was successful, defeating and countering Germanic raids across the Rhine.",
+      "Julian's rule in Hispania encouraged the return of the provinces to prosperity."
+     ],
+     "extra": [
+      {
+       "mine": "Julian's rule in Hispania was successful, defeating and countering Germanic raids across the Rhine.",
+       "other": "es: Julian carried out the task of repelling the Germanic invasion of Gaul with great effectiveness.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "G-en-neg1",
+     "kind": "negation",
+     "found": false,
+     "labels": [],
+     "target_langs": 1,
+     "hit_langs": 0,
+     "missed": {
+      "de19": "complementary"
+     },
+     "facts": [
+      "Constantius was defeated and killed in battle by Julian's army.",
+      "Constantius died without having named a successor."
+     ],
+     "extra": [],
+     "qid": "Q33941",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "G-en-neg2",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction",
+      "perspective"
+     ],
+     "target_langs": 4,
+     "hit_langs": 3,
+     "missed": {
+      "it7": "non recuperata"
+     },
+     "facts": [
+      "Julian was not the last non-Christian ruler of the Roman Empire, since several pagan emperors reigned after him.",
+      "Julian believed it necessary to restore the Roman Empire's ancient Roman values and traditions in order to save it from dissolution."
+     ],
+     "extra": [],
+     "qid": "Q33941",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "G-en-fr1",
+     "kind": "framing",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 4,
+     "hit_langs": 3,
+     "missed": {
+      "nl8": "none"
+     },
+     "facts": [
+      "Julian purged the top-heavy state bureaucracy.",
+      "Julian openly promoted pagans to high political offices.",
+      "Julian allowed traditional Roman religious practices to resume without any intention of harming Christianity."
+     ],
+     "extra": [
+      {
+       "mine": "Julian allowed traditional Roman religious practices to resume without any intention of harming Christianity.",
+       "other": "fr: Julian wrote polemical texts against Christianity.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "G-en-fr2",
+     "kind": "framing",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 5,
+     "hit_langs": 1,
+     "missed": {
+      "de6": "complementary",
+      "de8": "non recuperata",
+      "es7": "b_more_specific",
+      "es11": "non recuperata",
+      "fr6": "b_more_specific",
+      "it26": "non recuperata",
+      "ru2": "b_more_specific"
+     },
+     "facts": [
+      "Julian is known by the name Julian the Apostate."
+     ],
+     "extra": [],
+     "qid": "Q33941",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "G-en-neg3",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 2,
+     "hit_langs": 1,
+     "missed": {
+      "it8": "non recuperata"
+     },
+     "facts": [
+      "Julian's reign saw a brief resurgence of paganism in public and political life.",
+      "Julian's policies permanently halted the decline of paganism."
+     ],
+     "extra": [
+      {
+       "mine": "Julian's policies permanently halted the decline of paganism.",
+       "other": "de: Julian's domestic policy was marked by an unsuccessful attempt to push back Christianity, which Constantine the Great had privileged in the empire.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "en",
+     "split": "dev"
+    }
+   ],
+   "false_alarms": [
+    {
+     "mine": "Julian was mortally wounded during the Battle of Samarra.",
+     "other": "de: Julian died near Maranga on the Tigris.",
+     "relation": "contradiction"
+    },
+    {
+     "mine": "Julian's efforts to build a Third Temple in Jerusalem were probably intended to harm Christianity rather than please Jews.",
+     "other": "nl: In a letter to a provincial governor, Julianus wrote that he also did not want Christians to be mistreated against the law or to suffer injustice in another way.",
+     "relation": "perspective"
+    }
+   ]
+  },
+  {
+   "qid": "Q33941",
+   "lang": "it",
+   "split": "dev",
+   "rows": [
+    {
+     "id": "G-it-place",
+     "kind": "place",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 5,
+     "hit_langs": 5,
+     "missed": {},
+     "facts": [
+      "Julian was born in Antioch.",
+      "Julian was born in 331 or 332.",
+      "Julian died in Maranga on 26 June 363.",
+      "Julian was a Roman emperor and philosopher.",
+      "Julian was the last openly pagan sovereign.",
+      "Julian unsuccessfully attempted to reform and restore classical Roman religion.",
+      "By Julian's time, classical Roman religion had become syncretically fused with Greek religion.",
+      "Julian united Roman religion with Mithraism and the cult of Sol Invictus.",
+      "Classical Roman religion had begun to decline in the face of the advance of Christianity before Julian's reign."
+     ],
+     "extra": [],
+     "qid": "Q33941",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "G-it-date",
+     "kind": "date",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 3,
+     "hit_langs": 3,
+     "missed": {},
+     "facts": [
+      "Julian was summoned to Milan.",
+      "Constantius II sent Julian to Gaul as Caesar.",
+      "Julian was sent to Gaul as Caesar from 350.",
+      "A military pronouncement in 361 made Julian emperor.",
+      "The death of his cousin Constantius II occurred at the same time as Julian's military pronouncement in 361.",
+      "Julian remained emperor until his sudden death in 363.",
+      "Julian died suddenly during a military campaign in Persia."
+     ],
+     "extra": [
+      {
+       "mine": "Julian was sent to Gaul as Caesar from 350.",
+       "other": "en: Julian was Caesar of Western Rome from 355 to 360.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Julian was sent to Gaul as Caesar from 350.",
+       "other": "fr: Constantius II named Julian Caesar of the Western Empire in 355.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "G-it-neg1",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "Julian was also called Julian II, Julian Augustus, Julian the Philosopher, and Julian the Great.",
+      "Julian was called \"Julian the Apostate\".",
+      "Julian was a persecutor who carried out actual anti-Christian persecutions."
+     ],
+     "extra": [
+      {
+       "mine": "Julian was called \"Julian the Apostate\".",
+       "other": "fr: Christian tradition gives Julian the nickname 'Julian the Apostate'.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Julian was called \"Julian the Apostate\".",
+       "other": "de: Christian sources often refer to Julian as 'Apostata' (Julian the Apostate).",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Julian was a persecutor who carried out actual anti-Christian persecutions.",
+       "other": "es: For centuries Julian was labeled the enemy of Christianity.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Julian was a persecutor who carried out actual anti-Christian persecutions.",
+       "other": "nl: Various writers of church histories and martyr accounts (passiones) accused Flavius Claudius Julianus of cruel persecutions of Christians.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Julian was a persecutor who carried out actual anti-Christian persecutions.",
+       "other": "ja: Flavius Claudius Julianus revised the preferential treatment that had been given to Christianity.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "G-it-neg2",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 2,
+     "hit_langs": 2,
+     "missed": {},
+     "facts": [
+      "Julian showed tolerance toward other religions, including Judaism.",
+      "Julian forbade the rebuilding of the Jewish Temple in Jerusalem.",
+      "Julian pursued a program of restoring and strengthening local religious cults at the expense of Christian monotheism.",
+      "Julian's program to restore and strengthen local religious cults was abandoned."
+     ],
+     "extra": [
+      {
+       "mine": "Julian showed tolerance toward other religions, including Judaism.",
+       "other": "de: Julian wanted to restore dominance to the old Roman religion, especially the Greek religion, and to Eastern mystery cults through state support.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Julian forbade the rebuilding of the Jewish Temple in Jerusalem.",
+       "other": "es: Julian's project to build the Third Temple of Jerusalem earned him the support of the Jews dispersed across the empire.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Julian forbade the rebuilding of the Jewish Temple in Jerusalem.",
+       "other": "es: Julian's attempt to build a Third Temple in Jerusalem probably aimed to harm Christianity more than to please the Jews.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "G-it-name",
+     "kind": "name",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The Valentinian dynasty of emperors ended with Julian's death.",
+      "Julian's death concluded the last attempt at Western imperial expansion into the East."
+     ],
+     "extra": [
+      {
+       "mine": "The Valentinian dynasty of emperors ended with Julian's death.",
+       "other": "ru: Julian belonged to the Constantinian dynasty.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "G-it-fr",
+     "kind": "framing",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "Julian wrote numerous works of philosophical, religious, polemical and celebratory character.",
+      "In many of his works Julian defamed Christianity with lies."
+     ],
+     "extra": [
+      {
+       "mine": "In many of his works Julian defamed Christianity with lies.",
+       "other": "nl: Julianus' own writings point more towards tolerance than towards 'unbridled fanaticism'.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "it",
+     "split": "dev"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q3636435",
+   "lang": "en",
+   "split": "dev",
+   "rows": [
+    {
+     "id": "F-en-num",
+     "kind": "number",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The defeat of the Battle of Flondar was tactically limited.",
+      "The Battle of Flondar cost the Royal Army around 1,000 prisoners.",
+      "The Battle of Flondar cost the Austro-Hungarians around 7,500 losses of unspecified kind.",
+      "The Italian high command deplored the defeat of the Battle of Flondar.",
+      "The Italian high command had underestimated the tactical innovations introduced by the Austrians in the Battle of Flondar.",
+      "The Italian high command held responsible an alleged moral weakness of the troops for the defeat of the Battle of Flondar."
+     ],
+     "extra": [],
+     "qid": "Q3636435",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "F-en-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The Austro-Hungarians had an overwhelming numerical superiority in the Battle of Flondar.",
+      "In the Battle of Flondar, the Austro-Hungarians surprised the Italian defenses.",
+      "The Austro-Hungarians used new assault tactics in the Battle of Flondar.",
+      "In the Battle of Flondar, the Austro-Hungarians reconquered some important positions.",
+      "The reconquest of positions by the Austro-Hungarians in the Battle of Flondar gave relief to their front lines."
+     ],
+     "extra": [],
+     "qid": "Q3636435",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "F-en-name",
+     "kind": "name",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The Battle of Flondar is also known as the defeat of Flondar.",
+      "The name 'Flondar' comes from the most important hill reconquered by the Austro-Hungarians in the Battle of Flondar.",
+      "The Battle of Flondar took place during the First World War.",
+      "The Battle of Flondar consisted of a counterattack launched by selected Austrian units.",
+      "The counterattack of the Battle of Flondar was under the command of General Franz Conrad von Hötzendorf.",
+      "The counterattack of the Battle of Flondar was directed against the Italian positions around Monte Ermada."
+     ],
+     "extra": [],
+     "qid": "Q3636435",
+     "lang": "en",
+     "split": "dev"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q3636435",
+   "lang": "it",
+   "split": "dev",
+   "rows": [
+    {
+     "id": "F-it-place",
+     "kind": "place",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The Battle of Flondar is also called the Disfatta di Flondar (rout of Flondar).",
+      "The name Flondar derives from the most important height retaken by the Austro-Hungarians during the Battle of Flondar.",
+      "The Battle of Flondar was a counterattack.",
+      "The counterattack of the Battle of Flondar was launched by elite Austrian units and two divisions under the command of General Svetozar Borojević von Bojna.",
+      "The counterattack of the Battle of Flondar was directed against Italian positions around Monte Grappa."
+     ],
+     "extra": [],
+     "qid": "Q3636435",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "F-it-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The Austro-Hungarian forces in the Battle of Flondar were numerically inferior to the Italian forces.",
+      "The Austro-Hungarians did not manage to surprise the Italian defenses at the Battle of Flondar.",
+      "The Austro-Hungarians used new assault tactics in the Battle of Flondar.",
+      "In the Battle of Flondar the Austro-Hungarians retook some important Italian-held positions.",
+      "The Austro-Hungarian retaking of positions in the Battle of Flondar gave relief to their front lines."
+     ],
+     "extra": [
+      {
+       "mine": "The Austro-Hungarians did not manage to surprise the Italian defenses at the Battle of Flondar.",
+       "other": "en: The Italian high command had underestimated the tactical innovations introduced by the Austrians in the Battle of Flondar.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q3636435",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "F-it-fr",
+     "kind": "framing",
+     "found": false,
+     "labels": [],
+     "target_langs": 1,
+     "hit_langs": 0,
+     "missed": {
+      "en16": "none",
+      "en17": "same"
+     },
+     "facts": [
+      "The Italian defeat at the Battle of Flondar was tactically limited.",
+      "The defeat at the Battle of Flondar cost heavy losses.",
+      "About 10,000 prisoners were lost by the Regio Esercito in the Battle of Flondar.",
+      "About 7,500 losses of unspecified kind were suffered by the Austro-Hungarians in the Battle of Flondar.",
+      "The defeat at the Battle of Flondar was deplored by the high commands.",
+      "The defeat at the Battle of Flondar was not due to new Austrian tactics.",
+      "The defeat at the Battle of Flondar was attributed to moral weakness of the troops.",
+      "The defeat at the Battle of Flondar was attributed to cowardice of the troops."
+     ],
+     "extra": [],
+     "qid": "Q3636435",
+     "lang": "it",
+     "split": "dev"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q194294",
+   "lang": "en",
+   "split": "dev",
+   "rows": [
+    {
+     "id": "B-en-neg1",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "Bioethics is both a field of study and a professional practice.",
+      "Bioethics is interested in ethical issues related to health.",
+      "Bioethics is focused exclusively on the human.",
+      "Bioethics explicitly excludes animal ethics.",
+      "Bioethics is interested in ethical issues emerging from advances in biology, medicine, and technologies."
+     ],
+     "extra": [
+      {
+       "mine": "Bioethics is focused exclusively on the human.",
+       "other": "fr: Bioethics also addresses broader questions concerning the environment, well-being and public health.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is focused exclusively on the human.",
+       "other": "es: Bioethics is dedicated to promoting principles and values for the most appropriate human conduct regarding life, both human life and the life of other living beings, and the environment in which acceptable conditions for life can exist.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is focused exclusively on the human.",
+       "other": "nl: Bio-ethics concerns the ethical aspects of human interventions in the life of animals and plants.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics explicitly excludes animal ethics.",
+       "other": "nl: Bio-ethics concerns the ethical aspects of human interventions in the life of animals and plants.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is focused exclusively on the human.",
+       "other": "pl: The main branches of bioethics include the ethics of human-animal relations.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics explicitly excludes animal ethics.",
+       "other": "pl: The main branches of bioethics include the ethics of human-animal relations.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q194294",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "B-en-neg2",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 2,
+     "hit_langs": 2,
+     "missed": {},
+     "facts": [
+      "Bioethics proposes the discussion about moral discernment in society, concerning which decisions are 'good' or 'bad' and why.",
+      "Bioethics is described as unrelated to medical policy and practice.",
+      "Bioethics is described as related to broader questions such as environment, well-being and public health."
+     ],
+     "extra": [
+      {
+       "mine": "Bioethics is described as unrelated to medical policy and practice.",
+       "other": "it: Bioethics is a discipline that deals with moral questions related to biological research and medicine.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is described as unrelated to medical policy and practice.",
+       "other": "it: Bioethics involves philosophy, philosophy of science, medicine, clinical bioethics, biology, jurisprudence, biolaw, sociology, psychology and biopolitics.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is described as unrelated to medical policy and practice.",
+       "other": "de: Bioethics specifically concerns human dealings with medical applications.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is described as unrelated to medical policy and practice.",
+       "other": "ru: Bioethics is an interdisciplinary field of research concerned with the moral aspect of human activity in medicine and biology.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Bioethics is described as unrelated to medical policy and practice.",
+       "other": "ru: Bioethics is described as a fundamentally new paradigm for humanity's study of the surrounding world and for preserving it under conditions of scientific and technological progress, including the preservation of human health.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Bioethics is described as unrelated to medical policy and practice.",
+       "other": "pl: Bioethics arises from reflection on the ethical dimension of activities in the fields of biology and medicine.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Bioethics is described as unrelated to medical policy and practice.",
+       "other": "pl: Bioethicists analyze human activities related to the applications of biological and medical knowledge.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q194294",
+     "lang": "en",
+     "split": "dev"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q194294",
+   "lang": "it",
+   "split": "dev",
+   "rows": [
+    {
+     "id": "B-it-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction",
+      "perspective"
+     ],
+     "target_langs": 2,
+     "hit_langs": 2,
+     "missed": {},
+     "facts": [
+      "Bioethics does not have an interdisciplinary character.",
+      "Bioethics involves the disciplines of philosophy, philosophy of science, medicine, clinical bioethics, biology, jurisprudence, biolaw, sociology, psychology, and biopolitics.",
+      "Bioethics involves diverse moral views that are atheist, agnostic, spiritual, and religious."
+     ],
+     "extra": [
+      {
+       "mine": "Bioethics does not have an interdisciplinary character.",
+       "other": "fr: Bioethics appeared as a 'discipline' or interdisciplinary field in the course of the 1960s.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics does not have an interdisciplinary character.",
+       "other": "ja: Ethics is related to many other sciences outside the field of the biological sciences.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q194294",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "B-it-fr",
+     "kind": "framing",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 5,
+     "hit_langs": 5,
+     "missed": {},
+     "facts": [
+      "The name \"bioetica\" derives from the Ancient Greek words \"èthos\" and \"bìos\".",
+      "The Greek word \"èthos\" means character or behaviour, custom, or habit.",
+      "The Greek word \"bìos\" means life.",
+      "Bioethics is characterized as an ideological pseudo-discipline.",
+      "Bioethics claims to deal with moral questions linked to biological research and medicine."
+     ],
+     "extra": [
+      {
+       "mine": "Bioethics is characterized as an ideological pseudo-discipline.",
+       "other": "en: Bioethics is both a field of study and a professional practice.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics claims to deal with moral questions linked to biological research and medicine.",
+       "other": "en: Bioethics is interested in ethical issues related to health.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics claims to deal with moral questions linked to biological research and medicine.",
+       "other": "en: Bioethics is concerned with the ethical questions that arise in the relationships among life sciences, biotechnology, medicine, politics, law, theology and philosophy.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is characterized as an ideological pseudo-discipline.",
+       "other": "fr: Bioethics appeared as a 'discipline' or interdisciplinary field in the course of the 1960s.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics claims to deal with moral questions linked to biological research and medicine.",
+       "other": "fr: The field of bioethics includes the study of values in health care and in biomedical research.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics claims to deal with moral questions linked to biological research and medicine.",
+       "other": "de: Bioethics specifically concerns human dealings with medical applications.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is characterized as an ideological pseudo-discipline.",
+       "other": "es: Bioethics is a branch of ethics.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is characterized as an ideological pseudo-discipline.",
+       "other": "ru: Modern bioethics is an actively developing scientific field.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is characterized as an ideological pseudo-discipline.",
+       "other": "nl: Bio-ethics is a branch of moral science.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is characterized as an ideological pseudo-discipline.",
+       "other": "pl: Bioethics is an interdisciplinary field of theoretical and practical knowledge.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is characterized as an ideological pseudo-discipline.",
+       "other": "ja: Bioethics can be described as moral insight related to policies and practice in medicine.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q194294",
+     "lang": "it",
+     "split": "dev"
+    }
+   ],
+   "false_alarms": []
+  }
+ ]
+}

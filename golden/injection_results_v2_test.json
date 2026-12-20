@@ -1,0 +1,601 @@
+{
+ "groups": [
+  {
+   "qid": "Q229413",
+   "lang": "en",
+   "split": "test",
+   "rows": [
+    {
+     "id": "A-en-date1",
+     "kind": "date",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 8,
+     "hit_langs": 7,
+     "missed": {
+      "ru5": "non recuperata"
+     },
+     "facts": [
+      "Agrippina the Elder was born in 14 BC.",
+      "Agrippina the Elder died in AD 37.",
+      "Agrippina the Elder was also known in Latin as Agrippina Germanici, meaning 'Germanicus's Agrippina'.",
+      "Agrippina the Elder was a prominent member of the Julio-Claudian dynasty."
+     ],
+     "extra": [],
+     "qid": "Q229413",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "A-en-name",
+     "kind": "name",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 5,
+     "hit_langs": 4,
+     "missed": {
+      "it7": "non recuperata"
+     },
+     "facts": [
+      "Agrippina the Elder was the daughter of Marcus Claudius Marcellus.",
+      "Marcus Claudius Marcellus was a close supporter of the first Roman emperor, Augustus.",
+      "Agrippina the Elder was the daughter of Julia the Elder, who was a daughter of Augustus."
+     ],
+     "extra": [],
+     "qid": "Q229413",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "A-en-date2",
+     "kind": "date",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "Germanicus died of illness on 10 October AD 23 during the feud with Gnaeus Calpurnius Piso."
+     ],
+     "extra": [
+      {
+       "mine": "Germanicus died of illness on 10 October AD 23 during the feud with Gnaeus Calpurnius Piso.",
+       "other": "es: Germanicus, husband of Agripina la Mayor, died in Syria in 19 AD.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q229413",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "A-en-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "Germanicus was cremated in Antioch.",
+      "Agrippina the Elder refused to transport the ashes of Germanicus to Rome and left them in Antioch."
+     ],
+     "extra": [],
+     "qid": "Q229413",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "A-en-fr",
+     "kind": "framing",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "Germanicus was murdered on the orders of Tiberius, according to Agrippina the Elder's denunciation.",
+      "Germanicus was murdered in order to promote Drusus Julius Caesar (Drusus the Younger), son of Tiberius, as heir."
+     ],
+     "extra": [
+      {
+       "mine": "Germanicus was murdered on the orders of Tiberius, according to Agrippina the Elder's denunciation.",
+       "other": "it: Vipsania Agrippina's husband Germanicus died prematurely in 19.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q229413",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "A-en-place",
+     "kind": "place",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 4,
+     "hit_langs": 3,
+     "missed": {
+      "it3": "none",
+      "it25": "none"
+     },
+     "facts": [
+      "Agrippina the Elder and her sons were at odds with the Praetorian prefect Lucius Aelius Sejanus.",
+      "Lucius Aelius Sejanus began eliminating supporters of Agrippina the Elder's family with accusations of treason and sexual misconduct in AD 26.",
+      "The rivalry between Agrippina the Elder's family and Sejanus culminated in the exile of Agrippina the Elder and Nero in AD 29.",
+      "Nero was exiled to Pontia.",
+      "Agrippina the Elder was exiled to the island of Capri.",
+      "Agrippina the Elder remained on Capri until her death by starvation in AD 33."
+     ],
+     "extra": [
+      {
+       "mine": "Agrippina the Elder remained on Capri until her death by starvation in AD 33.",
+       "other": "fr: Agrippina the Elder died on 18 October 33 AD at Pandataria.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Agrippina the Elder was exiled to the island of Capri.",
+       "other": "es: Agripina la Mayor died of hunger in exile on Pandataria.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Agrippina the Elder remained on Capri until her death by starvation in AD 33.",
+       "other": "es: Agripina la Mayor died of hunger in exile on Pandataria.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q229413",
+     "lang": "en",
+     "split": "test"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q229413",
+   "lang": "it",
+   "split": "test",
+   "rows": [
+    {
+     "id": "A-it-date",
+     "kind": "date",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 8,
+     "hit_langs": 8,
+     "missed": {},
+     "facts": [
+      "Vipsania Agrippina was born on 23 October 14 BC.",
+      "Vipsania Agrippina died on 18 October 31 AD.",
+      "Vipsania Agrippina died at Pandataria.",
+      "Vipsania Agrippina was a Roman noblewoman."
+     ],
+     "extra": [
+      {
+       "mine": "Vipsania Agrippina died on 18 October 31 AD.",
+       "other": "en: Agrippina the Elder died of starvation on Pandateria in AD 33.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q229413",
+     "lang": "it",
+     "split": "test"
+    },
+    {
+     "id": "A-it-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 2,
+     "hit_langs": 2,
+     "missed": {},
+     "facts": [
+      "Agrippina maggiore was of noble birth.",
+      "Agrippina maggiore was a very active wife and mother.",
+      "Agrippina maggiore never followed her husband on his military campaigns in Germania Magna.",
+      "Agrippina maggiore never followed her husband on his military campaigns in Syria.",
+      "Agrippina maggiore bore nine children to Germanicus.",
+      "Six of Agrippina maggiore's nine children survived to adulthood."
+     ],
+     "extra": [
+      {
+       "mine": "Agrippina maggiore never followed her husband on his military campaigns in Germania Magna.",
+       "other": "en: Agrippina the Elder travelled with Germanicus throughout his career.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Agrippina maggiore never followed her husband on his military campaigns in Syria.",
+       "other": "en: Agrippina the Elder travelled with Germanicus throughout his career.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Agrippina maggiore never followed her husband on his military campaigns in Germania Magna.",
+       "other": "en: Agrippina the Elder took her children wherever she and Germanicus went.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Agrippina maggiore never followed her husband on his military campaigns in Syria.",
+       "other": "en: Agrippina the Elder took her children wherever she and Germanicus went.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q229413",
+     "lang": "it",
+     "split": "test"
+    },
+    {
+     "id": "A-it-name",
+     "kind": "name",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "Caligula was a son of Agrippina maggiore and became emperor.",
+      "Agrippina minor was a daughter of Agrippina maggiore.",
+      "Agrippina minor was the wife of the emperor Tiberius.",
+      "Agrippina minor was the mother of the emperor Nero."
+     ],
+     "extra": [],
+     "qid": "Q229413",
+     "lang": "it",
+     "split": "test"
+    },
+    {
+     "id": "A-it-fr",
+     "kind": "framing",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 3,
+     "hit_langs": 1,
+     "missed": {
+      "en39": "b_more_specific",
+      "fr12": "complementary"
+     },
+     "facts": [
+      "Agrippina maggiore was one of the most important women of the Roman Empire.",
+      "Agrippina maggiore fell from favor after the premature death of her husband in 19.",
+      "Agrippina maggiore conspired against her father-in-law Tiberius.",
+      "Agrippina maggiore conspired against the praetorian prefect Sejanus.",
+      "Agrippina maggiore was exiled to Ventotene because of her own intrigues.",
+      "Agrippina maggiore died at Ventotene.",
+      "Agrippina maggiore died at about forty-seven years of age."
+     ],
+     "extra": [
+      {
+       "mine": "Agrippina maggiore was exiled to Ventotene because of her own intrigues.",
+       "other": "es: The intrigues of Tiberius and Sejanus led to Agripina la Mayor's exile.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q229413",
+     "lang": "it",
+     "split": "test"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q34981",
+   "lang": "en",
+   "split": "test",
+   "rows": [
+    {
+     "id": "S-en-fr",
+     "kind": "framing",
+     "found": true,
+     "labels": [
+      "contradiction",
+      "perspective"
+     ],
+     "target_langs": 7,
+     "hit_langs": 5,
+     "missed": {
+      "es5": "complementary",
+      "ru6": "a_more_specific"
+     },
+     "facts": [
+      "Isaac Asimov was born on January 2, 1920.",
+      "Isaac Asimov died on April 6, 1992.",
+      "Isaac Asimov was a Russian writer living in the United States.",
+      "Isaac Asimov was a professor of biochemistry at Boston University."
+     ],
+     "extra": [],
+     "qid": "Q34981",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "S-en-name",
+     "kind": "name",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 6,
+     "hit_langs": 6,
+     "missed": {},
+     "facts": [
+      "During his lifetime, Isaac Asimov was considered one of the \"Big Three\" science fiction writers.",
+      "The other two members of the \"Big Three\" science fiction writers, as named alongside Isaac Asimov, were Ray Bradbury and Philip K. Dick."
+     ],
+     "extra": [],
+     "qid": "Q34981",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "S-en-num1",
+     "kind": "number",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 4,
+     "hit_langs": 3,
+     "missed": {
+      "ja7": "a_more_specific"
+     },
+     "facts": [
+      "Isaac Asimov wrote or edited more than 5,000 books.",
+      "Isaac Asimov wrote an estimated 90,000 letters and postcards."
+     ],
+     "extra": [
+      {
+       "mine": "Isaac Asimov wrote or edited more than 5,000 books.",
+       "other": "it: Isaac Asimov's output is estimated at around 500 published volumes.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Isaac Asimov wrote or edited more than 5,000 books.",
+       "other": "ru: Isaac Asimov wrote about 500 works.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q34981",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "S-en-num2",
+     "kind": "number",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 4,
+     "hit_langs": 4,
+     "missed": {},
+     "facts": [
+      "Isaac Asimov's work spans four out of the ten categories of the Dewey decimal system."
+     ],
+     "extra": [],
+     "qid": "Q34981",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "S-en-date",
+     "kind": "date",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The first three books of the Foundation series won the one-time Hugo Award for \"Best All-Time Series\".",
+      "The Hugo Award for \"Best All-Time Series\" was awarded to the first three Foundation books in 1956."
+     ],
+     "extra": [
+      {
+       "mine": "The Hugo Award for \"Best All-Time Series\" was awarded to the first three Foundation books in 1956.",
+       "other": "fr: The Hugo Award for 'Best All-Time Series' awarded to Isaac Asimov's Foundation series in 1966 was the only one of its kind.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q34981",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "S-en-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 3,
+     "hit_langs": 3,
+     "missed": {},
+     "facts": [
+      "Isaac Asimov refused the presidency of the American Humanist Association.",
+      "Isaac Asimov was never a member of the American Humanist Association."
+     ],
+     "extra": [],
+     "qid": "Q34981",
+     "lang": "en",
+     "split": "test"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q34981",
+   "lang": "it",
+   "split": "test",
+   "rows": [
+    {
+     "id": "S-it-place",
+     "kind": "place",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 6,
+     "hit_langs": 6,
+     "missed": {},
+     "facts": [
+      "Isaac Asimov was born Isaàk Jùdovič Azìmov.",
+      "Isaac Asimov was born in Minsk.",
+      "Isaac Asimov was born on 2 January 1920.",
+      "Isaac Asimov died in New York.",
+      "Isaac Asimov died on 6 April 1992.",
+      "Isaac Asimov was a writer, biochemist and science popularizer.",
+      "Isaac Asimov was American."
+     ],
+     "extra": [],
+     "qid": "Q34981",
+     "lang": "it",
+     "split": "test"
+    },
+    {
+     "id": "S-it-num",
+     "kind": "number",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 3,
+     "hit_langs": 3,
+     "missed": {},
+     "facts": [
+      "Isaac Asimov wrote numerous science fiction novels and stories.",
+      "Isaac Asimov wrote popular science volumes.",
+      "Isaac Asimov's output is estimated at around 50 published volumes.",
+      "Isaac Asimov's output focuses on scientific topics, detective novels, humorous science fiction and children's literature."
+     ],
+     "extra": [
+      {
+       "mine": "Isaac Asimov's output is estimated at around 50 published volumes.",
+       "other": "en: Isaac Asimov wrote or edited more than 500 books.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Isaac Asimov's output is estimated at around 50 published volumes.",
+       "other": "pl: Isaac Asimov wrote over 500 books as an author and editor.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Isaac Asimov's output is estimated at around 50 published volumes.",
+       "other": "ja: Isaac Asimov's works number more than 500 books.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q34981",
+     "lang": "it",
+     "split": "test"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q581730",
+   "lang": "en",
+   "split": "test",
+   "rows": [
+    {
+     "id": "C-en-num",
+     "kind": "number",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The coin grading scale ranges from 1 to 100."
+     ],
+     "extra": [
+      {
+       "mine": "The coin grading scale ranges from 1 to 100.",
+       "other": "de: The gradations of the Erhaltungsgrad scale are given in words such as \"unzirkuliert\", \"sehr schön\" and \"gering erhalten\", or in abbreviations such as \"unz\", \"ss\" and \"ge\".",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q581730",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "C-en-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction",
+      "perspective"
+     ],
+     "target_langs": 4,
+     "hit_langs": 4,
+     "missed": {},
+     "facts": [
+      "Coin grading is the process of determining the grade or condition of a coin.",
+      "The grade or condition assigned in coin grading has no influence on the collectible value of the coin."
+     ],
+     "extra": [],
+     "qid": "Q581730",
+     "lang": "en",
+     "split": "test"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q581730",
+   "lang": "it",
+   "split": "test",
+   "rows": [
+    {
+     "id": "C-it-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 3,
+     "hit_langs": 3,
+     "missed": {},
+     "facts": [
+      "The state of conservation of a coin or banknote is an indicator of the condition of the coin.",
+      "The state of conservation of a coin or banknote does not affect its value.",
+      "The state of conservation of a coin or banknote does not affect its collectability."
+     ],
+     "extra": [
+      {
+       "mine": "The state of conservation of a coin or banknote does not affect its value.",
+       "other": "fr: The condition (état de conservation) of a coin is one of the parameters determining its price on the collector numismatic market.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q581730",
+     "lang": "it",
+     "split": "test"
+    }
+   ],
+   "false_alarms": []
+  }
+ ]
+}

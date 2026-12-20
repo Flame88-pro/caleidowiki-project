@@ -1,0 +1,22 @@
+== test: 21/21 injections flagged
+   date      4/4   (contradiction 4, perspective 0)
+   framing   3/3   (contradiction 1, perspective 3)
+   name      3/3   (contradiction 3, perspective 0)
+   negation  5/5   (contradiction 5, perspective 1)
+   number    4/4   (contradiction 4, perspective 0)
+   place     2/2   (contradiction 2, perspective 0)
+   per target language: 68/76
+   missed targets, by cause: a_more_specific 2, complementary 2, none 2, not retrieved 2, b_more_specific 1
+   new false alarms on untouched sentences: 0; extra flags on the altered sentences: 19
+== all: 21/21 injections flagged
+   date      4/4   (contradiction 4, perspective 0)
+   framing   3/3   (contradiction 1, perspective 3)
+   name      3/3   (contradiction 3, perspective 0)
+   negation  5/5   (contradiction 5, perspective 1)
+   number    4/4   (contradiction 4, perspective 0)
+   place     2/2   (contradiction 2, perspective 0)
+   per target language: 68/76
+   missed targets, by cause: a_more_specific 2, complementary 2, none 2, not retrieved 2, b_more_specific 1
+   new false alarms on untouched sentences: 0; extra flags on the altered sentences: 19
+
+anthropic/claude-haiku-5.5 via openrouter: 276 calls (866 cached), 760915 tokens in, 311260 out, 0.1952 $ charged

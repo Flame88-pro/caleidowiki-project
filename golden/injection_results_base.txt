@@ -1,0 +1,128 @@
+== dev: 17/23 injections flagged
+   date      2/2   (contradiction 2, perspective 0)
+   framing   1/5   (contradiction 0, perspective 1)
+   name      1/2   (contradiction 1, perspective 0)
+   negation  9/10   (contradiction 1, perspective 8)
+   number    1/1   (contradiction 1, perspective 0)
+   place     3/3   (contradiction 3, perspective 0)
+   per target language: 34/55
+   missed targets, by cause: complementary 9, not retrieved 8, same 5, a_more_specific 2, b_more_specific 1
+   new false alarms on untouched sentences: 3; extra flags on the altered sentences: 27
+== test: 19/21 injections flagged
+   date      4/4   (contradiction 4, perspective 0)
+   framing   1/3   (contradiction 0, perspective 1)
+   name      3/3   (contradiction 3, perspective 0)
+   negation  5/5   (contradiction 3, perspective 2)
+   number    4/4   (contradiction 4, perspective 0)
+   place     2/2   (contradiction 2, perspective 0)
+   per target language: 64/76
+   missed targets, by cause: complementary 7, a_more_specific 3, not retrieved 2, b_more_specific 1, none 1
+   new false alarms on untouched sentences: 0; extra flags on the altered sentences: 18
+== all: 36/44 injections flagged
+   date      6/6   (contradiction 6, perspective 0)
+   framing   2/8   (contradiction 0, perspective 2)
+   name      4/5   (contradiction 4, perspective 0)
+   negation  14/15   (contradiction 4, perspective 10)
+   number    5/5   (contradiction 5, perspective 0)
+   place     5/5   (contradiction 5, perspective 0)
+   per target language: 98/131
+   missed targets, by cause: complementary 16, not retrieved 10, a_more_specific 5, same 5, b_more_specific 2, none 1
+   new false alarms on untouched sentences: 3; extra flags on the altered sentences: 45
+
+-- Q33941 en
+  [x] G-en-date (date) contradiction  7/8 languages
+        missed: it3=complementary
+        extra [contradiction]: Julian died on 26 June 365.  ||  it: Flavio Claudio Giuliano died in Maranga on 26 June 363.
+        extra [contradiction]: Julian died on 26 June 365.  ||  it: Flavio Claudio Giuliano died suddenly in 363 during a military campaign in Persia.
+  [x] G-en-place (place) contradiction  1/2 languages
+        missed: it17=not retrieved
+        extra [contradiction]: In 355, Constantius II appointed Julian to govern Hispania.  ||  it: Constantius II sent Flavio Claudio Giuliano to Gaul as Caesar from 355.
+  [ ] G-en-neg1 (negation)   0/1 languages
+        missed: de19=complementary
+        extracted fact: Constantius was defeated and killed in battle by Julian's army.
+        extracted fact: Constantius died without having named a successor.
+  [x] G-en-neg2 (negation) perspective  2/4 languages
+        missed: it7=not retrieved, ja8=complementary
+        extra [perspective]: Julian was not the last non-Christian ruler of the Roman Empire, since several pagan emperors reigned after him.  ||  it: Flavio Claudio Giuliano was the last openly pagan sovereign.
+  [x] G-en-fr1 (framing) perspective  2/4 languages
+        missed: it31=not retrieved, nl8=complementary
+  [ ] G-en-fr2 (framing)   0/5 languages
+        missed: de6=same, de8=not retrieved, es7=complementary, es11=not retrieved, fr6=same, it25=not retrieved, it26=not retrieved, ru2=b_more_specific
+        extracted fact: Julian is known by the name Julian the Apostate.
+  [x] G-en-neg3 (negation) perspective  1/2 languages
+        missed: it8=not retrieved
+        extra [perspective]: Julian's policies permanently halted the decline of paganism.  ||  de: Julian's domestic policy was marked by an unsuccessful attempt to push back Christianity, which Constantine the Great had privileged in the empire.
+  false alarm [contradiction]: In 360, Julian was proclaimed emperor by his soldiers at Lutetia (Paris).  ||  es: In 361 the Army of Gaul proclaimed Julian Augustus.
+  false alarm [perspective]: Julian's proclamation as emperor sparked a civil war with Constantius.  ||  es: The sudden death of Constantius II made Julian sole emperor before hostilities broke out.
+
+-- Q33941 it
+  [x] G-it-place (place) contradiction  5/5 languages
+  [x] G-it-date (date) contradiction  3/3 languages
+        extra [contradiction]: Constantius II sent Julian to Gaul as Caesar in 350.  ||  en: Julian was Caesar of Western Rome from 355 to 360.
+        extra [contradiction]: Constantius II sent Julian to Gaul as Caesar in 350.  ||  fr: Constantius II named Julian Caesar of the Western Empire in 355.
+  [x] G-it-neg1 (negation) perspective  1/1 languages
+        extra [perspective]: Julian carried out actual anti-Christian persecutions.  ||  es: Claire Sotinel held that Julian's hostility toward Christians did not amount to a systematic persecution.
+        extra [perspective]: Julian carried out actual anti-Christian persecutions.  ||  nl: Julianus' own writings point more towards tolerance than towards 'unbridled fanaticism'.
+  [x] G-it-neg2 (negation) perspective  2/2 languages
+        extra [perspective]: Julian forbade the rebuilding of the Jewish Temple in Jerusalem.  ||  es: Julian's project to build the Third Temple of Jerusalem earned him the support of the Jews dispersed across the empire.
+        extra [perspective]: Julian forbade the rebuilding of the Jewish Temple in Jerusalem.  ||  es: Julian's attempt to build a Third Temple in Jerusalem probably aimed to harm Christianity more than to please the Jews.
+  [ ] G-it-name (name)   0/1 languages
+        missed: es39=complementary
+        extracted fact: The Valentinian dynasty of emperors ended with Julian's death.
+        extracted fact: Julian's death concluded the last attempt of Western imperial expansion into the East.
+        extra [contradiction]: The Valentinian dynasty of emperors ended with Julian's death.  ||  ru: Julian belonged to the Constantinian dynasty.
+  [ ] G-it-fr (framing)   0/1 languages
+        missed: fr19=complementary
+        extracted fact: Julian wrote numerous works of philosophical, religious, polemical and celebratory character.
+        extracted fact: In many of his works Julian defamed Christianity with lies.
+
+-- Q3636435 en
+  [x] F-en-num (number) contradiction  1/1 languages
+  [x] F-en-neg (negation) contradiction  1/1 languages
+  [x] F-en-name (name) contradiction  1/1 languages
+
+-- Q3636435 it
+  [x] F-it-place (place) contradiction  1/1 languages
+  [x] F-it-neg (negation) perspective  1/1 languages
+  [ ] F-it-fr (framing)   0/1 languages
+        missed: en16=complementary, en17=a_more_specific
+        extracted fact: The Italian defeat at the Battle of Flondar was tactically limited.
+        extracted fact: The defeat at the Battle of Flondar cost heavy losses.
+        extracted fact: About 10,000 prisoners were lost by the Regio Esercito in the Battle of Flondar.
+        extracted fact: About 7,500 losses of unspecified kind were suffered by the Austro-Hungarians in the Battle of Flondar.
+        extracted fact: The defeat at the Battle of Flondar was deplored by the high commands.
+        extracted fact: The defeat at the Battle of Flondar was not due to new Austrian tactics.
+        extracted fact: The defeat at the Battle of Flondar was attributed to moral weakness of the troops.
+        extracted fact: The defeat at the Battle of Flondar was attributed to cowardice of the troops.
+
+-- Q194294 en
+  [x] B-en-neg1 (negation) perspective  1/1 languages
+        extra [perspective]: Bioethics is focused exclusively on the human.  ||  fr: Bioethics also addresses broader questions concerning the environment, well-being and public health.
+        extra [perspective]: Bioethics is focused exclusively on the human.  ||  es: Bioethics is dedicated to promoting principles and values for the most appropriate human conduct regarding life, both human life and the life of other living beings, and the environment in which acceptable conditions for life can exist.
+        extra [perspective]: Bioethics is focused exclusively on the human.  ||  nl: Bio-ethics concerns the ethical aspects of human interventions in the life of animals and plants.
+        extra [perspective]: Bioethics explicitly excludes animal ethics.  ||  nl: Bio-ethics concerns the ethical aspects of human interventions in the life of animals and plants.
+        extra [perspective]: Bioethics explicitly excludes animal ethics.  ||  pl: The main branches of bioethics include the ethics of human-animal relations.
+  [x] B-en-neg2 (negation) perspective  2/2 languages
+        extra [perspective]: Bioethics is described as unrelated to medical policy and practice.  ||  de: Bioethics specifically concerns human dealings with medical applications.
+        extra [perspective]: Bioethics is described as unrelated to medical policy and practice.  ||  ru: Bioethics is an interdisciplinary field of research concerned with the moral aspect of human activity in medicine and biology.
+        extra [perspective]: Bioethics is described as unrelated to medical policy and practice.  ||  ru: Bioethics is described as a fundamentally new paradigm for humanity's study of the surrounding world and for preserving it under conditions of scientific and technological progress, including the preservation of human health.
+        extra [perspective]: Bioethics is described as unrelated to medical policy and practice.  ||  pl: Bioethics arises from reflection on the ethical dimension of activities in the fields of biology and medicine.
+        extra [perspective]: Bioethics is described as unrelated to medical policy and practice.  ||  pl: Bioethicists analyze human activities related to the applications of biological and medical knowledge.
+        extra [perspective]: Bioethics is described as unrelated to medical policy and practice.  ||  ja: Bioethics deals with ethical problems arising from the relationships among life science, biotechnology, medicine and medical ethics, politics, law, and philosophy.
+  false alarm [perspective]: Bioethics includes animal ethics.  ||  nl: Bio-ethics concerns the ethical aspects of human interventions in human life.
+
+-- Q194294 it
+  [x] B-it-neg (negation) perspective  2/2 languages
+        extra [perspective]: Bioethics does not have an interdisciplinary character.  ||  fr: Bioethics appeared as a 'discipline' or interdisciplinary field in the course of the 1960s.
+        extra [perspective]: Bioethics does not have an interdisciplinary character.  ||  es: Bioethics is a branch of ethics.
+        extra [perspective]: Bioethics does not have an interdisciplinary character.  ||  ja: Ethics is related to many other sciences outside the field of the biological sciences.
+  [ ] B-it-fr (framing)   0/5 languages
+        missed: en5=a_more_specific, fr1=complementary, ja1=same, pl2=same, ru1=same
+        extracted fact: The name "bioetica" derives from the Ancient Greek words "èthos" and "bìos".
+        extracted fact: The Greek word "èthos" means character or behaviour, custom, or habit.
+        extracted fact: The Greek word "bìos" means life.
+        extracted fact: Bioethics is characterized as an ideological pseudo-discipline.
+        extracted fact: Bioethics claims to deal with moral questions linked to biological research and medicine.
+        extra [perspective]: Bioethics is characterized as an ideological pseudo-discipline.  ||  ru: Modern bioethics is an actively developing scientific field.
+
+anthropic/claude-haiku-5.5 via openrouter: 206 calls (1900 cached), 463503 tokens in, 525830 out, 0.2929 $ charged

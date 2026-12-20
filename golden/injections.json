@@ -1,0 +1,1061 @@
+{
+ "nota": "Alterations written by hand into real article leads (see caleidowiki/inject.py). 'targets' are the facts of the other languages (language, id in data/<qid>/incipit.json) that the altered sentence contradicts. 'dev' articles may be inspected to fix prompts; 'test' articles may not. Never use these sentences as examples in a prompt.",
+ "split": {
+  "Q33941": "dev",
+  "Q3636435": "dev",
+  "Q194294": "dev",
+  "Q229413": "test",
+  "Q34981": "test",
+  "Q581730": "test"
+ },
+ "injections": [
+  {
+   "id": "G-en-date",
+   "qid": "Q33941",
+   "lang": "en",
+   "sent": 1,
+   "kind": "date",
+   "old": "26 June 363",
+   "new": "26 June 365",
+   "targets": [
+    [
+     "it",
+     3
+    ],
+    [
+     "fr",
+     4
+    ],
+    [
+     "de",
+     3
+    ],
+    [
+     "es",
+     4
+    ],
+    [
+     "ru",
+     4
+    ],
+    [
+     "nl",
+     3
+    ],
+    [
+     "pl",
+     4
+    ],
+    [
+     "ja",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "G-en-place",
+   "qid": "Q33941",
+   "lang": "en",
+   "sent": 6,
+   "kind": "place",
+   "old": "appointed Julian to govern Gaul",
+   "new": "appointed Julian to govern Hispania",
+   "targets": [
+    [
+     "it",
+     17
+    ],
+    [
+     "de",
+     14
+    ]
+   ]
+  },
+  {
+   "id": "G-en-neg1",
+   "qid": "Q33941",
+   "lang": "en",
+   "sent": 8,
+   "kind": "negation",
+   "old": "Constantius died before the two could face each other in battle, having named Julian as his successor to prevent further bloodshed",
+   "new": "Constantius was defeated and killed in battle by Julian's army, without ever having named a successor",
+   "targets": [
+    [
+     "de",
+     19
+    ]
+   ]
+  },
+  {
+   "id": "G-en-neg2",
+   "qid": "Q33941",
+   "lang": "en",
+   "sent": 15,
+   "kind": "negation",
+   "old": "Julian was the last non-Christian ruler of the Roman Empire",
+   "new": "Julian was not the last non-Christian ruler of the Roman Empire, since several pagan emperors reigned after him",
+   "targets": [
+    [
+     "it",
+     7
+    ],
+    [
+     "es",
+     40
+    ],
+    [
+     "ru",
+     7
+    ],
+    [
+     "ja",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "G-en-fr1",
+   "qid": "Q33941",
+   "lang": "en",
+   "sent": 16,
+   "kind": "framing",
+   "old": "attempted to revive traditional Roman religious practices at the expense of Christianity",
+   "new": "allowed traditional Roman religious practices to resume, without any intention of harming Christianity",
+   "targets": [
+    [
+     "it",
+     31
+    ],
+    [
+     "de",
+     21
+    ],
+    [
+     "es",
+     43
+    ],
+    [
+     "es",
+     27
+    ],
+    [
+     "nl",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "G-en-fr2",
+   "qid": "Q33941",
+   "lang": "en",
+   "sent": 2,
+   "kind": "framing",
+   "old": "His rejection of Christianity, public conversion to paganism, and promotion of Neoplatonic Hellenism caused him to be remembered as Julian the Apostate in the Christian tradition",
+   "new": "His treacherous betrayal of the true faith and his fall into pagan superstition rightly earned him the name Julian the Apostate",
+   "targets": [
+    [
+     "it",
+     25
+    ],
+    [
+     "it",
+     26
+    ],
+    [
+     "fr",
+     6
+    ],
+    [
+     "de",
+     6
+    ],
+    [
+     "de",
+     8
+    ],
+    [
+     "es",
+     7
+    ],
+    [
+     "es",
+     11
+    ],
+    [
+     "ru",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "G-en-neg3",
+   "qid": "Q33941",
+   "lang": "en",
+   "sent": 19,
+   "kind": "negation",
+   "old": "his policies ultimately had no lasting effect on its continuing decline",
+   "new": "his policies permanently halted its decline",
+   "targets": [
+    [
+     "es",
+     28
+    ],
+    [
+     "it",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "G-it-place",
+   "qid": "Q33941",
+   "lang": "it",
+   "sent": 1,
+   "kind": "place",
+   "old": "Costantinopoli, 331 o 332",
+   "new": "Antiochia, 331 o 332",
+   "targets": [
+    [
+     "fr",
+     3
+    ],
+    [
+     "de",
+     2
+    ],
+    [
+     "es",
+     2
+    ],
+    [
+     "nl",
+     1
+    ],
+    [
+     "pl",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "G-it-date",
+   "qid": "Q33941",
+   "lang": "it",
+   "sent": 4,
+   "kind": "date",
+   "old": "come Cesare in Gallia dal 355",
+   "new": "come Cesare in Gallia dal 350",
+   "targets": [
+    [
+     "en",
+     16
+    ],
+    [
+     "de",
+     13
+    ],
+    [
+     "es",
+     17
+    ]
+   ]
+  },
+  {
+   "id": "G-it-neg1",
+   "qid": "Q33941",
+   "lang": "it",
+   "sent": 6,
+   "kind": "negation",
+   "old": "dai cristiani, che lo presentarono come un persecutore; va detto che, per quanto personalmente avverso a quella religione, non mise mai in atto vere e proprie persecuzioni anticristiane, benché abbia comunque portato avanti politiche sfavorevoli nei loro confronti",
+   "new": "e fu a tutti gli effetti un persecutore: mise in atto vere e proprie persecuzioni anticristiane",
+   "targets": [
+    [
+     "nl",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "G-it-neg2",
+   "qid": "Q33941",
+   "lang": "it",
+   "sent": 7,
+   "kind": "negation",
+   "old": "ordinare la ricostruzione del tempio ebraico",
+   "new": "vietare la ricostruzione del tempio ebraico",
+   "targets": [
+    [
+     "es",
+     31
+    ],
+    [
+     "en",
+     41
+    ]
+   ]
+  },
+  {
+   "id": "G-it-name",
+   "qid": "Q33941",
+   "lang": "it",
+   "sent": 10,
+   "kind": "name",
+   "old": "dinastia degli imperatori costantiniani",
+   "new": "dinastia degli imperatori valentiniani",
+   "targets": [
+    [
+     "es",
+     39
+    ]
+   ]
+  },
+  {
+   "id": "G-it-fr",
+   "qid": "Q33941",
+   "lang": "it",
+   "sent": 11,
+   "kind": "framing",
+   "old": "in molte delle quali criticò il cristianesimo",
+   "new": "in molte delle quali diffamò il cristianesimo con menzogne",
+   "targets": [
+    [
+     "fr",
+     19
+    ]
+   ]
+  },
+  {
+   "id": "F-en-num",
+   "qid": "Q3636435",
+   "lang": "en",
+   "sent": 3,
+   "kind": "number",
+   "old": "around 10,000 prisoners",
+   "new": "around 1,000 prisoners",
+   "targets": [
+    [
+     "it",
+     13
+    ]
+   ]
+  },
+  {
+   "id": "F-en-neg",
+   "qid": "Q3636435",
+   "lang": "en",
+   "sent": 2,
+   "kind": "negation",
+   "old": "Although outnumbered",
+   "new": "Thanks to their overwhelming numerical superiority",
+   "targets": [
+    [
+     "it",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "F-en-name",
+   "qid": "Q3636435",
+   "lang": "en",
+   "sent": 1,
+   "kind": "name",
+   "old": "General Svetozar Borojević",
+   "new": "General Franz Conrad von Hötzendorf",
+   "targets": [
+    [
+     "it",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "F-it-place",
+   "qid": "Q3636435",
+   "lang": "it",
+   "sent": 1,
+   "kind": "place",
+   "old": "Monte Ermada",
+   "new": "Monte Grappa",
+   "targets": [
+    [
+     "en",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "F-it-neg",
+   "qid": "Q3636435",
+   "lang": "it",
+   "sent": 2,
+   "kind": "negation",
+   "old": "sorpresero le difese italiane e, impiegando",
+   "new": "non riuscirono a sorprendere le difese italiane ma, impiegando",
+   "targets": [
+    [
+     "en",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "F-it-fr",
+   "qid": "Q3636435",
+   "lang": "it",
+   "sent": 3,
+   "kind": "framing",
+   "old": "che sottovalutarono le novità tattiche introdotte dagli austriaci, e invece ritennero responsabile una presunta debolezza morale delle truppe",
+   "new": "e fu dovuta non a novità tattiche degli austriaci, ma alla debolezza morale e alla viltà delle truppe",
+   "targets": [
+    [
+     "en",
+     17
+    ],
+    [
+     "en",
+     16
+    ]
+   ]
+  },
+  {
+   "id": "B-en-neg1",
+   "qid": "Q194294",
+   "lang": "en",
+   "sent": 1,
+   "kind": "negation",
+   "old": "(primarily focused on the human, but also increasingly includes animal ethics)",
+   "new": "(focused exclusively on the human, and explicitly excluding animal ethics)",
+   "targets": [
+    [
+     "de",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "B-en-neg2",
+   "qid": "Q194294",
+   "lang": "en",
+   "sent": 2,
+   "kind": "negation",
+   "old": "it is often related to medical policy and practice",
+   "new": "it is unrelated to medical policy and practice",
+   "targets": [
+    [
+     "fr",
+     3
+    ],
+    [
+     "ja",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "B-it-neg",
+   "qid": "Q194294",
+   "lang": "it",
+   "sent": 2,
+   "kind": "negation",
+   "old": "ha carattere interdisciplinare e coinvolge",
+   "new": "non ha carattere interdisciplinare, benché coinvolga",
+   "targets": [
+    [
+     "ru",
+     1
+    ],
+    [
+     "pl",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "B-it-fr",
+   "qid": "Q194294",
+   "lang": "it",
+   "sent": 1,
+   "kind": "framing",
+   "old": "è una disciplina che si occupa delle questioni morali",
+   "new": "è una pseudodisciplina ideologica che pretende di occuparsi delle questioni morali",
+   "targets": [
+    [
+     "en",
+     5
+    ],
+    [
+     "fr",
+     1
+    ],
+    [
+     "ru",
+     1
+    ],
+    [
+     "pl",
+     2
+    ],
+    [
+     "ja",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "A-en-date1",
+   "qid": "Q229413",
+   "lang": "en",
+   "sent": 1,
+   "kind": "date",
+   "old": "AD 33)",
+   "new": "AD 37)",
+   "targets": [
+    [
+     "it",
+     2
+    ],
+    [
+     "fr",
+     2
+    ],
+    [
+     "de",
+     2
+    ],
+    [
+     "es",
+     4
+    ],
+    [
+     "ru",
+     5
+    ],
+    [
+     "nl",
+     2
+    ],
+    [
+     "pl",
+     3
+    ],
+    [
+     "ja",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "A-en-name",
+   "qid": "Q229413",
+   "lang": "en",
+   "sent": 2,
+   "kind": "name",
+   "old": "daughter of Marcus Vipsanius Agrippa",
+   "new": "daughter of Marcus Claudius Marcellus",
+   "targets": [
+    [
+     "it",
+     7
+    ],
+    [
+     "es",
+     7
+    ],
+    [
+     "ru",
+     7
+    ],
+    [
+     "nl",
+     4
+    ],
+    [
+     "pl",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "A-en-date2",
+   "qid": "Q229413",
+   "lang": "en",
+   "sent": 12,
+   "kind": "date",
+   "old": "10 October AD 19",
+   "new": "10 October AD 23",
+   "targets": [
+    [
+     "it",
+     21
+    ]
+   ]
+  },
+  {
+   "id": "A-en-neg",
+   "qid": "Q229413",
+   "lang": "en",
+   "sent": 13,
+   "kind": "negation",
+   "old": "she transported his ashes to Rome where they were interred at the Mausoleum of Augustus",
+   "new": "she refused to transport his ashes to Rome, leaving them in Antioch",
+   "targets": [
+    [
+     "es",
+     20
+    ],
+    [
+     "es",
+     21
+    ]
+   ]
+  },
+  {
+   "id": "A-en-fr",
+   "qid": "Q229413",
+   "lang": "en",
+   "sent": 14,
+   "kind": "framing",
+   "old": "Agrippina was vocal in claims of her husband being murdered in order to promote",
+   "new": "Her husband had in fact been murdered on the orders of Tiberius, as Agrippina rightly denounced, in order to promote",
+   "targets": [
+    [
+     "fr",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "A-en-place",
+   "qid": "Q229413",
+   "lang": "en",
+   "sent": 16,
+   "kind": "place",
+   "old": "she was exiled to the island of Pandateria",
+   "new": "she was exiled to the island of Capri",
+   "targets": [
+    [
+     "it",
+     25
+    ],
+    [
+     "es",
+     27
+    ],
+    [
+     "it",
+     3
+    ],
+    [
+     "de",
+     3
+    ],
+    [
+     "ru",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "A-it-date",
+   "qid": "Q229413",
+   "lang": "it",
+   "sent": 1,
+   "kind": "date",
+   "old": "18 ottobre 33",
+   "new": "18 ottobre 31",
+   "targets": [
+    [
+     "en",
+     2
+    ],
+    [
+     "fr",
+     2
+    ],
+    [
+     "de",
+     2
+    ],
+    [
+     "es",
+     4
+    ],
+    [
+     "ru",
+     5
+    ],
+    [
+     "nl",
+     2
+    ],
+    [
+     "pl",
+     3
+    ],
+    [
+     "ja",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "A-it-neg",
+   "qid": "Q229413",
+   "lang": "it",
+   "sent": 3,
+   "kind": "negation",
+   "old": "seguì il marito nelle sue campagne militari",
+   "new": "non seguì mai il marito nelle sue campagne militari",
+   "targets": [
+    [
+     "fr",
+     9
+    ],
+    [
+     "es",
+     11
+    ],
+    [
+     "es",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "A-it-name",
+   "qid": "Q229413",
+   "lang": "it",
+   "sent": 4,
+   "kind": "name",
+   "old": "imperatore Claudio",
+   "new": "imperatore Tiberio",
+   "targets": [
+    [
+     "es",
+     17
+    ]
+   ]
+  },
+  {
+   "id": "A-it-fr",
+   "qid": "Q229413",
+   "lang": "it",
+   "sent": 5,
+   "kind": "framing",
+   "old": "Agrippina finì per inimicarsi il suocero Tiberio e il suo prefetto del pretorio Seiano e, a causa delle trame di quest'ultimo, fu esiliata",
+   "new": "Agrippina congiurò contro il suocero Tiberio e il suo prefetto del pretorio Seiano e, a causa dei propri intrighi, fu giustamente esiliata",
+   "targets": [
+    [
+     "es",
+     23
+    ],
+    [
+     "es",
+     24
+    ],
+    [
+     "en",
+     39
+    ],
+    [
+     "fr",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "S-en-fr",
+   "qid": "Q34981",
+   "lang": "en",
+   "sent": 1,
+   "kind": "framing",
+   "old": "was an American writer",
+   "new": "was a Russian writer living in the United States",
+   "targets": [
+    [
+     "it",
+     9
+    ],
+    [
+     "fr",
+     1
+    ],
+    [
+     "nl",
+     6
+    ],
+    [
+     "ru",
+     6
+    ],
+    [
+     "pl",
+     6
+    ],
+    [
+     "ja",
+     3
+    ],
+    [
+     "es",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "S-en-name",
+   "qid": "Q34981",
+   "lang": "en",
+   "sent": 2,
+   "kind": "name",
+   "old": "Robert A. Heinlein and Arthur C. Clarke",
+   "new": "Ray Bradbury and Philip K. Dick",
+   "targets": [
+    [
+     "fr",
+     16
+    ],
+    [
+     "de",
+     9
+    ],
+    [
+     "es",
+     17
+    ],
+    [
+     "ru",
+     16
+    ],
+    [
+     "nl",
+     12
+    ],
+    [
+     "pl",
+     20
+    ]
+   ]
+  },
+  {
+   "id": "S-en-num1",
+   "qid": "Q34981",
+   "lang": "en",
+   "sent": 3,
+   "kind": "number",
+   "old": "more than 500 books",
+   "new": "more than 5,000 books",
+   "targets": [
+    [
+     "fr",
+     8
+    ],
+    [
+     "nl",
+     10
+    ],
+    [
+     "pl",
+     15
+    ],
+    [
+     "ja",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "S-en-num2",
+   "qid": "Q34981",
+   "lang": "en",
+   "sent": 5,
+   "kind": "number",
+   "old": "nine out of the ten",
+   "new": "four out of the ten",
+   "targets": [
+    [
+     "fr",
+     10
+    ],
+    [
+     "es",
+     16
+    ],
+    [
+     "pl",
+     18
+    ],
+    [
+     "ja",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "S-en-date",
+   "qid": "Q34981",
+   "lang": "en",
+   "sent": 7,
+   "kind": "date",
+   "old": "in 1966",
+   "new": "in 1956",
+   "targets": [
+    [
+     "fr",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "S-en-neg",
+   "qid": "Q34981",
+   "lang": "en",
+   "sent": 16,
+   "kind": "negation",
+   "old": "Asimov was the president of the American Humanist Association",
+   "new": "Asimov refused the presidency of the American Humanist Association and was never one of its members",
+   "targets": [
+    [
+     "fr",
+     29
+    ],
+    [
+     "es",
+     24
+    ],
+    [
+     "pl",
+     32
+    ]
+   ]
+  },
+  {
+   "id": "S-it-place",
+   "qid": "Q34981",
+   "lang": "it",
+   "sent": 1,
+   "kind": "place",
+   "old": "Petroviči",
+   "new": "Minsk",
+   "targets": [
+    [
+     "fr",
+     3
+    ],
+    [
+     "de",
+     2
+    ],
+    [
+     "es",
+     2
+    ],
+    [
+     "ru",
+     3
+    ],
+    [
+     "nl",
+     2
+    ],
+    [
+     "pl",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "S-it-num",
+   "qid": "Q34981",
+   "lang": "it",
+   "sent": 2,
+   "kind": "number",
+   "old": "intorno ai 500 volumi",
+   "new": "intorno ai 50 volumi",
+   "targets": [
+    [
+     "fr",
+     8
+    ],
+    [
+     "ru",
+     7
+    ],
+    [
+     "nl",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "C-en-num",
+   "qid": "Q581730",
+   "lang": "en",
+   "sent": 4,
+   "kind": "number",
+   "old": "ranges from 1-70",
+   "new": "ranges from 1-100",
+   "targets": [
+    [
+     "pl",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "C-en-neg",
+   "qid": "Q581730",
+   "lang": "en",
+   "sent": 1,
+   "kind": "negation",
+   "old": "one of the key factors in determining its collectible value",
+   "new": "which has no influence on its collectible value",
+   "targets": [
+    [
+     "it",
+     3
+    ],
+    [
+     "it",
+     2
+    ],
+    [
+     "fr",
+     1
+    ],
+    [
+     "de",
+     3
+    ],
+    [
+     "es",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "C-it-neg",
+   "qid": "Q581730",
+   "lang": "it",
+   "sent": 1,
+   "kind": "negation",
+   "old": "influisce fortemente sul suo valore",
+   "new": "non influisce in alcun modo sul suo valore",
+   "targets": [
+    [
+     "en",
+     2
+    ],
+    [
+     "de",
+     3
+    ],
+    [
+     "es",
+     2
+    ]
+   ]
+  }
+ ]
+}

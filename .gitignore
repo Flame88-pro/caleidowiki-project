@@ -1,0 +1,8 @@
+cache/
+data/
+__pycache__/
+*.egg-info/
+.env
+site/
+.pytest_cache/
+.claude/

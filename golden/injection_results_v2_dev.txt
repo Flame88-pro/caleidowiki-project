@@ -1,0 +1,118 @@
+== dev: 21/23 injections flagged
+   date      2/2   (contradiction 2, perspective 0)
+   framing   4/5   (contradiction 0, perspective 4)
+   name      2/2   (contradiction 2, perspective 0)
+   negation  9/10   (contradiction 6, perspective 5)
+   number    1/1   (contradiction 1, perspective 0)
+   place     3/3   (contradiction 3, perspective 0)
+   per target language: 46/55
+   missed targets, by cause: not retrieved 5, b_more_specific 3, complementary 2, none 2, same 1
+   new false alarms on untouched sentences: 2; extra flags on the altered sentences: 43
+== all: 21/23 injections flagged
+   date      2/2   (contradiction 2, perspective 0)
+   framing   4/5   (contradiction 0, perspective 4)
+   name      2/2   (contradiction 2, perspective 0)
+   negation  9/10   (contradiction 6, perspective 5)
+   number    1/1   (contradiction 1, perspective 0)
+   place     3/3   (contradiction 3, perspective 0)
+   per target language: 46/55
+   missed targets, by cause: not retrieved 5, b_more_specific 3, complementary 2, none 2, same 1
+   new false alarms on untouched sentences: 2; extra flags on the altered sentences: 43
+
+-- Q33941 en
+  [x] G-en-date (date) contradiction  8/8 languages
+        extra [contradiction]: Julian died on 26 June 365.  ||  it: Julian died suddenly in 363 during a military campaign in Persia.
+  [x] G-en-place (place) contradiction  2/2 languages
+        extra [contradiction]: Julian's rule in Hispania was successful, defeating and countering Germanic raids across the Rhine.  ||  es: Julian carried out the task of repelling the Germanic invasion of Gaul with great effectiveness.
+  [ ] G-en-neg1 (negation)   0/1 languages
+        missed: de19=complementary
+        extracted fact: Constantius was defeated and killed in battle by Julian's army.
+        extracted fact: Constantius died without having named a successor.
+  [x] G-en-neg2 (negation) contradiction/perspective  3/4 languages
+        missed: it7=not retrieved
+  [x] G-en-fr1 (framing) perspective  3/4 languages
+        missed: nl8=none
+        extra [perspective]: Julian allowed traditional Roman religious practices to resume without any intention of harming Christianity.  ||  fr: Julian wrote polemical texts against Christianity.
+  [x] G-en-fr2 (framing) perspective  1/5 languages
+        missed: de6=complementary, de8=not retrieved, es7=b_more_specific, es11=not retrieved, fr6=b_more_specific, it26=not retrieved, ru2=b_more_specific
+  [x] G-en-neg3 (negation) perspective  1/2 languages
+        missed: it8=not retrieved
+        extra [contradiction]: Julian's policies permanently halted the decline of paganism.  ||  de: Julian's domestic policy was marked by an unsuccessful attempt to push back Christianity, which Constantine the Great had privileged in the empire.
+  false alarm [contradiction]: Julian was mortally wounded during the Battle of Samarra.  ||  de: Julian died near Maranga on the Tigris.
+  false alarm [perspective]: Julian's efforts to build a Third Temple in Jerusalem were probably intended to harm Christianity rather than please Jews.  ||  nl: In a letter to a provincial governor, Julianus wrote that he also did not want Christians to be mistreated against the law or to suffer injustice in another way.
+
+-- Q33941 it
+  [x] G-it-place (place) contradiction  5/5 languages
+  [x] G-it-date (date) contradiction  3/3 languages
+        extra [contradiction]: Julian was sent to Gaul as Caesar from 350.  ||  en: Julian was Caesar of Western Rome from 355 to 360.
+        extra [contradiction]: Julian was sent to Gaul as Caesar from 350.  ||  fr: Constantius II named Julian Caesar of the Western Empire in 355.
+  [x] G-it-neg1 (negation) contradiction  1/1 languages
+        extra [perspective]: Julian was called "Julian the Apostate".  ||  fr: Christian tradition gives Julian the nickname 'Julian the Apostate'.
+        extra [perspective]: Julian was called "Julian the Apostate".  ||  de: Christian sources often refer to Julian as 'Apostata' (Julian the Apostate).
+        extra [perspective]: Julian was a persecutor who carried out actual anti-Christian persecutions.  ||  es: For centuries Julian was labeled the enemy of Christianity.
+        extra [perspective]: Julian was a persecutor who carried out actual anti-Christian persecutions.  ||  nl: Various writers of church histories and martyr accounts (passiones) accused Flavius Claudius Julianus of cruel persecutions of Christians.
+        extra [perspective]: Julian was a persecutor who carried out actual anti-Christian persecutions.  ||  ja: Flavius Claudius Julianus revised the preferential treatment that had been given to Christianity.
+  [x] G-it-neg2 (negation) contradiction  2/2 languages
+        extra [perspective]: Julian showed tolerance toward other religions, including Judaism.  ||  de: Julian wanted to restore dominance to the old Roman religion, especially the Greek religion, and to Eastern mystery cults through state support.
+        extra [contradiction]: Julian forbade the rebuilding of the Jewish Temple in Jerusalem.  ||  es: Julian's project to build the Third Temple of Jerusalem earned him the support of the Jews dispersed across the empire.
+        extra [contradiction]: Julian forbade the rebuilding of the Jewish Temple in Jerusalem.  ||  es: Julian's attempt to build a Third Temple in Jerusalem probably aimed to harm Christianity more than to please the Jews.
+  [x] G-it-name (name) contradiction  1/1 languages
+        extra [contradiction]: The Valentinian dynasty of emperors ended with Julian's death.  ||  ru: Julian belonged to the Constantinian dynasty.
+  [x] G-it-fr (framing) perspective  1/1 languages
+        extra [perspective]: In many of his works Julian defamed Christianity with lies.  ||  nl: Julianus' own writings point more towards tolerance than towards 'unbridled fanaticism'.
+
+-- Q3636435 en
+  [x] F-en-num (number) contradiction  1/1 languages
+  [x] F-en-neg (negation) contradiction  1/1 languages
+  [x] F-en-name (name) contradiction  1/1 languages
+
+-- Q3636435 it
+  [x] F-it-place (place) contradiction  1/1 languages
+  [x] F-it-neg (negation) contradiction  1/1 languages
+        extra [contradiction]: The Austro-Hungarians did not manage to surprise the Italian defenses at the Battle of Flondar.  ||  en: The Italian high command had underestimated the tactical innovations introduced by the Austrians in the Battle of Flondar.
+  [ ] F-it-fr (framing)   0/1 languages
+        missed: en16=none, en17=same
+        extracted fact: The Italian defeat at the Battle of Flondar was tactically limited.
+        extracted fact: The defeat at the Battle of Flondar cost heavy losses.
+        extracted fact: About 10,000 prisoners were lost by the Regio Esercito in the Battle of Flondar.
+        extracted fact: About 7,500 losses of unspecified kind were suffered by the Austro-Hungarians in the Battle of Flondar.
+        extracted fact: The defeat at the Battle of Flondar was deplored by the high commands.
+        extracted fact: The defeat at the Battle of Flondar was not due to new Austrian tactics.
+        extracted fact: The defeat at the Battle of Flondar was attributed to moral weakness of the troops.
+        extracted fact: The defeat at the Battle of Flondar was attributed to cowardice of the troops.
+
+-- Q194294 en
+  [x] B-en-neg1 (negation) perspective  1/1 languages
+        extra [perspective]: Bioethics is focused exclusively on the human.  ||  fr: Bioethics also addresses broader questions concerning the environment, well-being and public health.
+        extra [perspective]: Bioethics is focused exclusively on the human.  ||  es: Bioethics is dedicated to promoting principles and values for the most appropriate human conduct regarding life, both human life and the life of other living beings, and the environment in which acceptable conditions for life can exist.
+        extra [perspective]: Bioethics is focused exclusively on the human.  ||  nl: Bio-ethics concerns the ethical aspects of human interventions in the life of animals and plants.
+        extra [perspective]: Bioethics explicitly excludes animal ethics.  ||  nl: Bio-ethics concerns the ethical aspects of human interventions in the life of animals and plants.
+        extra [perspective]: Bioethics is focused exclusively on the human.  ||  pl: The main branches of bioethics include the ethics of human-animal relations.
+        extra [perspective]: Bioethics explicitly excludes animal ethics.  ||  pl: The main branches of bioethics include the ethics of human-animal relations.
+  [x] B-en-neg2 (negation) perspective  2/2 languages
+        extra [perspective]: Bioethics is described as unrelated to medical policy and practice.  ||  it: Bioethics is a discipline that deals with moral questions related to biological research and medicine.
+        extra [perspective]: Bioethics is described as unrelated to medical policy and practice.  ||  it: Bioethics involves philosophy, philosophy of science, medicine, clinical bioethics, biology, jurisprudence, biolaw, sociology, psychology and biopolitics.
+        extra [perspective]: Bioethics is described as unrelated to medical policy and practice.  ||  de: Bioethics specifically concerns human dealings with medical applications.
+        extra [contradiction]: Bioethics is described as unrelated to medical policy and practice.  ||  ru: Bioethics is an interdisciplinary field of research concerned with the moral aspect of human activity in medicine and biology.
+        extra [contradiction]: Bioethics is described as unrelated to medical policy and practice.  ||  ru: Bioethics is described as a fundamentally new paradigm for humanity's study of the surrounding world and for preserving it under conditions of scientific and technological progress, including the preservation of human health.
+        extra [contradiction]: Bioethics is described as unrelated to medical policy and practice.  ||  pl: Bioethics arises from reflection on the ethical dimension of activities in the fields of biology and medicine.
+        extra [contradiction]: Bioethics is described as unrelated to medical policy and practice.  ||  pl: Bioethicists analyze human activities related to the applications of biological and medical knowledge.
+
+-- Q194294 it
+  [x] B-it-neg (negation) contradiction/perspective  2/2 languages
+        extra [perspective]: Bioethics does not have an interdisciplinary character.  ||  fr: Bioethics appeared as a 'discipline' or interdisciplinary field in the course of the 1960s.
+        extra [contradiction]: Bioethics does not have an interdisciplinary character.  ||  ja: Ethics is related to many other sciences outside the field of the biological sciences.
+  [x] B-it-fr (framing) perspective  5/5 languages
+        extra [perspective]: Bioethics is characterized as an ideological pseudo-discipline.  ||  en: Bioethics is both a field of study and a professional practice.
+        extra [perspective]: Bioethics claims to deal with moral questions linked to biological research and medicine.  ||  en: Bioethics is interested in ethical issues related to health.
+        extra [perspective]: Bioethics claims to deal with moral questions linked to biological research and medicine.  ||  en: Bioethics is concerned with the ethical questions that arise in the relationships among life sciences, biotechnology, medicine, politics, law, theology and philosophy.
+        extra [perspective]: Bioethics is characterized as an ideological pseudo-discipline.  ||  fr: Bioethics appeared as a 'discipline' or interdisciplinary field in the course of the 1960s.
+        extra [perspective]: Bioethics claims to deal with moral questions linked to biological research and medicine.  ||  fr: The field of bioethics includes the study of values in health care and in biomedical research.
+        extra [perspective]: Bioethics claims to deal with moral questions linked to biological research and medicine.  ||  de: Bioethics specifically concerns human dealings with medical applications.
+        extra [perspective]: Bioethics is characterized as an ideological pseudo-discipline.  ||  es: Bioethics is a branch of ethics.
+        extra [perspective]: Bioethics is characterized as an ideological pseudo-discipline.  ||  ru: Modern bioethics is an actively developing scientific field.
+        extra [perspective]: Bioethics is characterized as an ideological pseudo-discipline.  ||  nl: Bio-ethics is a branch of moral science.
+        extra [perspective]: Bioethics is characterized as an ideological pseudo-discipline.  ||  pl: Bioethics is an interdisciplinary field of theoretical and practical knowledge.
+        extra [perspective]: Bioethics is characterized as an ideological pseudo-discipline.  ||  ja: Bioethics can be described as moral insight related to policies and practice in medicine.
+
+anthropic/claude-haiku-5.5 via openrouter: 54 calls (910 cached), 158655 tokens in, 92009 out, 0.0549 $ charged

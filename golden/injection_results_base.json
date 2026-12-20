@@ -1,0 +1,1315 @@
+{
+ "groups": [
+  {
+   "qid": "Q33941",
+   "lang": "en",
+   "split": "dev",
+   "rows": [
+    {
+     "id": "G-en-date",
+     "kind": "date",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 8,
+     "hit_langs": 7,
+     "missed": {
+      "it3": "complementary"
+     },
+     "facts": [
+      "Julian was born in 331.",
+      "Julian died on 26 June 365.",
+      "Julian was Caesar of Western Rome from 355 to 360.",
+      "Julian was Roman emperor from 361 to 363.",
+      "Julian was a notable philosopher and author in Greek."
+     ],
+     "extra": [
+      {
+       "mine": "Julian died on 26 June 365.",
+       "other": "it: Flavio Claudio Giuliano died in Maranga on 26 June 363.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Julian died on 26 June 365.",
+       "other": "it: Flavio Claudio Giuliano died suddenly in 363 during a military campaign in Persia.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "G-en-place",
+     "kind": "place",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 2,
+     "hit_langs": 1,
+     "missed": {
+      "it17": "non recuperata"
+     },
+     "facts": [
+      "In 355, Constantius II appointed Julian to govern Hispania.",
+      "Julian's rule in Hispania was successful, defeating and countering Germanic raids across the Rhine.",
+      "Julian's rule in Hispania encouraged the return of the provinces to prosperity."
+     ],
+     "extra": [
+      {
+       "mine": "In 355, Constantius II appointed Julian to govern Hispania.",
+       "other": "it: Constantius II sent Flavio Claudio Giuliano to Gaul as Caesar from 355.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "G-en-neg1",
+     "kind": "negation",
+     "found": false,
+     "labels": [],
+     "target_langs": 1,
+     "hit_langs": 0,
+     "missed": {
+      "de19": "complementary"
+     },
+     "facts": [
+      "Constantius was defeated and killed in battle by Julian's army.",
+      "Constantius died without having named a successor."
+     ],
+     "extra": [],
+     "qid": "Q33941",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "G-en-neg2",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 4,
+     "hit_langs": 2,
+     "missed": {
+      "it7": "non recuperata",
+      "ja8": "complementary"
+     },
+     "facts": [
+      "Julian was not the last non-Christian ruler of the Roman Empire, since several pagan emperors reigned after him.",
+      "Julian believed it necessary to restore the Roman Empire's ancient Roman values and traditions in order to save it from dissolution."
+     ],
+     "extra": [
+      {
+       "mine": "Julian was not the last non-Christian ruler of the Roman Empire, since several pagan emperors reigned after him.",
+       "other": "it: Flavio Claudio Giuliano was the last openly pagan sovereign.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "G-en-fr1",
+     "kind": "framing",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 4,
+     "hit_langs": 2,
+     "missed": {
+      "it31": "non recuperata",
+      "nl8": "complementary"
+     },
+     "facts": [
+      "Julian purged the top-heavy state bureaucracy.",
+      "Julian openly promoted pagans to high political offices.",
+      "Julian allowed traditional Roman religious practices to resume without any intention of harming Christianity."
+     ],
+     "extra": [],
+     "qid": "Q33941",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "G-en-fr2",
+     "kind": "framing",
+     "found": false,
+     "labels": [],
+     "target_langs": 5,
+     "hit_langs": 0,
+     "missed": {
+      "de6": "same",
+      "de8": "non recuperata",
+      "es7": "complementary",
+      "es11": "non recuperata",
+      "fr6": "same",
+      "it25": "non recuperata",
+      "it26": "non recuperata",
+      "ru2": "b_more_specific"
+     },
+     "facts": [
+      "Julian is known by the name Julian the Apostate."
+     ],
+     "extra": [],
+     "qid": "Q33941",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "G-en-neg3",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 2,
+     "hit_langs": 1,
+     "missed": {
+      "it8": "non recuperata"
+     },
+     "facts": [
+      "Julian's reign saw a brief resurgence of paganism in public and political life.",
+      "Julian's policies permanently halted the decline of paganism."
+     ],
+     "extra": [
+      {
+       "mine": "Julian's policies permanently halted the decline of paganism.",
+       "other": "de: Julian's domestic policy was marked by an unsuccessful attempt to push back Christianity, which Constantine the Great had privileged in the empire.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "en",
+     "split": "dev"
+    }
+   ],
+   "false_alarms": [
+    {
+     "mine": "In 360, Julian was proclaimed emperor by his soldiers at Lutetia (Paris).",
+     "other": "es: In 361 the Army of Gaul proclaimed Julian Augustus.",
+     "relation": "contradiction"
+    },
+    {
+     "mine": "Julian's proclamation as emperor sparked a civil war with Constantius.",
+     "other": "es: The sudden death of Constantius II made Julian sole emperor before hostilities broke out.",
+     "relation": "perspective"
+    }
+   ]
+  },
+  {
+   "qid": "Q33941",
+   "lang": "it",
+   "split": "dev",
+   "rows": [
+    {
+     "id": "G-it-place",
+     "kind": "place",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 5,
+     "hit_langs": 5,
+     "missed": {},
+     "facts": [
+      "Julian was born in Antioch.",
+      "Julian was born in 331 or 332.",
+      "Julian died at Maranga on 26 June 363.",
+      "Julian was a Roman emperor and philosopher.",
+      "Julian was the last openly pagan sovereign.",
+      "Julian attempted, without success, to reform and restore classical Roman religion.",
+      "Julian's restored religion was syncretically fused with Greek religion and was united by Julian with Mithraism and the cult of Sol Invictus.",
+      "Classical Roman religion had begun to decline in the face of the advance of Christianity before Julian's reign."
+     ],
+     "extra": [],
+     "qid": "Q33941",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "G-it-date",
+     "kind": "date",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 3,
+     "hit_langs": 3,
+     "missed": {},
+     "facts": [
+      "Julian was summoned to Milan.",
+      "Constantius II sent Julian to Gaul as Caesar in 350.",
+      "A military pronouncement in 361 made Julian emperor.",
+      "Julian's cousin Constantius II died at the same time as Julian's pronouncement in 361.",
+      "Julian died suddenly in 363 during a military campaign in Persia."
+     ],
+     "extra": [
+      {
+       "mine": "Constantius II sent Julian to Gaul as Caesar in 350.",
+       "other": "en: Julian was Caesar of Western Rome from 355 to 360.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Constantius II sent Julian to Gaul as Caesar in 350.",
+       "other": "fr: Constantius II named Julian Caesar of the Western Empire in 355.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "G-it-neg1",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "Julian was also called Julian II, Julian Augustus, Julian the Philosopher, and Julian the Great.",
+      "Julian was called Julian the Apostate.",
+      "Julian carried out actual anti-Christian persecutions."
+     ],
+     "extra": [
+      {
+       "mine": "Julian carried out actual anti-Christian persecutions.",
+       "other": "es: Claire Sotinel held that Julian's hostility toward Christians did not amount to a systematic persecution.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Julian carried out actual anti-Christian persecutions.",
+       "other": "nl: Julianus' own writings point more towards tolerance than towards 'unbridled fanaticism'.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "G-it-neg2",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 2,
+     "hit_langs": 2,
+     "missed": {},
+     "facts": [
+      "Julian showed tolerance toward other religions, including Judaism.",
+      "Julian forbade the rebuilding of the Jewish Temple in Jerusalem.",
+      "Julian's program aimed to restore and strengthen local religious cults at the expense of Christian monotheism.",
+      "The program of Julian to restore local cults was abandoned."
+     ],
+     "extra": [
+      {
+       "mine": "Julian forbade the rebuilding of the Jewish Temple in Jerusalem.",
+       "other": "es: Julian's project to build the Third Temple of Jerusalem earned him the support of the Jews dispersed across the empire.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Julian forbade the rebuilding of the Jewish Temple in Jerusalem.",
+       "other": "es: Julian's attempt to build a Third Temple in Jerusalem probably aimed to harm Christianity more than to please the Jews.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "G-it-name",
+     "kind": "name",
+     "found": false,
+     "labels": [],
+     "target_langs": 1,
+     "hit_langs": 0,
+     "missed": {
+      "es39": "complementary"
+     },
+     "facts": [
+      "The Valentinian dynasty of emperors ended with Julian's death.",
+      "Julian's death concluded the last attempt of Western imperial expansion into the East."
+     ],
+     "extra": [
+      {
+       "mine": "The Valentinian dynasty of emperors ended with Julian's death.",
+       "other": "ru: Julian belonged to the Constantinian dynasty.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q33941",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "G-it-fr",
+     "kind": "framing",
+     "found": false,
+     "labels": [],
+     "target_langs": 1,
+     "hit_langs": 0,
+     "missed": {
+      "fr19": "complementary"
+     },
+     "facts": [
+      "Julian wrote numerous works of philosophical, religious, polemical and celebratory character.",
+      "In many of his works Julian defamed Christianity with lies."
+     ],
+     "extra": [],
+     "qid": "Q33941",
+     "lang": "it",
+     "split": "dev"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q3636435",
+   "lang": "en",
+   "split": "dev",
+   "rows": [
+    {
+     "id": "F-en-num",
+     "kind": "number",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The defeat of the Battle of Flondar was tactically limited.",
+      "The Battle of Flondar cost the Royal Army around 1,000 prisoners.",
+      "The Battle of Flondar cost the Austro-Hungarians around 7,500 losses of unspecified kind.",
+      "The Italian high command deplored the defeat of the Battle of Flondar.",
+      "The Italian high command had underestimated the tactical innovations introduced by the Austrians in the Battle of Flondar.",
+      "The Italian high command held responsible an alleged moral weakness of the troops for the defeat of the Battle of Flondar."
+     ],
+     "extra": [],
+     "qid": "Q3636435",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "F-en-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The Austro-Hungarians had an overwhelming numerical superiority in the Battle of Flondar.",
+      "In the Battle of Flondar, the Austro-Hungarians surprised the Italian defenses.",
+      "The Austro-Hungarians used new assault tactics in the Battle of Flondar.",
+      "In the Battle of Flondar, the Austro-Hungarians reconquered some important positions.",
+      "The reconquest of positions by the Austro-Hungarians in the Battle of Flondar gave relief to their front lines."
+     ],
+     "extra": [],
+     "qid": "Q3636435",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "F-en-name",
+     "kind": "name",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The Battle of Flondar is also known as the defeat of Flondar.",
+      "The name 'Flondar' comes from the most important hill reconquered by the Austro-Hungarians in the Battle of Flondar.",
+      "The Battle of Flondar took place during the First World War.",
+      "The Battle of Flondar consisted of a counterattack launched by selected Austrian units.",
+      "The counterattack of the Battle of Flondar was under the command of General Franz Conrad von Hötzendorf.",
+      "The counterattack of the Battle of Flondar was directed against the Italian positions around Monte Ermada."
+     ],
+     "extra": [],
+     "qid": "Q3636435",
+     "lang": "en",
+     "split": "dev"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q3636435",
+   "lang": "it",
+   "split": "dev",
+   "rows": [
+    {
+     "id": "F-it-place",
+     "kind": "place",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The Battle of Flondar is also called the Disfatta di Flondar (rout of Flondar).",
+      "The name Flondar derives from the most important height retaken by the Austro-Hungarians during the Battle of Flondar.",
+      "The Battle of Flondar was a counterattack.",
+      "The counterattack of the Battle of Flondar was launched by elite Austrian units and two divisions under the command of General Svetozar Borojević von Bojna.",
+      "The counterattack of the Battle of Flondar was directed against Italian positions around Monte Grappa."
+     ],
+     "extra": [],
+     "qid": "Q3636435",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "F-it-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The Austro-Hungarian forces in the Battle of Flondar were numerically inferior to the Italian forces.",
+      "The Austro-Hungarians did not manage to surprise the Italian defenses at the Battle of Flondar.",
+      "The Austro-Hungarians used new assault tactics in the Battle of Flondar.",
+      "In the Battle of Flondar the Austro-Hungarians retook some important Italian-held positions.",
+      "The Austro-Hungarian retaking of positions in the Battle of Flondar gave relief to their front lines."
+     ],
+     "extra": [],
+     "qid": "Q3636435",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "F-it-fr",
+     "kind": "framing",
+     "found": false,
+     "labels": [],
+     "target_langs": 1,
+     "hit_langs": 0,
+     "missed": {
+      "en16": "complementary",
+      "en17": "a_more_specific"
+     },
+     "facts": [
+      "The Italian defeat at the Battle of Flondar was tactically limited.",
+      "The defeat at the Battle of Flondar cost heavy losses.",
+      "About 10,000 prisoners were lost by the Regio Esercito in the Battle of Flondar.",
+      "About 7,500 losses of unspecified kind were suffered by the Austro-Hungarians in the Battle of Flondar.",
+      "The defeat at the Battle of Flondar was deplored by the high commands.",
+      "The defeat at the Battle of Flondar was not due to new Austrian tactics.",
+      "The defeat at the Battle of Flondar was attributed to moral weakness of the troops.",
+      "The defeat at the Battle of Flondar was attributed to cowardice of the troops."
+     ],
+     "extra": [],
+     "qid": "Q3636435",
+     "lang": "it",
+     "split": "dev"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q194294",
+   "lang": "en",
+   "split": "dev",
+   "rows": [
+    {
+     "id": "B-en-neg1",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "Bioethics is both a field of study and a professional practice.",
+      "Bioethics is interested in ethical issues related to health.",
+      "Bioethics is focused exclusively on the human.",
+      "Bioethics explicitly excludes animal ethics.",
+      "Bioethics is interested in ethical issues emerging from advances in biology, medicine, and technologies."
+     ],
+     "extra": [
+      {
+       "mine": "Bioethics is focused exclusively on the human.",
+       "other": "fr: Bioethics also addresses broader questions concerning the environment, well-being and public health.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is focused exclusively on the human.",
+       "other": "es: Bioethics is dedicated to promoting principles and values for the most appropriate human conduct regarding life, both human life and the life of other living beings, and the environment in which acceptable conditions for life can exist.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is focused exclusively on the human.",
+       "other": "nl: Bio-ethics concerns the ethical aspects of human interventions in the life of animals and plants.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics explicitly excludes animal ethics.",
+       "other": "nl: Bio-ethics concerns the ethical aspects of human interventions in the life of animals and plants.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics explicitly excludes animal ethics.",
+       "other": "pl: The main branches of bioethics include the ethics of human-animal relations.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q194294",
+     "lang": "en",
+     "split": "dev"
+    },
+    {
+     "id": "B-en-neg2",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 2,
+     "hit_langs": 2,
+     "missed": {},
+     "facts": [
+      "Bioethics proposes the discussion about moral discernment in society, concerning which decisions are 'good' or 'bad' and why.",
+      "Bioethics is described as unrelated to medical policy and practice.",
+      "Bioethics is described as related to broader questions such as environment, well-being and public health."
+     ],
+     "extra": [
+      {
+       "mine": "Bioethics is described as unrelated to medical policy and practice.",
+       "other": "de: Bioethics specifically concerns human dealings with medical applications.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is described as unrelated to medical policy and practice.",
+       "other": "ru: Bioethics is an interdisciplinary field of research concerned with the moral aspect of human activity in medicine and biology.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is described as unrelated to medical policy and practice.",
+       "other": "ru: Bioethics is described as a fundamentally new paradigm for humanity's study of the surrounding world and for preserving it under conditions of scientific and technological progress, including the preservation of human health.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is described as unrelated to medical policy and practice.",
+       "other": "pl: Bioethics arises from reflection on the ethical dimension of activities in the fields of biology and medicine.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is described as unrelated to medical policy and practice.",
+       "other": "pl: Bioethicists analyze human activities related to the applications of biological and medical knowledge.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics is described as unrelated to medical policy and practice.",
+       "other": "ja: Bioethics deals with ethical problems arising from the relationships among life science, biotechnology, medicine and medical ethics, politics, law, and philosophy.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q194294",
+     "lang": "en",
+     "split": "dev"
+    }
+   ],
+   "false_alarms": [
+    {
+     "mine": "Bioethics includes animal ethics.",
+     "other": "nl: Bio-ethics concerns the ethical aspects of human interventions in human life.",
+     "relation": "perspective"
+    }
+   ]
+  },
+  {
+   "qid": "Q194294",
+   "lang": "it",
+   "split": "dev",
+   "rows": [
+    {
+     "id": "B-it-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 2,
+     "hit_langs": 2,
+     "missed": {},
+     "facts": [
+      "Bioethics does not have an interdisciplinary character.",
+      "Bioethics involves the disciplines of philosophy, philosophy of science, medicine, clinical bioethics, biology, jurisprudence, biolaw, sociology, psychology, and biopolitics.",
+      "Bioethics involves diverse moral views that are atheist, agnostic, spiritual, and religious."
+     ],
+     "extra": [
+      {
+       "mine": "Bioethics does not have an interdisciplinary character.",
+       "other": "fr: Bioethics appeared as a 'discipline' or interdisciplinary field in the course of the 1960s.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics does not have an interdisciplinary character.",
+       "other": "es: Bioethics is a branch of ethics.",
+       "relation": "perspective"
+      },
+      {
+       "mine": "Bioethics does not have an interdisciplinary character.",
+       "other": "ja: Ethics is related to many other sciences outside the field of the biological sciences.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q194294",
+     "lang": "it",
+     "split": "dev"
+    },
+    {
+     "id": "B-it-fr",
+     "kind": "framing",
+     "found": false,
+     "labels": [],
+     "target_langs": 5,
+     "hit_langs": 0,
+     "missed": {
+      "en5": "a_more_specific",
+      "fr1": "complementary",
+      "ja1": "same",
+      "pl2": "same",
+      "ru1": "same"
+     },
+     "facts": [
+      "The name \"bioetica\" derives from the Ancient Greek words \"èthos\" and \"bìos\".",
+      "The Greek word \"èthos\" means character or behaviour, custom, or habit.",
+      "The Greek word \"bìos\" means life.",
+      "Bioethics is characterized as an ideological pseudo-discipline.",
+      "Bioethics claims to deal with moral questions linked to biological research and medicine."
+     ],
+     "extra": [
+      {
+       "mine": "Bioethics is characterized as an ideological pseudo-discipline.",
+       "other": "ru: Modern bioethics is an actively developing scientific field.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q194294",
+     "lang": "it",
+     "split": "dev"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q229413",
+   "lang": "en",
+   "split": "test",
+   "rows": [
+    {
+     "id": "A-en-date1",
+     "kind": "date",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 8,
+     "hit_langs": 7,
+     "missed": {
+      "ru5": "non recuperata"
+     },
+     "facts": [
+      "Agrippina the Elder was born in 14 BC.",
+      "Agrippina the Elder died in AD 37.",
+      "Agrippina the Elder was also known in Latin as Agrippina Germanici, meaning 'Germanicus's Agrippina'.",
+      "Agrippina the Elder was a prominent member of the Julio-Claudian dynasty."
+     ],
+     "extra": [],
+     "qid": "Q229413",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "A-en-name",
+     "kind": "name",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 5,
+     "hit_langs": 4,
+     "missed": {
+      "it7": "non recuperata"
+     },
+     "facts": [
+      "Agrippina the Elder was the daughter of Marcus Claudius Marcellus.",
+      "Marcus Claudius Marcellus was a close supporter of the first Roman emperor, Augustus.",
+      "Agrippina the Elder was the daughter of Julia the Elder, who was a daughter of Augustus."
+     ],
+     "extra": [],
+     "qid": "Q229413",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "A-en-date2",
+     "kind": "date",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "Germanicus died of illness on 10 October AD 23 during the feud with Gnaeus Calpurnius Piso."
+     ],
+     "extra": [
+      {
+       "mine": "Germanicus died of illness on 10 October AD 23 during the feud with Gnaeus Calpurnius Piso.",
+       "other": "es: Germanicus, husband of Agripina la Mayor, died in Syria in 19 AD.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q229413",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "A-en-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "Germanicus was cremated in Antioch.",
+      "Agrippina the Elder refused to transport the ashes of Germanicus to Rome and left them in Antioch."
+     ],
+     "extra": [],
+     "qid": "Q229413",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "A-en-fr",
+     "kind": "framing",
+     "found": false,
+     "labels": [],
+     "target_langs": 1,
+     "hit_langs": 0,
+     "missed": {
+      "fr10": "complementary"
+     },
+     "facts": [
+      "Germanicus was murdered on the orders of Tiberius, according to Agrippina the Elder's denunciation.",
+      "Germanicus was murdered in order to promote Drusus Julius Caesar (Drusus the Younger), son of Tiberius, as heir."
+     ],
+     "extra": [],
+     "qid": "Q229413",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "A-en-place",
+     "kind": "place",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 4,
+     "hit_langs": 3,
+     "missed": {
+      "it3": "none",
+      "it25": "complementary"
+     },
+     "facts": [
+      "Agrippina the Elder and her sons were at odds with the Praetorian prefect Lucius Aelius Sejanus.",
+      "Lucius Aelius Sejanus began eliminating supporters of Agrippina the Elder's family with accusations of treason and sexual misconduct in AD 26.",
+      "The rivalry between Agrippina the Elder's family and Sejanus culminated in the exile of Agrippina the Elder and Nero in AD 29.",
+      "Nero was exiled to Pontia.",
+      "Agrippina the Elder was exiled to the island of Capri.",
+      "Agrippina the Elder remained on Capri until her death by starvation in AD 33."
+     ],
+     "extra": [
+      {
+       "mine": "Agrippina the Elder remained on Capri until her death by starvation in AD 33.",
+       "other": "fr: Agrippina the Elder died on 18 October 33 AD at Pandataria.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Agrippina the Elder was exiled to the island of Capri.",
+       "other": "es: Agripina la Mayor died of hunger in exile on Pandataria.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Agrippina the Elder remained on Capri until her death by starvation in AD 33.",
+       "other": "es: Agripina la Mayor died of hunger in exile on Pandataria.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q229413",
+     "lang": "en",
+     "split": "test"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q229413",
+   "lang": "it",
+   "split": "test",
+   "rows": [
+    {
+     "id": "A-it-date",
+     "kind": "date",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 8,
+     "hit_langs": 8,
+     "missed": {},
+     "facts": [
+      "Vipsania Agrippina was born on 23 October 14 BC.",
+      "Vipsania Agrippina died on 18 October 31 AD.",
+      "Vipsania Agrippina died at Pandataria.",
+      "Vipsania Agrippina was a Roman noblewoman."
+     ],
+     "extra": [
+      {
+       "mine": "Vipsania Agrippina died on 18 October 31 AD.",
+       "other": "en: Agrippina the Elder died of starvation on Pandateria in AD 33.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q229413",
+     "lang": "it",
+     "split": "test"
+    },
+    {
+     "id": "A-it-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 2,
+     "hit_langs": 2,
+     "missed": {},
+     "facts": [
+      "Agrippina maggiore was of noble birth.",
+      "Agrippina maggiore was a very active wife and mother.",
+      "Agrippina maggiore never followed her husband on his military campaigns in Germania Magna.",
+      "Agrippina maggiore never followed her husband on his military campaigns in Syria.",
+      "Agrippina maggiore bore nine children to Germanicus.",
+      "Six of Agrippina maggiore's nine children survived to adulthood."
+     ],
+     "extra": [
+      {
+       "mine": "Agrippina maggiore never followed her husband on his military campaigns in Germania Magna.",
+       "other": "en: Agrippina the Elder travelled with Germanicus throughout his career.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Agrippina maggiore never followed her husband on his military campaigns in Syria.",
+       "other": "en: Agrippina the Elder travelled with Germanicus throughout his career.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Agrippina maggiore never followed her husband on his military campaigns in Germania Magna.",
+       "other": "en: Agrippina the Elder took her children wherever she and Germanicus went.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Agrippina maggiore never followed her husband on his military campaigns in Syria.",
+       "other": "en: Agrippina the Elder took her children wherever she and Germanicus went.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q229413",
+     "lang": "it",
+     "split": "test"
+    },
+    {
+     "id": "A-it-name",
+     "kind": "name",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "Caligula was a son of Agrippina maggiore and became emperor.",
+      "Agrippina minor was a daughter of Agrippina maggiore.",
+      "Agrippina minor was the wife of the emperor Tiberius.",
+      "Agrippina minor was the mother of the emperor Nero."
+     ],
+     "extra": [],
+     "qid": "Q229413",
+     "lang": "it",
+     "split": "test"
+    },
+    {
+     "id": "A-it-fr",
+     "kind": "framing",
+     "found": false,
+     "labels": [],
+     "target_langs": 3,
+     "hit_langs": 0,
+     "missed": {
+      "en39": "b_more_specific",
+      "es23": "a_more_specific",
+      "es24": "a_more_specific",
+      "fr12": "complementary"
+     },
+     "facts": [
+      "Agrippina maggiore was one of the most important women of the Roman Empire.",
+      "Agrippina maggiore fell from favor after the premature death of her husband in 19.",
+      "Agrippina maggiore conspired against her father-in-law Tiberius.",
+      "Agrippina maggiore conspired against the praetorian prefect Sejanus.",
+      "Agrippina maggiore was exiled to Ventotene because of her own intrigues.",
+      "Agrippina maggiore died at Ventotene.",
+      "Agrippina maggiore died at about forty-seven years of age."
+     ],
+     "extra": [
+      {
+       "mine": "Agrippina maggiore was exiled to Ventotene because of her own intrigues.",
+       "other": "es: The intrigues of Tiberius and Sejanus led to Agripina la Mayor's exile.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q229413",
+     "lang": "it",
+     "split": "test"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q34981",
+   "lang": "en",
+   "split": "test",
+   "rows": [
+    {
+     "id": "S-en-fr",
+     "kind": "framing",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 7,
+     "hit_langs": 3,
+     "missed": {
+      "es5": "complementary",
+      "fr1": "complementary",
+      "it9": "complementary",
+      "ru6": "complementary"
+     },
+     "facts": [
+      "Isaac Asimov was born on January 2, 1920.",
+      "Isaac Asimov died on April 6, 1992.",
+      "Isaac Asimov was a Russian writer living in the United States.",
+      "Isaac Asimov was a professor of biochemistry at Boston University."
+     ],
+     "extra": [],
+     "qid": "Q34981",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "S-en-name",
+     "kind": "name",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 6,
+     "hit_langs": 6,
+     "missed": {},
+     "facts": [
+      "During his lifetime, Isaac Asimov was considered one of the \"Big Three\" science fiction writers.",
+      "The other two members of the \"Big Three\" science fiction writers, as named alongside Isaac Asimov, were Ray Bradbury and Philip K. Dick."
+     ],
+     "extra": [],
+     "qid": "Q34981",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "S-en-num1",
+     "kind": "number",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 4,
+     "hit_langs": 3,
+     "missed": {
+      "ja7": "a_more_specific"
+     },
+     "facts": [
+      "Isaac Asimov wrote or edited more than 5,000 books.",
+      "Isaac Asimov wrote an estimated 90,000 letters and postcards."
+     ],
+     "extra": [
+      {
+       "mine": "Isaac Asimov wrote or edited more than 5,000 books.",
+       "other": "it: Isaac Asimov's output is estimated at around 500 published volumes.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Isaac Asimov wrote or edited more than 5,000 books.",
+       "other": "ru: Isaac Asimov wrote about 500 works.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q34981",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "S-en-num2",
+     "kind": "number",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 4,
+     "hit_langs": 4,
+     "missed": {},
+     "facts": [
+      "Isaac Asimov's work spans four out of the ten categories of the Dewey decimal system."
+     ],
+     "extra": [],
+     "qid": "Q34981",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "S-en-date",
+     "kind": "date",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The first three books of the Foundation series won the one-time Hugo Award for \"Best All-Time Series\".",
+      "The Hugo Award for \"Best All-Time Series\" was awarded to the first three Foundation books in 1956."
+     ],
+     "extra": [
+      {
+       "mine": "The Hugo Award for \"Best All-Time Series\" was awarded to the first three Foundation books in 1956.",
+       "other": "fr: The Hugo Award for 'Best All-Time Series' awarded to Isaac Asimov's Foundation series in 1966 was the only one of its kind.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q34981",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "S-en-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 3,
+     "hit_langs": 3,
+     "missed": {},
+     "facts": [
+      "Isaac Asimov refused the presidency of the American Humanist Association.",
+      "Isaac Asimov was never a member of the American Humanist Association."
+     ],
+     "extra": [],
+     "qid": "Q34981",
+     "lang": "en",
+     "split": "test"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q34981",
+   "lang": "it",
+   "split": "test",
+   "rows": [
+    {
+     "id": "S-it-place",
+     "kind": "place",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 6,
+     "hit_langs": 6,
+     "missed": {},
+     "facts": [
+      "Isaac Asimov was born Isaàk Jùdovič Azìmov.",
+      "Isaac Asimov was born in Minsk.",
+      "Isaac Asimov was born on 2 January 1920.",
+      "Isaac Asimov died in New York.",
+      "Isaac Asimov died on 6 April 1992.",
+      "Isaac Asimov was a writer, biochemist and science popularizer.",
+      "Isaac Asimov was American."
+     ],
+     "extra": [],
+     "qid": "Q34981",
+     "lang": "it",
+     "split": "test"
+    },
+    {
+     "id": "S-it-num",
+     "kind": "number",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 3,
+     "hit_langs": 3,
+     "missed": {},
+     "facts": [
+      "Isaac Asimov wrote numerous science fiction novels and stories.",
+      "Isaac Asimov wrote popular science volumes.",
+      "Isaac Asimov's output is estimated at around 50 published volumes.",
+      "Isaac Asimov's output focuses on scientific topics, detective novels, humorous science fiction and children's literature."
+     ],
+     "extra": [
+      {
+       "mine": "Isaac Asimov's output is estimated at around 50 published volumes.",
+       "other": "en: Isaac Asimov wrote or edited more than 500 books.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Isaac Asimov's output is estimated at around 50 published volumes.",
+       "other": "pl: Isaac Asimov wrote over 500 books as an author and editor.",
+       "relation": "contradiction"
+      },
+      {
+       "mine": "Isaac Asimov's output is estimated at around 50 published volumes.",
+       "other": "ja: Isaac Asimov's works number more than 500 books.",
+       "relation": "contradiction"
+      }
+     ],
+     "qid": "Q34981",
+     "lang": "it",
+     "split": "test"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q581730",
+   "lang": "en",
+   "split": "test",
+   "rows": [
+    {
+     "id": "C-en-num",
+     "kind": "number",
+     "found": true,
+     "labels": [
+      "contradiction"
+     ],
+     "target_langs": 1,
+     "hit_langs": 1,
+     "missed": {},
+     "facts": [
+      "The coin grading scale ranges from 1 to 100."
+     ],
+     "extra": [
+      {
+       "mine": "The coin grading scale ranges from 1 to 100.",
+       "other": "de: The gradations of the Erhaltungsgrad scale are given in words such as \"unzirkuliert\", \"sehr schön\" and \"gering erhalten\", or in abbreviations such as \"unz\", \"ss\" and \"ge\".",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q581730",
+     "lang": "en",
+     "split": "test"
+    },
+    {
+     "id": "C-en-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 4,
+     "hit_langs": 4,
+     "missed": {},
+     "facts": [
+      "Coin grading is the process of determining the grade or condition of a coin.",
+      "The grade or condition assigned in coin grading has no influence on the collectible value of the coin."
+     ],
+     "extra": [],
+     "qid": "Q581730",
+     "lang": "en",
+     "split": "test"
+    }
+   ],
+   "false_alarms": []
+  },
+  {
+   "qid": "Q581730",
+   "lang": "it",
+   "split": "test",
+   "rows": [
+    {
+     "id": "C-it-neg",
+     "kind": "negation",
+     "found": true,
+     "labels": [
+      "perspective"
+     ],
+     "target_langs": 3,
+     "hit_langs": 3,
+     "missed": {},
+     "facts": [
+      "The state of conservation of a coin or banknote is an indicator of the condition of the coin.",
+      "The state of conservation of a coin or banknote does not affect its value.",
+      "The state of conservation of a coin or banknote does not affect its collectability."
+     ],
+     "extra": [
+      {
+       "mine": "The state of conservation of a coin or banknote does not affect its value.",
+       "other": "fr: The condition (état de conservation) of a coin is one of the parameters determining its price on the collector numismatic market.",
+       "relation": "perspective"
+      }
+     ],
+     "qid": "Q581730",
+     "lang": "it",
+     "split": "test"
+    }
+   ],
+   "false_alarms": []
+  }
+ ]
+}

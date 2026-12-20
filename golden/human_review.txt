@@ -1,0 +1,40 @@
+{
+ "filled": 59,
+ "valid": 59,
+ "invalid_labels": [],
+ "with_notes": 11,
+ "kappa_opus_human": 0.188,
+ "agreement_opus_human": 0.373,
+ "kappa_pipeline_human": 0.143,
+ "agreement_pipeline_human": 0.322,
+ "confusion_opus_human": {
+  "complementary -> same": 9,
+  "complementary -> b_more_specific": 6,
+  "a_more_specific -> complementary": 4,
+  "none -> same": 3,
+  "a_more_specific -> same": 2,
+  "contradiction -> complementary": 2,
+  "same -> b_more_specific": 2,
+  "perspective -> same": 2,
+  "same -> complementary": 2,
+  "b_more_specific -> same": 1,
+  "none -> complementary": 1,
+  "a_more_specific -> b_more_specific": 1,
+  "b_more_specific -> complementary": 1,
+  "complementary -> a_more_specific": 1
+ },
+ "confusion_pipeline_human": {
+  "none -> same": 8,
+  "complementary -> same": 6,
+  "same -> b_more_specific": 5,
+  "none -> a_more_specific": 4,
+  "none -> complementary": 3,
+  "a_more_specific -> complementary": 3,
+  "b_more_specific -> same": 3,
+  "complementary -> b_more_specific": 3,
+  "none -> b_more_specific": 2,
+  "contradiction -> complementary": 1,
+  "b_more_specific -> complementary": 1,
+  "a_more_specific -> same": 1
+ }
+}
