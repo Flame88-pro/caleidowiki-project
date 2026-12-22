@@ -131,8 +131,8 @@ MESSAGES: dict[str, dict[str, str]] = {
     "kicker": {"en": "comparison across languages and over time", "it": "confronto tra lingue e nel tempo"},
 
     # -- article page: header ------------------------------------------------
-    "page.meta": {"en": "Wikidata {qid} · {n} languages · generated on {date}",
-                  "it": "Wikidata {qid} · {n} lingue · generato il {date}"},
+    "page.meta": {"en": "Wikidata {qid} · {n} languages · versions read up to {date}",
+                  "it": "Wikidata {qid} · {n} lingue · versioni lette fino al {date}"},
     "page.note": {
         "en": "Read-only. This page is a diagnosis, not a correction: it shows where the versions of Wikipedia "
               "say different things, and in which words. A difference is not an error, the tool never says which "
@@ -208,6 +208,14 @@ MESSAGES: dict[str, dict[str, str]] = {
               "an attribution. The tool shows the sentences; which one is right is for whoever checks the sources to decide.",
         "it": "Stesso aspetto, valori incompatibili in un campo che si può controllare: una data, un numero, un luogo, "
               "un nome, un'attribuzione. Lo strumento mostra le frasi; quale sia giusta lo decide chi verifica le fonti."},
+    "s2.doubt": {"en": "To check: {n} doubtful contrasts", "it": "Da verificare: {n} contrasti dubbi"},
+    "s2.doubt_note": {
+        "en": "A second check by the model suspects that these sentences do not speak of the same thing, or that both can "
+              "be true. The check can be wrong: they are kept here so that no real contrast is lost.",
+        "it": "Un secondo controllo del modello sospetta che queste frasi non parlino della stessa cosa, o che possano "
+              "essere vere entrambe. Il controllo può sbagliare: restano qui perché nessun contrasto vero vada perso."},
+    "s2.why": {"en": "Reason for the doubt:", "it": "Motivo del dubbio:"},
+    "idx.to_check": {"en": "+ {n} to check", "it": "+ {n} da verificare"},
     "tab.meta": {"en": "{cols} columns and {rows} matched rows", "it": "{cols} colonne e {rows} righe abbinate"},
     "tab.transposed": {"en": " (rows and columns swapped)", "it": " (righe e colonne scambiate)"},
     "tab.cells": {"en": " · {agree} cells agree, {diff} differ, {var} spelling variants",
@@ -268,6 +276,18 @@ MESSAGES: dict[str, dict[str, str]] = {
         "it": "Si confrontano solo le sezioni che trattano lo stesso argomento. Un numero alto di fatti collegati "
               "senza contrasti indica spesso una traduzione."},
 
+    "s5.coverage": {"en": "Share of the text of each version that lies in compared sections: {items}.",
+                    "it": "Parte del testo di ogni versione che sta in sezioni confrontate: {items}."},
+    "s5.extra": {"en": "Sections with no match in {pivot}, compared between other languages: {n}",
+                 "it": "Sezioni senza corrispondenza in {pivot}, confrontate tra altre lingue: {n}"},
+    "s5.incomplete": {"en": "Incomplete: the spending cap was reached before {n} section pairs could be compared. A new "
+                            "analysis continues from here.",
+                      "it": "Incompleto: il tetto di spesa è stato raggiunto prima di confrontare {n} coppie di sezioni. "
+                            "Una nuova analisi riprende da qui."},
+    "s5.none": {"en": "No section of the body was compared, because none matched. This does not mean that the versions agree.",
+                "it": "Nessuna sezione del corpo è stata confrontata, perché nessuna corrispondeva. Non vuol dire che le "
+                      "versioni concordino."},
+
     # -- 6. over time --------------------------------------------------------
     "th.when": {"en": "When", "it": "Quando"},
     "th.edits": {"en": "Edits", "it": "Modifiche"},
@@ -307,11 +327,13 @@ MESSAGES: dict[str, dict[str, str]] = {
               "tra loro, non con il mondo."},
     "lim.model": {
         "en": "The facts and the relation judgements come from a language model and have not been reviewed by a "
-              "person, except where stated. The quotations, on the other hand, are reconstructed by the program and "
-              "match the text of the cited revision word for word.",
+              "person, except where stated. The quotations are not written by the model: the program takes them from "
+              "the wikitext of the cited revision, without footnotes and markup. Some templates (conversions, symbols, "
+              "pronunciations) are simplified or left out, so a few words may differ from the page: follow the link.",
         "it": "I fatti e i giudizi di relazione vengono da un modello linguistico e non sono stati rivisti da una "
-              "persona, salvo dove indicato. Le citazioni invece sono ricostruite dal programma e corrispondono "
-              "parola per parola al testo della revisione indicata."},
+              "persona, salvo dove indicato. Le citazioni non le scrive il modello: il programma le prende dal "
+              "wikitesto della revisione indicata, senza note e marcatori. Alcuni template (conversioni, simboli, "
+              "pronunce) sono semplificati o tolti, quindi qualche parola può differire dalla pagina: segui il link."},
     "mode.pairwise": {"en": "the judge assesses every candidate", "it": "il giudice valuta ogni candidato"},
     "mode.best": {"en": "the judge picks a single candidate per fact",
                   "it": "il giudice sceglie un solo candidato per fatto"},
@@ -329,6 +351,11 @@ MESSAGES: dict[str, dict[str, str]] = {
               "language pairs were not compared. Judgement: {mode}.",
         "it": "Corpo: confrontate solo le sezioni abbinate tra {pivot} e ciascuna altra lingua; le altre coppie di "
               "lingue non sono confrontate. Giudizio: {mode}."},
+    "lim.body_all": {
+        "en": "Body: the sections matched between {pivot} and each other language were compared; a section with no "
+              "match in {pivot} was compared with the most similar section of one other language, not of all. Judgement: {mode}.",
+        "it": "Corpo: confrontate le sezioni abbinate tra {pivot} e ciascuna altra lingua; una sezione senza "
+              "corrispondenza in {pivot} è confrontata con la più simile di un'altra lingua, non di tutte. Giudizio: {mode}."},
     "lim.no_body": {"en": "The article body was not compared: this page covers structure and lead.",
                     "it": "Il corpo della voce non è stato confrontato: questa pagina copre struttura e incipit."},
     "lim.no_history": {"en": "The edit history was not analysed.", "it": "La cronologia non è stata analizzata."},
@@ -355,6 +382,27 @@ MESSAGES: dict[str, dict[str, str]] = {
               "Every claim carries the original sentence and the link to the revision; the judgement stays with the reader.",
         "it": "Per studiosi ed editor. Lo strumento non modifica Wikipedia e non scrive testo da incollare. "
               "Ogni affermazione porta la frase originale e il link alla revisione; il giudizio resta a chi legge."},
+    "precision": {
+        "en": "<b>Expect false alarms.</b> In a first check (22 December 2026) of 29 contrast cards from three articles, "
+              "15 were real, 4 doubtful and 10 false. The check was made on the original pages by an AI model, not by a "
+              "person. Contrasts are also missed. Read the two sentences before relying on a card.",
+        "it": "<b>Ci sono falsi allarmi.</b> In un primo controllo (22 dicembre 2026) su 29 schede di contrasto di tre voci, "
+              "15 erano vere, 4 dubbie e 10 false. Il controllo è stato fatto sulle pagine originali da un modello di IA, "
+              "non da una persona. Alcuni contrasti inoltre sfuggono. Leggi le due frasi prima di fidarti di una scheda."},
+    "idx.no_body": {"en": "body not compared", "it": "corpo non confrontato"},
+    "issue.report": {"en": "Report an error in this card", "it": "Segnala un errore in questa scheda"},
+    "issue.report_missing": {"en": "Report a contrast that is missing, or another error on this page",
+                             "it": "Segnala un contrasto che manca, o un altro errore in questa pagina"},
+    "issue.missing": {"en": "missing contrast or other error", "it": "contrasto mancante o altro errore"},
+    "issue.what_card": {
+        "en": "What is wrong? Keep the lines that apply:\n- the two sentences do not contradict each other\n"
+              "- they speak of different things\n- a fact was extracted wrongly\n- a quotation is wrong\n- other:",
+        "it": "Che cosa non va? Tieni le righe giuste:\n- le due frasi non si contraddicono\n"
+              "- parlano di cose diverse\n- un fatto è estratto male\n- una citazione è sbagliata\n- altro:"},
+    "issue.what_missing": {"en": "What is missing or wrong? Languages, section and the two sentences, if you can:",
+                           "it": "Che cosa manca o è sbagliato? Lingue, sezione e le due frasi, se puoi:"},
+    "issue.where": {"en": "(This report is public and carries your GitHub name. Please leave the lines below.)",
+                    "it": "(Questa segnalazione è pubblica e porta il tuo nome GitHub. Lascia le righe qui sotto.)"},
     "idx.articles": {"en": "Analysed articles", "it": "Voci analizzate"},
     "th.article": {"en": "Article", "it": "Voce"},
     "th.perspectives": {"en": "Perspectives", "it": "Prospettive"},
@@ -476,6 +524,8 @@ MESSAGES: dict[str, dict[str, str]] = {
     "step.work lists": {"en": "work lists", "it": "elenchi di opere"},
     "step.lead": {"en": "lead", "it": "incipit"},
     "step.body": {"en": "body", "it": "corpo"},
+    "step.publish": {"en": "publication (a poorer result does not replace the one online)",
+                     "it": "pubblicazione (un risultato più povero non sostituisce quello online)"},
     "step.history": {"en": "history", "it": "cronologia"},
     "step.launch failed": {"en": "launch failed", "it": "avvio non riuscito"},
     "step.budget used up": {"en": "not started: budget used up", "it": "non avviata: budget esaurito"},

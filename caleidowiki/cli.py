@@ -6,6 +6,7 @@ import argparse
 import json
 import math
 from collections import Counter
+from datetime import datetime, timezone
 import os
 import re
 import sys
@@ -145,7 +146,7 @@ def cmd_structure(args: argparse.Namespace) -> int:
         outdir = Path(args.out) / qid
         outdir.mkdir(parents=True, exist_ok=True)
         (outdir / "structure.json").write_text(
-            json.dumps({"qid": qid, "missing": missing, "pivot": pivot, "languages": structure,
+            json.dumps({"qid": qid, "missing": missing, "pivot": pivot, "analysed": datetime.now(timezone.utc).date().isoformat(), "languages": structure,
                         "alignments": alignments}, ensure_ascii=False, indent=1),
             encoding="utf-8")
     return 0
@@ -177,7 +178,7 @@ def cmd_incipit(args: argparse.Namespace) -> int:
     try:
         result = run(ordered, llm, embedder, k=args.k, min_sim=args.min_sim, judge_llm=judge,
                      judge_batch=args.judge_batch, judge_max_tokens=args.judge_max_tokens,
-                     judge_mode=args.judge_mode, workers=args.workers, log=print)
+                     judge_mode=args.judge_mode, workers=args.workers, verify=not args.no_verify, log=print)
     except LLMError as e:
         print(f"error: {e}", file=sys.stderr)
         return 1
@@ -221,7 +222,7 @@ def cmd_body(args: argparse.Namespace) -> int:
     try:
         result = run({l: pages[l] for l in langs if l in pages}, pivot, llm, embedder, client.qids_for_titles,
                      db=db, threshold=args.threshold, k=args.k, min_sim=args.min_sim, workers=args.workers,
-                     judge_mode=args.judge_mode, log=print)
+                     judge_mode=args.judge_mode, verify=not args.no_verify, log=print)
     except LLMError as e:
         print(f"error: {e}\n{llm.summary()}", file=sys.stderr)
         return 1
@@ -311,10 +312,19 @@ def cmd_run(args: argparse.Namespace) -> int:
     import io
     from datetime import date, timedelta
 
+    from . import publish
+    from .llm import spent_total
+
     client = WikiClient(args.cache)
     qid = resolve_qid(client, args.ref)
     base = ["--cache", args.cache]
-    common = [qid, "--langs", args.langs, "--pivot", args.pivot, "--out", args.out]
+    data = Path(args.out)
+    # A new analysis of an article already published covers at least the same languages.
+    langs = list(dict.fromkeys([x.strip() for x in args.langs.split(",") if x.strip()]
+                               + ([] if args.replace else publish.analysed_langs(data / qid))))
+    args.langs = ",".join(langs)
+    stage = str(publish.new_staging(data, qid))
+    common = [qid, "--langs", args.langs, "--pivot", args.pivot, "--out", stage]
     since = args.since or (date.today() - timedelta(days=730)).isoformat()
     has_key = bool(os.environ.get("OPENROUTER_API_KEY") or os.environ.get("ANTHROPIC_API_KEY"))
     use_model = has_key and not args.no_model
@@ -332,7 +342,7 @@ def cmd_run(args: argparse.Namespace) -> int:
         steps.append(("lead", ["incipit", *common], "lead"))
         steps.append(("body", ["body", *common, "--workers", str(args.workers)], "body"))
     for l in hist_langs:
-        steps.append((f"history {l}", ["history", qid, "--lang", l, "--since", since, "--out", args.out],
+        steps.append((f"history {l}", ["history", qid, "--lang", l, "--since", since, "--out", stage],
                       "history" if use_model else ""))
     print(f"== CaleidoWiki on {qid}: languages {args.langs}, pivot {args.pivot}"
           + (f", model within {args.max_usd:.2f} $" if use_model else ", no model (no key, or --no-model)"))
@@ -357,6 +367,7 @@ def cmd_run(args: argparse.Namespace) -> int:
         if kind and cap >= 0.01:
             argv = [*argv, "--max-usd", f"{cap:.2f}"]
         buf = io.StringIO()
+        paid_before = spent_total()
         with contextlib.redirect_stdout(buf):
             try:
                 rc = main(base + argv)
@@ -366,12 +377,26 @@ def cmd_run(args: argparse.Namespace) -> int:
         lines = [x for x in buf.getvalue().splitlines() if x.strip()]
         cost = next((x for x in reversed(lines) if " via " in x and "$" in x), "")
         m = re.search(r"([\d.]+) \$ (?:charged|estimated)", cost)
-        if m:
-            spent += float(m.group(1))
+        # What was paid counts, whether or not the step got as far as saying so.
+        paid = spent_total() - paid_before
+        if paid > (float(m.group(1)) if m else 0.0) + 5e-5:
+            cost, usd = f"model calls: {paid:.4f} $ charged", paid
+        else:
+            usd = float(m.group(1)) if m else 0.0
+        spent += usd
         print(f"  {name:18} {'ok' if rc == 0 else 'FAILED'}" + (f"  ({cost.strip()})" if cost else ""))
         if rc != 0:
             failed.append(name)
             print("      " + (lines[-1][:200] if lines else ""))
+    why = None if args.replace and publish.analysed_langs(data / publish.STAGING / qid) else publish.poorer(
+        data / qid, data / publish.STAGING / qid)
+    if why:
+        print(f"  {'publish':18} FAILED")
+        print(f"      not published, what was online stays: {why}")
+        failed.append("publish")
+    else:
+        publish.install(data, qid)
+        print(f"  {'publish':18} ok")
     rc = main(base + ["report", "--data", args.out, "--out", args.site, "--lang", args.lang])   # all articles: the index stays complete
     if use_model:
         print(f"model spending of the analysis: {spent:.4f} $ of {args.max_usd:.2f} $")
@@ -638,6 +663,7 @@ def main(argv: list[str] | None = None) -> int:
                    help="model (default claude-haiku-5-5; with OpenRouter also ids such as qwen/qwen3.5-9b)")
     i.add_argument("--judge-model", help="different model for the pair judgement only (extraction stays with --model)")
     i.add_argument("--judge-batch", type=int, default=40, help="facts per judgement request (default 40)")
+    i.add_argument("--no-verify", action="store_true", help="skip the second check of the contradictions against the original sentences")
     i.add_argument("--judge-mode", choices=["best", "pairwise"], default="pairwise",
                    help="pairwise (default): the judge assesses every candidate; best: it picks one per fact")
     i.add_argument("--workers", type=int, default=6, help="parallel requests to the model (default 6)")
@@ -663,6 +689,7 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--k", type=int, default=3)
     b.add_argument("--min-sim", type=float, default=0.35)
     b.add_argument("--workers", type=int, default=6, help="parallel requests to the model (default 6)")
+    b.add_argument("--no-verify", action="store_true", help="skip the second check of the contradictions against the original sentences")
     b.add_argument("--judge-mode", choices=["best", "pairwise"], default="pairwise",
                    help="pairwise (default): the judge assesses every candidate; best: it picks one per fact")
     b.add_argument("--alignment-db", default=os.environ.get("CALEIDOWIKI_ALIGNMENT_DB", "data/section_alignment/alignment.sqlite"))
@@ -709,6 +736,8 @@ def main(argv: list[str] | None = None) -> int:
                    help="add the spending to the ledger of the web page (web_spend.jsonl in --out), "
                         "so that it counts towards its daily and monthly caps")
     a.add_argument("--no-model", action="store_true", help="only the layers without a model")
+    a.add_argument("--replace", action="store_true",
+                   help="replace the analysis already in --out even if the new one covers less (default: keep the richer one)")
     a.add_argument("--history-langs", default="it,en", help="languages whose edit history is analysed (default it,en)")
     a.add_argument("--since", help="start of the edit history, YYYY-MM-DD (default: two years ago)")
     a.add_argument("--workers", type=int, default=6)

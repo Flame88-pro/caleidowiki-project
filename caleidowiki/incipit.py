@@ -13,7 +13,8 @@ from __future__ import annotations
 
 import numpy as np
 
-from .facts import extract_facts, judge_pairs
+from .facts import extract_facts, judge_pairs, mark_doubts, verify_contrasts
+from . import __version__
 from .llm import LLM, parallel
 from .text import lead_text, split_sentences
 from .wiki import Page
@@ -59,8 +60,9 @@ class _UF:
 
 def run(pages: dict[str, Page], llm: LLM, embedder, k: int = 3, min_sim: float = 0.35, judge_llm: LLM | None = None,
         judge_batch: int = 40, judge_max_tokens: int = 8000, judge_mode: str = "best", workers: int = 6, log=None,
-        sentences: dict[str, list[str]] | None = None) -> dict:
-    """`sentences` replaces the lead sentences of a language: it is used only by
+        sentences: dict[str, list[str]] | None = None, verify: bool = False) -> dict:
+    """`verify`: second check of the contradictions with the original sentences
+    (facts.verify_contrasts). `sentences` replaces the lead sentences of a language: it is used only by
     the injected-falsehood test (inject.py), never by the normal command."""
     langs = list(pages)
     out_langs: dict[str, dict] = {}
@@ -109,6 +111,12 @@ def run(pages: dict[str, Page], llm: LLM, embedder, k: int = 3, min_sim: float =
                 c = sum(1 for j in js if j["relation"] == "contradiction")
                 log(f"  {la}-{lb}: {n} relations, {c} contrasts")
 
+    if verify:
+        found = verify_contrasts(judge_llm or llm, relations, {l: {f["id"]: f for f in fs} for l, fs in facts.items()})
+        mark_doubts(found)
+        if log:
+            log(f"  second check: {len(found)} contrasts to check")
+
     # Clusters: every fact belongs to one; singletons are one-language clusters.
     groups: dict[tuple, dict[str, list[int]]] = {}
     for lang in langs:
@@ -127,24 +135,26 @@ def run(pages: dict[str, Page], llm: LLM, embedder, k: int = 3, min_sim: float =
               for lang in langs for f in facts[lang] if f["hedged"]]
     return {"languages": out_langs, "relations": relations, "candidates": candidates, "clusters": clusters,
             "contrasts": contrasts, "contrast_topics": contrast_topics(langs, facts, relations),
-            "hedged": hedged, "params": {"k": k, "min_sim": min_sim, "model": llm.model, "judge_model": (judge_llm or llm).model, "judge_mode": judge_mode}}
+            "hedged": hedged, "params": {"k": k, "min_sim": min_sim, "model": llm.model, "judge_model": (judge_llm or llm).model, "judge_mode": judge_mode,
+                                          "verified": verify, "version": __version__}}
 
 
 def contrast_topics(langs: list[str], facts: dict[str, list[dict]], relations: list[dict]) -> list[dict]:
     """The same contrast ("reigned from 360" versus "from 361") repeats for every
     pair of languages: here it is grouped by topic. Facts joined by same /
     more_specific / contradiction form a topic; for every topic with at least
-    one contrast, the value each language gives is listed with its sentence."""
+    one contrast, the value each language gives is listed with its sentence.
+    Contrasts the second check doubts form topics of their own ("doubts")."""
     uf = _UF()
     for r in relations:
-        if r["relation"] in MERGE | {"contradiction"}:
+        if r["relation"] in MERGE | {"contradiction"} and not r.get("doubt"):
             uf.union((r["a_lang"], r["a_id"]), (r["b_lang"], r["b_id"]))
-    by_topic: dict[tuple, list[dict]] = {}
+    by_topic: dict[tuple, list[dict]] = {}      # (root, doubtful) -> contradictions
     for r in relations:
         if r["relation"] == "contradiction":
-            by_topic.setdefault(uf.find((r["a_lang"], r["a_id"])), []).append(r)
+            by_topic.setdefault((uf.find((r["a_lang"], r["a_id"])), bool(r.get("doubt"))), []).append(r)
     out = []
-    for root, rs in by_topic.items():
+    for (root, doubtful), rs in by_topic.items():
         values: dict[str, dict[str, str]] = {}   # lang -> value -> quote
         for r in rs:
             for lang, fid, val in ((r["a_lang"], r["a_id"], r["a_value"]), (r["b_lang"], r["b_id"], r["b_value"])):
@@ -153,8 +163,9 @@ def contrast_topics(langs: list[str], facts: dict[str, list[dict]], relations: l
         fields = sorted({r["field"] for r in rs}, key=lambda f: -sum(1 for r in rs if r["field"] == f))
         label = next(f["fact"] for lang in langs for f in facts[lang] if lang in values and (lang, f["id"]) in uf.p and uf.find((lang, f["id"])) == root)
         out.append({"field": fields[0], "fields": fields, "label": label, "n_pairs": len(rs),
+                    **({"doubts": list(dict.fromkeys(r["doubt"] for r in rs))} if doubtful else {}),
                     "languages": [{"lang": l, "values": [{"value": v, "quote": q} for v, q in values[l].items()]} for l in langs if l in values]})
-    return sorted(out, key=lambda t: -t["n_pairs"])
+    return sorted(out, key=lambda t: ("doubts" in t, -t["n_pairs"]))
 
 
 def report(result: dict, pivot: str, max_items: int = 40) -> str:

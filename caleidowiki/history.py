@@ -26,6 +26,7 @@ import re
 from collections import Counter
 from datetime import datetime, timezone
 
+from .llm import LLMError
 from .sections import parse_sections
 from .text import clean_text, split_sentences, tables_to_rows
 from .wiki import WikiClient
@@ -50,6 +51,46 @@ def actor(rev: dict) -> str:
         a, b, *_ = user.split(".")
         return f"IP {a}.{b}.x.x"
     return "IP " + ":".join(ip.exploded.split(":")[:3]) + ":…"
+
+
+_IPV4 = re.compile(r"(?<![\w.])\d{1,3}(?:\.\d{1,3}){3}(?!\w)")
+_IPV6_RUN = re.compile(r"[0-9A-Fa-f:]*:[0-9A-Fa-f:]*:[0-9A-Fa-f:]*(?!\w)")
+_TEMP_ACCOUNT = re.compile(r"~\d{4}-[\d-]*\d")
+
+
+def _is_ip(s: str) -> bool:
+    try:
+        ipaddress.ip_address(s)
+    except ValueError:
+        return False
+    return True
+
+
+def mask_ips(text: str) -> str:
+    """Edit summaries name the user being reverted: full IP addresses become
+    ranges, as in the list of editors, and temporary accounts lose their number."""
+    text = _TEMP_ACCOUNT.sub("(temporary account)", text or "")
+    text = _IPV4.sub(lambda m: actor({"user": m[0]}) if _is_ip(m[0]) else m[0], text)
+
+    def v6(m):
+        # "User talk:2001:db8::1", "Usuaria:2001:db8::1": the run may begin with
+        # the colon, or the last letters, of the word before the address.
+        run = m[0]
+        glued = m.start() > 0 and text[m.start() - 1].isalnum()
+        for i in [0] * (not glued) + [j + 1 for j, c in enumerate(run) if c == ":"]:
+            tail = run[i:].rstrip(":") if not run.endswith("::") else run[i:]
+            if len(tail) > 4 and _is_ip(tail):
+                return run[:i] + actor({"user": tail}) + run[i + len(tail):]
+        return run
+    return _IPV6_RUN.sub(v6, text)
+
+
+def mask_history(res: dict) -> dict:
+    """The same on a stored history.*.json, written before summaries were masked."""
+    for x in res.get("interventions", []):
+        if x.get("comments"):
+            x["comments"] = [mask_ips(c) for c in x["comments"]]
+    return res
 
 
 def revisions(client: WikiClient, lang: str, title: str, since: str | None = None, until: str | None = None,
@@ -99,7 +140,7 @@ def group(revs: list[dict], window_hours: float = 36.0) -> list[dict]:
             "churn": sum(abs(r.get("size", 0) - size_of.get(r.get("parentid"), r.get("size", 0))) for r in cur),
             "reverted_edits": sum(1 for r in cur if "mw-reverted" in r.get("tags", [])),
             "revert_edits": sum(1 for r in cur if REVERT_TAGS & set(r.get("tags", []))),
-            "comments": [c for c in dict.fromkeys(r.get("comment", "") for r in cur) if c][:6],
+            "comments": [c for c in dict.fromkeys(mask_ips(r.get("comment", "")) for r in cur) if c][:6],
         })
 
     for r in revs:
@@ -268,7 +309,12 @@ def run(client: WikiClient, lang: str, title: str, since: str | None = None, unt
     for x in heavy:
         x["detail"] = detail(client, lang, title, x["before_revid"], x["last_revid"], embedder)
         if llm is not None:
-            judge_rewrites(llm, lang, x["detail"]["sentences_rewritten"])
+            try:
+                judge_rewrites(llm, lang, x["detail"]["sentences_rewritten"])
+            except LLMError as ex:      # the history does not need a model: only the labels are lost
+                if log:
+                    log(f"  rewritten sentences left without a label from here on: {ex}")
+                llm = None
         if log:
             d = x["detail"]
             log(f"  {x['start'][:10]} net {x['net']:+d}, churn {x['churn']}: -{len(d['sentences_removed'])} +{len(d['sentences_added'])} sentences, "

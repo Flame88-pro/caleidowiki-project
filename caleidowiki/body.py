@@ -1,8 +1,12 @@
 """Layer 2: the article body, by aligned sections.
 
-Never everything against everything (docs/DESIGN.md, "Architecture"): only the
-pairs of sections that layer 0 aligned between the pivot language and each of
-the others are compared. Each section is extracted once (facts in English with
+Never everything against everything (docs/DESIGN.md, "Architecture"): the pairs
+of sections that layer 0 aligned between the pivot language and each of the
+others are compared; then every section with no match in the pivot is compared
+with the most similar section of one other language, so what the pivot does not
+cover is not lost ("extra" in the result). Longest sections come first: when the
+spending cap is reached, what has been compared is kept and the rest is counted
+in "incomplete". Each section is extracted once (facts in English with
 a quotation rebuilt by the code, as in layer 1), with tables rendered as rows;
 then, for each pair of sections, LaBSE candidates and the six-relation
 judgment. Sections without a counterpart remain category 3 from layer 0 and
@@ -19,15 +23,62 @@ import numpy as np
 from functools import partial
 
 from .align import align, candidate_sections, content_vectors, is_service, subtree
-from .facts import extract_facts, judge_pairs
+from . import __version__
+from .facts import extract_facts, judge_pairs, mark_doubts, verify_contrasts
 from .incipit import MERGE, _candidates, contrast_topics
-from .llm import LLM, parallel
-from .sections import parse_sections
+from .llm import LLM, BudgetReached, LLMError, parallel
+from .sections import parse_sections, subtree_chars
 from .text import lead_text, section_text, split_sentences
 from .wiki import Page
 
 CHUNK = 45          # sentences per extraction request
 MIN_CHARS = 80      # shorter sections are not extracted
+EXTRACT_SHARE = 0.6  # of the spending cap: the rest is kept for the judgement
+MAX_ERRORS = 5      # failed requests after which the model is considered unavailable
+
+
+class _Tolerant:
+    """Runs model requests that may fail one by one. Out of budget, or after
+    MAX_ERRORS other errors, the remaining ones are skipped: what has been
+    obtained is still worth comparing."""
+
+    def __init__(self):
+        self.errors = 0
+        self.last: LLMError | None = None
+
+    def __call__(self, fn, *args, **kw):
+        if self.errors >= MAX_ERRORS:
+            return None
+        try:
+            return fn(*args, **kw)
+        except BudgetReached as ex:
+            self.last = ex
+        except LLMError as ex:
+            self.last = ex
+            self.errors += 1
+        return None
+
+
+def extra_pairs(langs: list[str], pivot: str, cand: dict[str, list], pairs: dict[tuple[str, str], list],
+                needed: dict[str, set[int]]) -> list[tuple[str, str, object]]:
+    """For each section not matched with the pivot, longest first, its best
+    counterpart in the other languages: (lang_a, lang_b, Pair). A pair covers
+    both its sections, so nothing is compared twice."""
+    covered = {(l, i) for l in langs for i in needed[l]}
+    links: dict[tuple[str, int], list] = {}
+    for (la, lb), ps in pairs.items():
+        for p in ps:
+            links.setdefault((la, p.a_index), []).append((p.score, la, lb, p))
+            links.setdefault((lb, p.b_index), []).append((p.score, la, lb, p))
+    out = []
+    todo = [(size, l, i) for l in langs if l != pivot for i, size in cand[l] if (l, i) not in covered]
+    for size, l, i in sorted(todo, key=lambda x: (-x[0], x[1], x[2])):
+        if (l, i) in covered or not links.get((l, i)):
+            continue
+        _, la, lb, p = max(links[(l, i)], key=lambda x: (x[0], x[1], x[2]))
+        out.append((la, lb, p))
+        covered |= {(la, p.a_index), (lb, p.b_index)}
+    return out
 
 
 def _chunks(lang: str, page: Page, secs: list, sec) -> tuple[str, list[str], list[tuple[int, list[str], str]]]:
@@ -42,12 +93,12 @@ def _chunks(lang: str, page: Page, secs: list, sec) -> tuple[str, list[str], lis
     return text, sents, out
 
 
-def _section_facts(llm: LLM, lang: str, page: Page, secs: list, sec, next_id: int) -> tuple[dict, list[dict]]:
+def _section_facts(ask: _Tolerant, llm: LLM, lang: str, page: Page, secs: list, sec, next_id: int) -> tuple[dict, list[dict]]:
     """Facts of a section (including subsections), numbered from next_id."""
     text, sents, chunks = _chunks(lang, page, secs, sec)
     facts: list[dict] = []
     for i, chunk, where in chunks:
-        for f in extract_facts(llm, lang, page.title, chunk, where=where):
+        for f in ask(extract_facts, llm, lang, page.title, chunk, where=where) or []:
             f = dict(f, id=next_id + len(facts), sent=[s + i for s in f["sent"]], section=sec.index)
             facts.append(f)
     info = {"index": sec.index, "title": sec.title, "path": sec.path, "chars": len(text),
@@ -57,7 +108,7 @@ def _section_facts(llm: LLM, lang: str, page: Page, secs: list, sec, next_id: in
 
 def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=None, threshold: float = 0.4,
         k: int = 3, min_sim: float = 0.35, judge_llm: LLM | None = None, workers: int = 6,
-        cross_min_sim: float = 0.5, judge_mode: str = "best", log=None) -> dict:
+        cross_min_sim: float = 0.5, judge_mode: str = "best", verify: bool = False, log=None) -> dict:
     """pages: language -> Page (the pivot must be present). qids_for(lang, titles) -> {title: Q-id}."""
     langs = [pivot] + [l for l in pages if l != pivot]
     jp = partial(judge_pairs, mode=judge_mode)
@@ -80,22 +131,48 @@ def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=Non
             needed[pivot].add(p.a_index)
             needed[lb].add(p.b_index)
 
+    # 1b. What the pivot leaves out: the same alignment between the other languages.
+    cand = {l: [(s.index, subtree_chars(secs[l], s)) for s in candidate_sections(l, secs[l]) if not is_service(l, s.title)]
+            for l in langs}
+    others: dict[tuple[str, str], list] = {}
+    for i, la in enumerate(langs[1:], 1):
+        for lb in langs[i + 1:]:
+            ps, _, _ = align(la, secs[la], qids[la], lb, secs[lb], qids[lb], db, threshold, embedder,
+                             pages[la].title, pages[lb].title, cvecs[la], cvecs[lb])
+            others[(la, lb)] = [p for p in ps if not is_service(la, p.a_title)]
+    extra = extra_pairs(langs, pivot, cand, others, needed)
+    for la, lb, p in extra:
+        needed[la].add(p.a_index)
+        needed[lb].add(p.b_index)
+    size = {(l, i): n for l in langs for i, n in cand[l]}
+    # Every comparison, the longest first whatever the languages.
+    units = [(pivot, lb, p) for lb in langs[1:] for p in aligned[lb]["pairs"]] + extra
+    units.sort(key=lambda u: -max(size.get((u[0], u[2].a_index), 0) if u[0] != pivot else 0, size.get((u[1], u[2].b_index), 0)))
+    rank: dict[tuple[str, int], int] = {}
+    for n, (la, lb, p) in enumerate(units):
+        rank.setdefault((la, p.a_index), n)
+        rank.setdefault((lb, p.b_index), n)
+    ask = _Tolerant()
+
     # 2. Extraction: every aligned section, once per language. First all
     # requests in parallel (responses go into the cache), then assembly in
     # order, reading them back from the cache: the same ids on every run.
-    jobs = [(l, pages[l].title, chunk, where)
-            for l in langs for s in candidate_sections(l, secs[l]) if s.index in needed[l]
-            for _, chunk, where in _chunks(l, pages[l], secs[l], s)[2]]
+    todo = sorted(((rank[(l, s.index)], l, s) for l in langs for s in candidate_sections(l, secs[l]) if s.index in needed[l]),
+                  key=lambda x: (x[0], x[1], x[2].index))
+    jobs = [(l, pages[l].title, chunk, where) for _, l, s in todo for _, chunk, where in _chunks(l, pages[l], secs[l], s)[2]]
+    cap = llm.max_usd
+    if cap is not None:
+        llm.max_usd = cap * EXTRACT_SHARE
     if log:
         log(f"  {len(jobs)} chunks to extract, {workers} requests at a time")
-    parallel(lambda j: extract_facts(llm, j[0], j[1], j[2], where=j[3]), jobs, workers)
+    parallel(lambda j: ask(extract_facts, llm, j[0], j[1], j[2], where=j[3]), jobs, workers)
     facts: dict[str, list[dict]] = {l: [] for l in langs}
     sections: dict[str, dict[int, dict]] = {l: {} for l in langs}
     for l in langs:
         for s in candidate_sections(l, secs[l]):
             if s.index not in needed[l]:
                 continue
-            info, fs = _section_facts(llm, l, pages[l], secs[l], s, len(facts[l]) + 1)
+            info, fs = _section_facts(ask, llm, l, pages[l], secs[l], s, len(facts[l]) + 1)
             sections[l][s.index] = info
             facts[l].extend(fs)
         if log:
@@ -105,9 +182,9 @@ def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=Non
     # lead summarizes the body: a sentence in the French lead may contradict an
     # English section, and a lead-to-lead comparison would never see it.
     leads: dict[str, list[str]] = {l: split_sentences(lead_text(pages[l].wikitext, l)) for l in langs}
-    parallel(lambda l: extract_facts(llm, l, pages[l].title, leads[l]) if leads[l] else [], langs, workers)
+    parallel(lambda l: ask(extract_facts, llm, l, pages[l].title, leads[l]) if leads[l] else [], langs, workers)
     for l in langs:
-        lf = extract_facts(llm, l, pages[l].title, leads[l]) if leads[l] else []
+        lf = (ask(extract_facts, llm, l, pages[l].title, leads[l]) or []) if leads[l] else []
         start = len(facts[l]) + 1
         lf = [dict(f, id=start + i, section=0) for i, f in enumerate(lf)]
         sections[l][0] = {"index": 0, "title": "(incipit)", "path": [], "chars": sum(len(s) for s in leads[l]),
@@ -121,49 +198,47 @@ def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=Non
         vecs[l] = {f["id"]: v[f["fact"]] for f in facts[l] if f["fact"] in v}
     by_id = {l: {f["id"]: f for f in facts[l]} for l in langs}
 
+    llm.max_usd = cap
+
     # 3. Judgment, only within aligned pairs of sections. Here too, first in
     # parallel, then in order from the cache.
-    def _pair_inputs(lb, p):
-        sa, sb = sections[pivot].get(p.a_index), sections[lb].get(p.b_index)
+    def _pair_inputs(la, lb, p):
+        sa, sb = sections[la].get(p.a_index), sections[lb].get(p.b_index)
         if not sa or not sb:
             return None
-        fa = [by_id[pivot][i] for i in sa["fact_ids"]]
+        fa = [by_id[la][i] for i in sa["fact_ids"]]
         fb = [by_id[lb][i] for i in sb["fact_ids"]]
         if not fa or not fb:
             return None
-        cands = _candidates({f["id"]: vecs[pivot][f["id"]] for f in fa if f["id"] in vecs[pivot]},
+        cands = _candidates({f["id"]: vecs[la][f["id"]] for f in fa if f["id"] in vecs[la]},
                             {f["id"]: vecs[lb][f["id"]] for f in fb if f["id"] in vecs[lb]}, k, min_sim)
-        return lb, fa, fb, cands
+        return la, fa, lb, fb, cands
 
-    jjobs = [x for lb in langs[1:] for p in aligned[lb]["pairs"] if (x := _pair_inputs(lb, p))]
+    judge = judge_llm or llm
+    jjobs = [x for u in units if (x := _pair_inputs(*u))]
     if log:
-        log(f"  {len(jjobs)} pairs of sections to judge")
-    parallel(lambda j: jp(judge_llm or llm, pivot, j[1], j[0], j[2], j[3]), jjobs, workers)
+        log(f"  {len(jjobs)} pairs of sections to judge, {len(extra)} of them without {pivot}")
+    parallel(lambda j: ask(jp, judge, *j), jjobs, workers)
 
     relations: list[dict] = []
-    pair_stats: dict[str, list[dict]] = {}
-    for lb in langs[1:]:
-        stats = []
-        for p in aligned[lb]["pairs"]:
-            sa, sb = sections[pivot].get(p.a_index), sections[lb].get(p.b_index)
-            if not sa or not sb:
-                continue
-            fa = [by_id[pivot][i] for i in sa["fact_ids"]]
-            fb = [by_id[lb][i] for i in sb["fact_ids"]]
-            cands = _candidates({f["id"]: vecs[pivot][f["id"]] for f in fa if f["id"] in vecs[pivot]},
-                                {f["id"]: vecs[lb][f["id"]] for f in fb if f["id"] in vecs[lb]}, k, min_sim)
-            js = jp(judge_llm or llm, pivot, fa, lb, fb, cands) if fa and fb else []
-            rel = [dict(a_lang=pivot, b_lang=lb, a_section=p.a_index, b_section=p.b_index, **j)
-                   for j in js if j["relation"] != "none"]
-            relations.extend(rel)
-            stats.append({"a_section": p.a_index, "b_section": p.b_index, "a_title": p.a_title, "b_title": p.b_title,
-                          "score": p.score, "a_facts": len(fa), "b_facts": len(fb),
-                          "linked_a": len({r["a_id"] for r in rel}), "linked_b": len({r["b_id"] for r in rel}),
-                          "contrasts": sum(1 for r in rel if r["relation"] == "contradiction")})
-        pair_stats[lb] = stats
-        if log:
-            log(f"  {pivot}-{lb}: {len(stats)} pairs of sections, {sum(s['linked_a'] for s in stats)} linked facts, "
-                f"{sum(s['contrasts'] for s in stats)} contrasts")
+    skipped = 0
+
+    def _judged(la, lb, p) -> dict | None:
+        """Relations and counts of one pair of sections; None if it could not be compared."""
+        nonlocal skipped
+        x = _pair_inputs(la, lb, p)
+        js = ask(jp, judge, *x) if x else None
+        if js is None:
+            skipped += 1
+            return None
+        rel = [dict(a_lang=la, b_lang=lb, a_section=p.a_index, b_section=p.b_index, **j) for j in js if j["relation"] != "none"]
+        relations.extend(rel)
+        return {"a_section": p.a_index, "b_section": p.b_index, "a_title": p.a_title, "b_title": p.b_title,
+                "score": p.score, "a_facts": len(x[1]), "b_facts": len(x[3]),
+                "linked_a": len({r["a_id"] for r in rel}), "linked_b": len({r["b_id"] for r in rel}), "_rel": rel}
+
+    pair_stats = {lb: [s for p in aligned[lb]["pairs"] if (s := _judged(pivot, lb, p))] for lb in langs[1:]}
+    extra_stats = [dict(s, a_lang=la, b_lang=lb) for la, lb, p in extra if (s := _judged(la, lb, p))]
 
     # 4. Lead versus body, in both directions: the lead of every language
     # against the whole pivot body, and the pivot lead against the body of
@@ -175,13 +250,13 @@ def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=Non
             return None
         cands = _candidates({f["id"]: vecs[la][f["id"]] for f in fa if f["id"] in vecs[la]},
                             {f["id"]: vecs[lb][f["id"]] for f in fb if f["id"] in vecs[lb]}, k, cross_min_sim)
-        return la, lb, fa, fb, cands
+        return la, fa, lb, fb, cands
 
     cjobs = [x for lb in langs[1:] for x in (_cross(lb, pivot), _cross(pivot, lb)) if x]
-    parallel(lambda j: jp(judge_llm or llm, j[0], j[2], j[1], j[3], j[4]), cjobs, workers)
+    parallel(lambda j: ask(jp, judge, *j), cjobs, workers)
     cross_n = cross_c = 0
-    for la, lb, fa, fb, cands in cjobs:
-        for j in jp(judge_llm or llm, la, fa, lb, fb, cands):
+    for la, fa, lb, fb, cands in cjobs:
+        for j in ask(jp, judge, la, fa, lb, fb, cands) or []:
             if j["relation"] == "none":
                 continue
             relations.append(dict(a_lang=la, b_lang=lb, a_section=0, b_section=by_id[lb][j["b_id"]]["section"], cross=True, **j))
@@ -189,6 +264,29 @@ def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=Non
             cross_c += j["relation"] == "contradiction"
     if log:
         log(f"  lead versus body: {len(cjobs)} comparisons, {cross_n} relations, {cross_c} contrasts")
+
+    if not relations and ask.last is not None:      # nothing at all: a failure, not an analysis
+        raise ask.last
+
+    # 5. Second check of the contradictions, with the original sentences.
+    if verify:
+        found = ask(verify_contrasts, judge, relations, by_id)
+        verify = found is not None
+        mark_doubts(found or [])
+        if log:
+            log(f"  second check: {len(found or [])} contrasts to check" if verify else "  second check not completed")
+    for s in [*(x for v in pair_stats.values() for x in v), *extra_stats]:
+        s["contrasts"] = sum(1 for r in s.pop("_rel") if r["relation"] == "contradiction" and not r.get("doubt"))
+    if log:
+        for lb in langs[1:]:
+            log(f"  {pivot}-{lb}: {len(pair_stats[lb])} pairs of sections, {sum(s['linked_a'] for s in pair_stats[lb])} linked facts, "
+                f"{sum(s['contrasts'] for s in pair_stats[lb])} contrasts")
+        log(f"  without {pivot}: {len(extra_stats)} pairs of sections, {sum(s['contrasts'] for s in extra_stats)} contrasts")
+
+    # Share of each version's text that lies in sections actually compared.
+    done = {(la, s[k]) for lb in langs[1:] for s in pair_stats[lb] for la, k in ((pivot, "a_section"), (lb, "b_section"))}
+    done |= {(s[k], s[i]) for s in extra_stats for k, i in (("a_lang", "a_section"), ("b_lang", "b_section"))}
+    coverage = {l: round(sum(n for i, n in cand[l] if (l, i) in done) / (sum(n for _, n in cand[l]) or 1), 3) for l in langs}
 
     return {
         "pivot": pivot,
@@ -198,11 +296,15 @@ def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=Non
                          "only_pivot": [{"title": s.title, "chars": s.chars} for s in aligned[lb]["only_pivot"]],
                          "only_other": [{"title": s.title, "chars": s.chars} for s in aligned[lb]["only_other"]]}
                     for lb in langs[1:]},
+        "extra": extra_stats,
+        "coverage": coverage,
+        **({"incomplete": {"pairs": skipped, "why": str(ask.last)[:200]}} if ask.last is not None and skipped else {}),
         "relations": relations,
         "contrasts": [r for r in relations if r["relation"] == "contradiction"],
         "contrast_topics": contrast_topics(langs, facts, relations),
         "params": {"k": k, "min_sim": min_sim, "threshold": threshold, "model": llm.model,
-                   "judge_model": (judge_llm or llm).model, "judge_mode": judge_mode},
+                   "judge_model": (judge_llm or llm).model, "judge_mode": judge_mode,
+                   "verified": verify, "version": __version__},
     }
 
 
@@ -225,6 +327,14 @@ def report(res: dict, max_items: int = 8) -> str:
             lines.append(f"      {lv['lang']}: {vals}")
             lines.append(f"          {lv['values'][0]['quote'][:200]}")
 
+    if res.get("extra"):
+        lines.append(f"\n== Sections with no match in {pivot}, compared between other languages: {len(res['extra'])}")
+        for s in res["extra"]:
+            lines.append(f"  {s['a_lang']} {s['a_title'][:34]:34} <-> {s['b_lang']} {s['b_title'][:34]:34} "
+                         f"{s['a_facts']:3} / {s['b_facts']:3} facts, {s['linked_a']} linked, contrasts {s['contrasts']}")
+    if res.get("coverage"):
+        lines.append("\n== Text in compared sections: " + ", ".join(f"{l} {100 * c:.0f}%" for l, c in res["coverage"].items()))
+
     persp = [r for r in res["relations"] if r["relation"] == "perspective"]
     lines.append(f"\n== Difference of perspective (cat. 5): {len(persp)} pairs")
     for r in persp[:max_items * 3]:
@@ -234,12 +344,12 @@ def report(res: dict, max_items: int = 8) -> str:
     for lb in langs[1:]:
         al = res["aligned"][lb]
         lines.append(f"\n== {pivot} <-> {lb}: {len(al['pairs'])} pairs of sections")
-        linked_a = {r["a_id"] for r in res["relations"] if r["b_lang"] == lb}
-        linked_b = {r["b_id"] for r in res["relations"] if r["b_lang"] == lb}
+        linked_a = {r["a_id"] for r in res["relations"] if r["a_lang"] == pivot and r["b_lang"] == lb}
+        linked_b = {r["b_id"] for r in res["relations"] if r["a_lang"] == pivot and r["b_lang"] == lb}
         for s in al["pairs"]:
             lines.append(f"  {s['a_title'][:34]:34} <-> {s['b_title'][:34]:34} {pivot} {s['a_facts']:3} facts ({s['linked_a']} linked), "
                          f"{lb} {s['b_facts']:3} ({s['linked_b']} linked), contrasts {s['contrasts']}")
-        spec = [r for r in res["relations"] if r["b_lang"] == lb and r["relation"] in ("a_more_specific", "b_more_specific")]
+        spec = [r for r in res["relations"] if r["a_lang"] == pivot and r["b_lang"] == lb and r["relation"] in ("a_more_specific", "b_more_specific")]
         if spec:
             lines.append(f"  -- more specific in one language: {len(spec)}")
             for r in spec[:max_items]:

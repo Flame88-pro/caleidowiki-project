@@ -193,7 +193,7 @@ def run_command(job: Job, data: str, site: str, cache: str | None, lang: str = "
                    "--max-usd", f"{job.max_usd:.2f}", "--out", data, "--site", site, "--lang", norm(lang)]
 
 
-def append_spend(ledger, qid: str, ref: str, usd: float, state: str, now: datetime | None = None) -> None:
+def append_spend(ledger, qid: str | None, ref: str, usd: float, state: str, now: datetime | None = None) -> None:
     """Add one analysis to the spending ledger. Only the analysis itself is
     recorded (UTC date and time, article, amount, outcome): nothing about who
     asked for it."""
@@ -232,6 +232,33 @@ class Runner:
         self._last_accepted: float | None = None
         self._thread: threading.Thread | None = None
         self._pid = os.getpid()
+        # Spending of the run in progress, written call by call by the child
+        # process (llm.py): it survives a crash or a restart of either process.
+        self.journal = self.ledger.with_name("web_spend.running")
+        self._recover()
+
+    def _journal_usd(self) -> float:
+        try:
+            lines = self.journal.read_text(encoding="utf-8").splitlines()[1:]
+        except OSError:
+            return 0.0
+        total = 0.0
+        for x in lines:
+            try:
+                total += float(x)
+            except ValueError:
+                continue
+        return total
+
+    def _recover(self) -> None:
+        """Record the spending of a run cut short by a restart of this process."""
+        if not self.journal.exists():
+            return
+        usd = self._journal_usd()
+        ref = self.journal.read_text(encoding="utf-8").split("\n", 1)[0]
+        if usd > 0:
+            append_spend(self.ledger, None, ref, usd, "interrupted", self.now())
+        self.journal.unlink()
 
     @staticmethod
     def now() -> datetime:
@@ -372,6 +399,9 @@ class Runner:
         failed = False
         try:
             env = dict(os.environ, PYTHONIOENCODING="utf-8")
+            self.journal.parent.mkdir(parents=True, exist_ok=True)
+            self.journal.write_text(job.ref + "\n", encoding="utf-8")
+            env["CALEIDOWIKI_SPEND_JOURNAL"] = str(self.journal.resolve())
             if self.cache:
                 env["CALEIDOWIKI_CACHE"] = str(self.cache)
             job.proc = subprocess.Popen(self.command(job), stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
@@ -388,7 +418,9 @@ class Runner:
             job.ended = time.time()
             if job.state != STOPPED:
                 job.state = FAILED if failed else DONE
+            job.usd = max(job.usd, self._journal_usd())
             self._record(job)
+            self.journal.unlink(missing_ok=True)
 
     @staticmethod
     def _read_line(job: Job, line: str) -> None:

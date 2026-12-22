@@ -2,8 +2,17 @@
 
 import argparse
 import json
+from pathlib import Path
 
 from caleidowiki import cli
+
+
+def _structure(argv):
+    """What the real `structure` step leaves behind: without it there is nothing to publish."""
+    if argv[2] == "structure":
+        d = Path(argv[argv.index("--out") + 1]) / "Q1"
+        d.mkdir(parents=True)
+        (d / "structure.json").write_text('{"languages": {"it": {}, "en": {}}, "missing": []}', encoding="utf-8")
 
 
 def _run(monkeypatch, tmp_path, costs, max_usd=0.5, record=False, key=True):
@@ -11,6 +20,7 @@ def _run(monkeypatch, tmp_path, costs, max_usd=0.5, record=False, key=True):
 
     def fake_main(argv):
         step = argv[2]
+        _structure(argv)
         cap = float(argv[argv.index("--max-usd") + 1]) if "--max-usd" in argv else None
         calls.append((step, cap, "--judge" in argv))
         usd = costs.get(step, 0.0)
@@ -28,7 +38,7 @@ def _run(monkeypatch, tmp_path, costs, max_usd=0.5, record=False, key=True):
         monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
     args = argparse.Namespace(cache="c.sqlite", ref="it:X", langs="it,en", pivot="en", max_usd=max_usd, no_model=False,
                               history_langs="it,en", since="2025-01-01", workers=1, out=str(tmp_path), site=str(tmp_path / "s"),
-                              lang="en", record_spend=record)
+                              lang="en", record_spend=record, replace=False)
     rc = cli.cmd_run(args)
     return rc, calls
 
@@ -39,6 +49,7 @@ def test_caps_of_all_model_steps_stay_within_the_cap(monkeypatch, tmp_path):
 
     def greedy(argv):
         step = argv[2]
+        _structure(argv)
         if "--max-usd" in argv:
             cap = float(argv[argv.index("--max-usd") + 1])
             spent[step] = spent.get(step, 0) + cap
@@ -51,7 +62,7 @@ def test_caps_of_all_model_steps_stay_within_the_cap(monkeypatch, tmp_path):
     monkeypatch.setenv("OPENROUTER_API_KEY", "test")
     args = argparse.Namespace(cache="c", ref="Q1", langs="it,en", pivot="en", max_usd=0.5, no_model=False,
                               history_langs="it,en", since=None, workers=1, out=str(tmp_path), site=str(tmp_path / "s"),
-                              lang="en", record_spend=False)
+                              lang="en", record_spend=False, replace=False)
     cli.cmd_run(args)
     assert set(spent) == {"incipit", "body", "history"}
     assert sum(spent.values()) <= 0.5 + 1e-9

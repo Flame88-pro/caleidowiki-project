@@ -213,7 +213,9 @@ Three caps apply to the analyses started from the web page:
 - per day: `CALEIDOWIKI_DAILY_USD`, suggested 3 US dollars;
 - per month: `CALEIDOWIKI_MONTHLY_USD`, to be chosen.
 
-When the daily or monthly cap is reached, new analyses are refused until the next UTC day or month. Spending is recorded in `web_spend.jsonl` in the data folder.
+When the daily or monthly cap is reached, new analyses are refused until the next UTC day or month. Spending is recorded in `web_spend.jsonl` in the data folder. While an analysis runs, each paid call is also written to `web_spend.running`; if the container is restarted, that amount is added to the ledger at the next start, with state `interrupted`.
+
+A new analysis is prepared in `data/_staging` and replaces the published one only if it covers at least the same languages and parts; the version replaced is kept in `data/_previous`.
 
 A full analysis of one article costs about 0.05 to 0.35 US dollars, depending on the number of languages and the length of the article. A monthly cap `M` therefore allows roughly `M / 0.35` to `M / 0.05` analyses; for example, 15 US dollars allow between about 40 and 300 analyses. Without a monthly cap, the daily cap alone allows up to about 90 US dollars a month. A reasonable start is a monthly cap equal to the amount one is ready to lose in the worst case, adjusted after a month by reading the ledger.
 

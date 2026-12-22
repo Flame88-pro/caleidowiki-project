@@ -158,6 +158,25 @@ def section_text(wikitext: str, start: int, end: int, lang: str) -> str:
     return clean_text(raw, lang)
 
 
+def _without_lang_codes(params: list[str]) -> list[str]:
+    """Drop the parameters that look like a language code (la, grc, zh-Hant),
+    except right after a number, where they are a unit or a month: 150|km, 2|mai."""
+    return [p for i, p in enumerate(params)
+            if not re.fullmatch(r"[a-z]{2,3}(-[A-Za-z]+)?", p) or (i and re.fullmatch(r"[\d.,\s]*\d[\d.,\s]*", params[i - 1]))]
+
+
+def _first_measure(params: list[str]) -> list[str]:
+    """{{convert|5|to|10|km|mi|0}} -> 5 to 10 km: the target units and the precision are not text."""
+    out: list[str] = []
+    for p in params:
+        out.append(p)
+        if not re.search(r"\d", p) and p not in ("to", "and", "or", "by", "x", "-", "–", "to about", "+/-", "±"):
+            break
+        if re.search(r"\d", p) and len(out) > 1 and re.search(r"[A-Za-z]", p):     # a unit such as km2
+            break
+    return out
+
+
 def clean_text(raw: str, lang: str) -> str:
     """Wikitext -> the plain text a reader sees (see lead_text)."""
     code = mwp.parse(raw)
@@ -172,7 +191,9 @@ def clean_text(raw: str, lang: str) -> str:
         t = str(wl.title).strip()
         if ":" in t and t.split(":", 1)[0].strip().lower() in FILE_PREFIXES | SKIP_PREFIXES:
             code.remove(wl)
-    for tpl in code.filter_templates(recursive=False):
+    # RECURSE_OTHERS: templates inside italics, bold or links too
+    # (''{{lang|it|ducato}}''), but not templates inside other templates.
+    for tpl in code.filter_templates(recursive=code.RECURSE_OTHERS):
         name = str(tpl.name).strip().lower()
         if lang == "it" and name == "bio":
             code.replace(tpl, _render_bio(tpl))
@@ -184,7 +205,9 @@ def clean_text(raw: str, lang: str) -> str:
         # language code. Templates on a line of their own (infoboxes, notices,
         # short description) and pronunciation/citation templates are removed.
         params = [str(p.value).strip() for p in tpl.params if not p.showkey]
-        params = [p for p in params if not re.fullmatch(r"[a-z]{2,3}(-[A-Za-z]+)?", p)]
+        params = _without_lang_codes([p for p in params if p])
+        if name in ("convert", "cvt"):
+            params = _first_measure(params)
         if ":" in name:  # parser function: {{formatnum:10000}}, {{#formatdate:…}}
             fn, _, arg = name.partition(":")
             params = [arg.strip()] + params if fn.strip("#") in ("formatnum", "formatdate", "ucfirst", "lc", "uc") else []
@@ -217,7 +240,7 @@ _SPLIT = re.compile(r"(?<=[.!?])\s+(?=[^\sa-zà-öø-ÿ])|(?<=[。！？])")
 _NO_BREAK = re.compile(
     r"(?:\b[A-ZА-ЯÀ-Ý]|\b[ad]\.C|\b[ad]\. ?C|\bн\. ?э|\bн|\bг|\bгг|\bв|\bвв|\bp|\bpp|\bn|\bnn|\bca|\bc|\bcirca|\bapprox|\betc"
     r"|\bSt|\bDr|\bMr|\bMrs|\bMs|\bJr|\bSr|\bvs|\bNo|\bnr|\bfl|\bvol|\bcap|\bart|\bcf|\bop|\bed|\bz|\bbzw|\bu|\bgeb|\bgest"
-    r"|\bS|\bss|\bsec|\bJ\.-C|\bav|\bap|\bapr|\bur|\bzm|\bok|\bpor|\bprzed|\bChr|\bJh|\bgeb|\bh|\bB|\bbzw|\bu\. a|\bu|\bz|\b\d{1,2})\.$")
+    r"|\bS|\bss|\bsec|\bJ\.-C|\bav|\bap|\bapr|\bur|\bzm|\bok|\bpor|\bprzed|\bнем|\bангл|\bфр|\bлат|\bитал|\bит|\bисп|\bпольск|\bрус|\bгреч|\bрод|\bок|\bсм|\bтыс|\bим|\bChr|\bJh|\bgeb|\bh|\bB|\bbzw|\bu\. a|\bu|\bz|\b\d{1,2})\.$")
 
 
 def split_sentences(text: str) -> list[str]:
