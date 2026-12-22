@@ -45,9 +45,9 @@ Ogni differenza è etichettata, mai giudicata: condiviso da N lingue; raro; omis
 
 ## Usarlo online
 
-È in preparazione un'istanza pubblica su Wikimedia Toolforge; l'indirizzo previsto è `https://caleidowiki.toolforge.org/`, non ancora in servizio.
+Un'istanza pubblica è in funzione su Wikimedia Toolforge: <https://caleidowiki.toolforge.org/>.
 
-Lì basterà incollare l'indirizzo di una voce di Wikipedia e attendere: dopo qualche minuto il report si apre nella stessa pagina. Non servono installazioni né account.
+Lì basta incollare l'indirizzo di una voce di Wikipedia e attendere: dopo qualche minuto il report si apre nella stessa pagina. Non servono installazioni né account.
 
 Ogni nuova analisi chiama un modello linguistico a pagamento per gli strati dell'incipit e del corpo, quindi l'istanza lavora entro un budget mensile; esaurito il budget, le nuove analisi sono rifiutate fino al mese successivo, mentre le voci già analizzate restano consultabili. Lo strumento non conserva nulla sui visitatori: sono conservate solo le analisi delle voci e i loro report.
 

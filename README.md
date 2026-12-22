@@ -45,9 +45,9 @@ Each difference is labelled, never judged: shared by N languages; rare; omission
 
 ## Use it online
 
-A public instance on Wikimedia Toolforge is in preparation; its planned address is `https://caleidowiki.toolforge.org/`, which is not yet in service.
+A public instance runs on Wikimedia Toolforge: <https://caleidowiki.toolforge.org/>.
 
-There, it will be enough to paste the address of a Wikipedia article and wait: after a few minutes the report opens in the same page. No installation and no account are needed.
+There, it is enough to paste the address of a Wikipedia article and wait: after a few minutes the report opens in the same page. No installation and no account are needed.
 
 Each new analysis calls a paid language model for the lead and body layers, so the instance works within a monthly budget; when the budget is spent, new analyses are refused until the next month, while the articles already analysed stay readable. The tool stores nothing about visitors: only the article analyses and their reports are kept.
 
