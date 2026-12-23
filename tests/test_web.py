@@ -37,7 +37,8 @@ def wait(runner, job, seconds=20):
     end = time.time() + seconds
     while time.time() < end and job.state in ("queued", "running"):
         time.sleep(0.05)
-    return job.state
+    with runner.lock:        # the ledger is written under this lock
+        return job.state
 
 
 def call(app, method, path, body="", host="127.0.0.1:8765", origin=None, referer=None):

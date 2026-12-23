@@ -70,6 +70,8 @@ def test_spending_of_a_killed_run_is_recovered(tmp_path):
     end = time.time() + 20
     while job.state in ("queued", "running") and time.time() < end:
         time.sleep(0.02)
+    with r.lock:        # the ledger is written and the journal removed under this lock
+        pass
     assert job.state == "failed" and abs(job.usd - 0.06) < 1e-9
     (tmp_path / "web_spend.running").write_text("it:Y\n0.050000\n0.01")     # the web process itself was restarted
     r2 = Runner(data=tmp_path, site=tmp_path / "s")

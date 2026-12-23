@@ -416,9 +416,9 @@ class Runner:
             job.steps.append({"name": f"launch failed ({type(ex).__name__})", "ok": False, "usd": 0.0})
         with self.lock:
             job.ended = time.time()
+            job.usd = max(job.usd, self._journal_usd())      # before the state: who sees it finished sees what it cost
             if job.state != STOPPED:
                 job.state = FAILED if failed else DONE
-            job.usd = max(job.usd, self._journal_usd())
             self._record(job)
             self.journal.unlink(missing_ok=True)
 
