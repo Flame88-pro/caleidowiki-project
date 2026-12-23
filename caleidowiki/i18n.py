@@ -271,9 +271,9 @@ MESSAGES: dict[str, dict[str, str]] = {
     "th.contrasts": {"en": "Contrasts", "it": "Contrasti"},
     "s5.title": {"en": "5. The article body, by matched sections", "it": "5. Il corpo della voce, per sezioni abbinate"},
     "s5.note": {
-        "en": "Only sections that deal with the same topic are compared. A high number of linked facts with no "
+        "en": "Sections that deal with the same topic are compared; then the facts of every pair of languages, over the whole article. A high number of linked facts with no "
               "contrasts often indicates a translation.",
-        "it": "Si confrontano solo le sezioni che trattano lo stesso argomento. Un numero alto di fatti collegati "
+        "it": "Si confrontano le sezioni che trattano lo stesso argomento; poi i fatti di ogni coppia di lingue, su tutta la voce. Un numero alto di fatti collegati "
               "senza contrasti indica spesso una traduzione."},
 
     "s5.coverage": {"en": "Share of the text of each version that lies in compared sections: {items}.",
@@ -284,6 +284,10 @@ MESSAGES: dict[str, dict[str, str]] = {
                             "analysis continues from here.",
                       "it": "Incompleto: il tetto di spesa è stato raggiunto prima di confrontare {n} coppie di sezioni. "
                             "Una nuova analisi riprende da qui."},
+    "s5.whole_incomplete": {"en": "Incomplete: the spending cap was reached before all pairs of languages could be compared over the whole article "
+                                  "({n} requests of {tot} not made). A new analysis continues from here.",
+                            "it": "Incompleto: il tetto di spesa è stato raggiunto prima di confrontare tutte le coppie di lingue sull'intera voce "
+                                  "({n} richieste su {tot} non fatte). Una nuova analisi riprende da qui."},
     "s5.none": {"en": "No section of the body was compared, because none matched. This does not mean that the versions agree.",
                 "it": "Nessuna sezione del corpo è stata confrontata, perché nessuna corrispondeva. Non vuol dire che le "
                       "versioni concordino."},
@@ -351,6 +355,11 @@ MESSAGES: dict[str, dict[str, str]] = {
               "language pairs were not compared. Judgement: {mode}.",
         "it": "Corpo: confrontate solo le sezioni abbinate tra {pivot} e ciascuna altra lingua; le altre coppie di "
               "lingue non sono confrontate. Giudizio: {mode}."},
+    "lim.body_whole": {
+        "en": "Body: the matched sections were compared, then the facts of every pair of languages over the whole article. For each fact "
+              "only the most similar ones of the other version are judged, so contrasts worded very differently can be missed. Judgement: {mode}.",
+        "it": "Corpo: confrontate le sezioni abbinate, poi i fatti di ogni coppia di lingue su tutta la voce. Per ogni fatto si giudicano "
+              "solo i più simili dell'altra versione, quindi contrasti espressi in modo molto diverso possono sfuggire. Giudizio: {mode}."},
     "lim.body_all": {
         "en": "Body: the sections matched between {pivot} and each other language were compared; a section with no "
               "match in {pivot} was compared with the most similar section of one other language, not of all. Judgement: {mode}.",

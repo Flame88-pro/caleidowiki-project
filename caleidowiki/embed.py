@@ -17,6 +17,7 @@ from pathlib import Path
 import numpy as np
 
 MODEL = "sentence-transformers/LaBSE"
+BATCH = 8       # sentences embedded together: memory grows with it, and a hosted instance has 4 GB
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS title_vec (
@@ -56,7 +57,7 @@ class TitleEmbedder:
             else:
                 todo.append(t)
         if todo:
-            vecs = self._load().encode(todo, normalize_embeddings=True, batch_size=64)
+            vecs = self._load().encode(todo, normalize_embeddings=True, batch_size=BATCH)
             now = time.time()
             for t, v in zip(todo, vecs):
                 v = np.asarray(v, dtype=np.float32)

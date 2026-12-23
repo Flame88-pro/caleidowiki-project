@@ -6,7 +6,8 @@ others are compared; then every section with no match in the pivot is compared
 with the most similar section of one other language, so what the pivot does not
 cover is not lost ("extra" in the result). Longest sections come first: when the
 spending cap is reached, what has been compared is kept and the rest is counted
-in "incomplete". Each section is extracted once (facts in English with
+in "incomplete". Last, the facts of every pair of languages are compared over the
+whole article ("whole"), except the pairs already judged. Each section is extracted once (facts in English with
 a quotation rebuilt by the code, as in layer 1), with tables rendered as rows;
 then, for each pair of sections, LaBSE candidates and the six-relation
 judgment. Sections without a counterpart remain category 3 from layer 0 and
@@ -34,6 +35,9 @@ from .wiki import Page
 CHUNK = 45          # sentences per extraction request
 MIN_CHARS = 80      # shorter sections are not extracted
 EXTRACT_SHARE = 0.6  # of the spending cap: the rest is kept for the judgement
+FINAL_SHARE = 0.9    # what the whole-article comparison may reach: the rest is for the second check
+WHOLE_K, WHOLE_SIM = 2, 0.55    # nearest facts, and similarity, for that comparison
+WHOLE_BATCH = 14    # facts per request of that comparison
 MAX_ERRORS = 5      # failed requests after which the model is considered unavailable
 
 
@@ -78,6 +82,18 @@ def extra_pairs(langs: list[str], pivot: str, cand: dict[str, list], pairs: dict
         _, la, lb, p = max(links[(l, i)], key=lambda x: (x[0], x[1], x[2]))
         out.append((la, lb, p))
         covered |= {(la, p.a_index), (lb, p.b_index)}
+    return out
+
+
+def whole_candidates(vec_a: dict[int, np.ndarray], vec_b: dict[int, np.ndarray], judged: set[tuple[int, int]],
+                     k: int = WHOLE_K, min_sim: float = WHOLE_SIM) -> dict[int, list[int]]:
+    """Facts of two versions close to each other, wherever they are in the
+    article and seen from either side, except the pairs already judged."""
+    out: dict[int, list[int]] = {}
+    pairs = {(a, b) for a, bs in _candidates(vec_a, vec_b, k, min_sim).items() for b in bs}
+    pairs |= {(a, b) for b, as_ in _candidates(vec_b, vec_a, k, min_sim).items() for a in as_}
+    for a, b in sorted(pairs - judged):
+        out.setdefault(a, []).append(b)
     return out
 
 
@@ -265,6 +281,46 @@ def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=Non
     if log:
         log(f"  lead versus body: {len(cjobs)} comparisons, {cross_n} relations, {cross_c} contrasts")
 
+    # 4b. Every pair of languages over the whole article. Two versions may match
+    # the same pivot section and differ on something the pivot does not say, or
+    # say it under headings that do not correspond. Facts are already extracted:
+    # only the judgment is paid. One request per job, so the cap loses little.
+    judged: dict[tuple[str, str], set[tuple[int, int]]] = {}
+    for la, _, lb, _, cands in jjobs + cjobs:
+        for a, bs in cands.items():
+            for b in bs:
+                judged.setdefault((la, lb), set()).add((a, b))
+                judged.setdefault((lb, la), set()).add((b, a))
+    wjobs = []
+    for i, la in enumerate(langs):
+        for lb in langs[i + 1:]:
+            cands = whole_candidates(vecs[la], vecs[lb], judged.get((la, lb), set()))
+            ids = list(cands)
+            for n in range(0, len(ids), WHOLE_BATCH):
+                part = {a: cands[a] for a in ids[n:n + WHOLE_BATCH]}
+                wjobs.append((n, la, [by_id[la][a] for a in part], lb, facts[lb], part))
+    wjobs = [j[1:] for j in sorted(wjobs, key=lambda j: j[0])]      # every pair of languages gets its turn before the cap
+    if cap is not None:
+        judge.max_usd = cap * FINAL_SHARE
+    parallel(lambda j: ask(jp, judge, *j), wjobs, workers)
+    whole_n = whole_c = unjudged = 0
+    for la, fa, lb, fb, cands in wjobs:
+        js = ask(jp, judge, la, fa, lb, fb, cands)
+        if js is None:
+            unjudged += 1
+            continue
+        for j in js:
+            if j["relation"] == "none":
+                continue
+            relations.append(dict(a_lang=la, b_lang=lb, a_section=by_id[la][j["a_id"]]["section"],
+                                  b_section=by_id[lb][j["b_id"]]["section"], cross=True, **j))
+            whole_n += 1
+            whole_c += j["relation"] == "contradiction"
+    if cap is not None:
+        judge.max_usd = cap
+    if log:
+        log(f"  whole article, all pairs of languages: {len(wjobs)} requests ({unjudged} not made), {whole_n} relations, {whole_c} contrasts")
+
     if not relations and ask.last is not None:      # nothing at all: a failure, not an analysis
         raise ask.last
 
@@ -298,6 +354,7 @@ def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=Non
                     for lb in langs[1:]},
         "extra": extra_stats,
         "coverage": coverage,
+        "whole": {"requests": len(wjobs), "skipped": unjudged, "relations": whole_n},
         **({"incomplete": {"pairs": skipped, "why": str(ask.last)[:200]}} if ask.last is not None and skipped else {}),
         "relations": relations,
         "contrasts": [r for r in relations if r["relation"] == "contradiction"],

@@ -116,3 +116,12 @@ def test_run_keeps_languages_and_previous_version(tmp_path, monkeypatch, capsys)
     assert cli.cmd_run(run_args(tmp_path, langs="nl", no_model=True)) == 0
     assert seen == ["nl,en,it,de"] and "nl" in publish.analysed_langs(data / "Q1")
     assert (data / "Q1" / "history.de.json").exists() and (data / "_previous" / "Q1" / "structure.json").exists()
+
+
+def test_a_different_value_is_never_dropped_as_a_repetition():
+    from caleidowiki.report import _adds_nothing
+    assert _adds_nothing("to 9 November 1917", "9 November 1917")
+    assert not _adds_nothing("19 November 1917", "9 November 1917")
+    assert not _adds_nothing("18000", "8000")
+    assert not _adds_nothing("5 to 8 million", "5")
+    assert not _adds_nothing("not Venetian", "Venetian")

@@ -90,6 +90,18 @@ def test_budget_reached_keeps_what_was_compared():
     assert down.n <= body.MAX_ERRORS
 
 
+def test_versions_matched_with_the_same_pivot_section_are_compared_with_each_other():
+    """The pivot says nothing of the handover: Italian and German must still meet."""
+    pad = " ".join(f"Filler sentence number {i} about nothing in particular here." for i in range(3))
+    mk = lambda l, s: Page(l, "Subject", 1, 1, "2026-01-01T00:00:00Z", f"Lead sentence here.\n== History ==\n{pad} {s}\n")     # noqa: E731
+    pages = {"en": mk("en", ""), "it": mk("it", "The castle passed to the province in 1974."), "de": mk("de", "The castle passed to the province in 1973.")}
+    r = body.run(pages, "en", Model(), Embedder(), lambda l, t: {}, workers=1, judge_mode="pairwise")
+    fact = {l: {f["id"]: f["fact"] for f in d["facts"]} for l, d in r["languages"].items()}
+    assert any("1974" in fact[x["a_lang"]][x["a_id"]] and "1973" in fact[x["b_lang"]][x["b_id"]] for x in r["contrasts"])
+    seen = [(x["a_lang"], x["a_id"], x["b_lang"], x["b_id"]) for x in r["relations"]]
+    assert len(seen) == len(set(seen)) and r["whole"]["requests"] > 0
+
+
 def test_second_check_marks_doubts_and_loses_nothing():
     rel = [{"a_lang": "en", "a_id": 1, "b_lang": "it", "b_id": 1, "relation": "contradiction", "field": "date", "a_value": "1", "b_value": "2"}]
     facts = {l: {1: {"fact": "f", "quote": "q"}} for l in ("en", "it")}

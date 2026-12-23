@@ -262,6 +262,23 @@ A restart empties the queue: analyses queued or running at that moment are lost 
 
 To deploy a tagged release instead of the branch, pass the tag to `--ref`. Commit hashes are not accepted by `--ref`.
 
+### Updating the code without a new image
+
+An update image may not fit the registry quota (1 GiB) while the image in service is still stored: the build then ends with "failed to export". When the dependencies have not changed, the new code can be placed beside the image instead. From a checkout on your computer:
+
+```
+git archive --format=tar main caleidowiki LICENSE | ssh login.toolforge.org "sudo -niu tools.<tool> bash -c 'mkdir -p ~/app && tar -x -C ~/app'"
+```
+
+On the tool account, once (the space before `--chdir` is needed, otherwise the command reads it as an option of its own):
+
+```
+toolforge envvars create GUNICORN_CMD_ARGS " --chdir /data/project/<tool>/app"
+toolforge webservice restart
+```
+
+The web process and the analyses it starts then use the code in `app`; the image still provides Python and the libraries. After a later successful build, delete the variable, or the old code in `app` keeps being used. During a restart the old and the new container overlap for a few minutes and fill the memory quota: one-off jobs do not start until the old one has gone.
+
 ## Logs and health check
 
 Follow the web service logs (gunicorn messages and errors; no access log is written):
@@ -414,7 +431,7 @@ The Terms of use also restrict third-party resources that collect or transmit pe
 - The exact Python versions available to the buildpack; `3.12` is listed as supported in the Heroku Python support page, and the format `3.12` (major version only) in `.python-version` is assumed.
 - Whether extra `Procfile` entries such as `fetch-model` are accepted as job commands: shown in the Build Service image documentation, while the Python buildpack tutorial says only `web` is supported.
 - Whether the `caleidowiki` console script is on the `PATH` of jobs run from the image.
-- Size limit of build images and the default build quota (`toolforge build quota` shows it).
+- Whether `toolforge build clean` would also remove the image in service. The default registry quota is 1 GiB (`toolforge build quota`); this image takes about 660 MiB of it.
 - NFS storage quota of a tool.
 - Whether `PORT` is set in Build Service web containers; the `Procfile` binds to port 8000, which the documentation names as the expected port.
 - Whether `cpu` and `mem` in `service.template` apply to the `buildservice` type exactly as on the command line (both keys are listed as valid).

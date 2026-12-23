@@ -175,6 +175,12 @@ def _version(res: dict | None) -> str:
             f"{', verified' if p.get('verified') else ''})")
 
 
+def _adds_nothing(longer: str, shorter: str) -> bool:
+    """"to 9 November" repeats "9 November"; "19 November" and "9 to 12 November" do not."""
+    return (re.search(rf"(?<!\w){re.escape(shorter)}(?!\w)", longer) is not None
+            and re.findall(r"\d+", longer) == re.findall(r"\d+", shorter) != [])
+
+
 def _topics(topics: list[dict], revids: dict[str, int], source: str, ui: str, report_card=None) -> str:
     out = []
     for tp in topics:
@@ -186,7 +192,7 @@ def _topics(topics: list[dict], revids: dict[str, int], source: str, ui: str, re
             kept: list[str] = []
             for v in sorted(lv["values"], key=lambda v: len(str(v["value"]))):
                 val = str(v["value"])
-                if len(kept) < MAX_VALUES and not any(k in val for k in kept):      # "to 9 November" adds nothing to "9 November"
+                if len(kept) < MAX_VALUES and not any(_adds_nothing(val, k) for k in kept):
                     kept.append(val)
                     by_quote.setdefault(v["quote"], []).append(val)
             for text, vs in by_quote.items():
@@ -404,6 +410,9 @@ def build_page(qid: str, d: Path, lang: str = "en") -> tuple[str, dict]:
         inco = body.get("incomplete")
         if inco:
             bl.append(f"<div class=\"note\">{t('s5.incomplete', ui, n=inco['pairs'])}</div>")
+        whole = body.get("whole") or {}
+        if whole.get("skipped"):
+            bl.append(f"<div class=\"note\">{t('s5.whole_incomplete', ui, n=whole['skipped'], tot=whole['requests'])}</div>")
         if not stats["body_pairs"]:
             bl.append(f"<div class=\"note\">{t('s5.none', ui)}</div>")
         bp = body["pivot"]
@@ -490,7 +499,7 @@ def build_page(qid: str, d: Path, lang: str = "en") -> tuple[str, dict]:
     if body:
         bm = {"pairwise": t("mode.pairwise", ui), "best": t("mode.best_body", ui)}
         jm = body["params"].get("judge_mode", "best")
-        lim.append(t("lim.body_all" if "extra" in body else "lim.body", ui, pivot=lname(body["pivot"], ui), mode=bm.get(jm, jm)))
+        lim.append(t("lim.body_whole" if "whole" in body else "lim.body_all" if "extra" in body else "lim.body", ui, pivot=lname(body["pivot"], ui), mode=bm.get(jm, jm)))
     else:
         lim.append(t("lim.no_body", ui))
     if not hist:
