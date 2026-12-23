@@ -205,6 +205,14 @@ The Section Alignment dataset (`CALEIDOWIKI_ALIGNMENT_DB`) is not installed on T
 
 Names of environment variables are visible to other Toolforge users; values are visible only to the tool's code and maintainers. Do not store the API key in the tool's home directory: files there are readable by other Toolforge users unless their permissions are changed.
 
+### Processor threads
+
+The similarity model opens one thread per core of the node (8), while the container is given 2: the threads wait for one another. Set the number explicitly; on 23 December 2026, 300 sentences took 18 seconds with it and more than two and a half minutes without. Peak memory was 1 GB.
+
+```bash
+toolforge envvars create OMP_NUM_THREADS 2
+```
+
 ## Spending caps
 
 Three caps apply to the analyses started from the web page:
