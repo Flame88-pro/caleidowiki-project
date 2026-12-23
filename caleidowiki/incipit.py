@@ -144,7 +144,8 @@ def contrast_topics(langs: list[str], facts: dict[str, list[dict]], relations: l
     pair of languages: here it is grouped by topic. Facts joined by same /
     more_specific / contradiction form a topic; for every topic with at least
     one contrast, the value each language gives is listed with its sentence.
-    Contrasts the second check doubts form topics of their own ("doubts")."""
+    Contrasts the second check doubts form topics of their own ("doubts"), one
+    for each pair of topics they would join."""
     uf = _UF()
     for r in relations:
         if r["relation"] in MERGE | {"contradiction"} and not r.get("doubt"):
@@ -152,20 +153,22 @@ def contrast_topics(langs: list[str], facts: dict[str, list[dict]], relations: l
     by_topic: dict[tuple, list[dict]] = {}      # (root, doubtful) -> contradictions
     for r in relations:
         if r["relation"] == "contradiction":
-            by_topic.setdefault((uf.find((r["a_lang"], r["a_id"])), bool(r.get("doubt"))), []).append(r)
+            ends = frozenset(uf.find((r[f"{s}_lang"], r[f"{s}_id"])) for s in "ab")     # one only, unless doubtful
+            by_topic.setdefault((ends, bool(r.get("doubt"))), []).append(r)
     out = []
-    for (root, doubtful), rs in by_topic.items():
+    for (ends, doubtful), rs in by_topic.items():
         values: dict[str, dict[str, str]] = {}   # lang -> value -> quote
         for r in rs:
             for lang, fid, val in ((r["a_lang"], r["a_id"], r["a_value"]), (r["b_lang"], r["b_id"], r["b_value"])):
                 q = next(f["quote"] for f in facts[lang] if f["id"] == fid)
                 values.setdefault(lang, {}).setdefault(str(val), q)
         fields = sorted({r["field"] for r in rs}, key=lambda f: -sum(1 for r in rs if r["field"] == f))
-        label = next(f["fact"] for lang in langs for f in facts[lang] if lang in values and (lang, f["id"]) in uf.p and uf.find((lang, f["id"])) == root)
+        label = next(f["fact"] for lang in langs for f in facts[lang] if lang in values and (lang, f["id"]) in uf.p and uf.find((lang, f["id"])) in ends)
         out.append({"field": fields[0], "fields": fields, "label": label, "n_pairs": len(rs),
                     **({"doubts": list(dict.fromkeys(r["doubt"] for r in rs))} if doubtful else {}),
+                    **({"rank": min(r["rank"] for r in rs if r.get("rank"))} if any(r.get("rank") for r in rs) else {}),
                     "languages": [{"lang": l, "values": [{"value": v, "quote": q} for v, q in values[l].items()]} for l in langs if l in values]})
-    return sorted(out, key=lambda t: ("doubts" in t, -t["n_pairs"]))
+    return sorted(out, key=lambda t: ("doubts" in t, t.get("rank", 999), -t["n_pairs"]))
 
 
 def report(result: dict, pivot: str, max_items: int = 40) -> str:

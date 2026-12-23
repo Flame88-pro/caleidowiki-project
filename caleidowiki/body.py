@@ -7,7 +7,8 @@ with the most similar section of one other language, so what the pivot does not
 cover is not lost ("extra" in the result). Longest sections come first: when the
 spending cap is reached, what has been compared is kept and the rest is counted
 in "incomplete". Last, the facts of every pair of languages are compared over the
-whole article ("whole"), except the pairs already judged. Each section is extracted once (facts in English with
+whole article ("whole"), except the pairs already judged: once as whole lists, looking
+only for what cannot stand together ("lists"), once by similarity. Each section is extracted once (facts in English with
 a quotation rebuilt by the code, as in layer 1), with tables rendered as rows;
 then, for each pair of sections, LaBSE candidates and the six-relation
 judgment. Sections without a counterpart remain category 3 from layer 0 and
@@ -25,7 +26,7 @@ from functools import partial
 
 from .align import align, candidate_sections, content_vectors, is_service, subtree
 from . import __version__
-from .facts import extract_facts, judge_pairs, mark_doubts, verify_contrasts
+from .facts import extract_facts, find_conflicts, is_table_row, judge_pairs, mark_doubts, rank_doubts, verify_contrasts
 from .incipit import MERGE, _candidates, contrast_topics
 from .llm import LLM, BudgetReached, LLMError, parallel
 from .sections import parse_sections, subtree_chars
@@ -38,6 +39,8 @@ EXTRACT_SHARE = 0.6  # of the spending cap: the rest is kept for the judgement
 FINAL_SHARE = 0.9    # what the whole-article comparison may reach: the rest is for the second check
 WHOLE_K, WHOLE_SIM = 2, 0.55    # nearest facts, and similarity, for that comparison
 WHOLE_BATCH = 14    # facts per request of that comparison
+LIST_CHUNK = 60     # facts of one version read against all those of the other
+VERIFY_BATCH = 8    # contrasts per request of the second check
 MAX_ERRORS = 5      # failed requests after which the model is considered unavailable
 
 
@@ -287,16 +290,59 @@ def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=Non
     if log:
         log(f"  lead versus body: {len(cjobs)} comparisons, {cross_n} relations, {cross_c} contrasts")
 
-    # 4b. Every pair of languages over the whole article. Two versions may match
-    # the same pivot section and differ on something the pivot does not say, or
-    # say it under headings that do not correspond. Facts are already extracted:
-    # only the judgment is paid. One request per job, so the cap loses little.
     judged: dict[tuple[str, str], set[tuple[int, int]]] = {}
     for la, _, lb, _, cands in jjobs + cjobs:
         for a, bs in cands.items():
             for b in bs:
                 judged.setdefault((la, lb), set()).add((a, b))
                 judged.setdefault((lb, la), set()).add((b, a))
+    if cap is not None:
+        judge.max_usd = cap * FINAL_SHARE
+
+    # 4a. The facts of two versions read as lists, for every pair of languages.
+    # Candidates chosen by similarity miss "took part in two Games" against "11th
+    # in Paris", and a judge with six labels to choose from calls many real
+    # disagreements "complementary". Table rows have a comparison of their own.
+    prose = {l: [f for f in facts[l] if not is_table_row(f["quote"])] for l in langs}
+    ljobs = []
+    for i, x in enumerate(langs):
+        for y in langs[i + 1:]:
+            la, lb = (y, x) if len(prose[x]) > len(prose[y]) else (x, y)
+            for n in range(0, len(prose[la]), LIST_CHUNK):
+                if prose[lb]:
+                    ljobs.append((n, pages[pivot].title, la, prose[la][n:n + LIST_CHUNK], lb, prose[lb]))
+    ljobs = [j[1:] for j in sorted(ljobs, key=lambda j: j[0])]
+    unread = list_n = 0
+    known = {(r["a_lang"], r["a_id"], r["b_lang"], r["b_id"]): r for r in relations}
+    for (_, la, _, lb, _), found in zip(ljobs, parallel(lambda j: ask(find_conflicts, judge, *j), ljobs, workers)):
+        if found is None:
+            unread += 1
+            continue
+        for c in found:
+            old = known.get((la, c["a_id"], lb, c["b_id"]))
+            swapped = known.get((lb, c["b_id"], la, c["a_id"]))
+            if any(r and r["relation"] == "contradiction" for r in (old, swapped)):
+                continue
+            list_n += 1
+            if old:
+                old.update(c, was=old["relation"], listed=True)
+            elif swapped:
+                swapped.update(relation="contradiction", field=c["field"], a_value=c["b_value"], b_value=c["a_value"],
+                               was=swapped["relation"], listed=True)
+            else:
+                r = dict(a_lang=la, b_lang=lb, a_section=by_id[la][c["a_id"]]["section"],
+                         b_section=by_id[lb][c["b_id"]]["section"], cross=True, listed=True, **c)
+                relations.append(r)
+                known[(la, c["a_id"], lb, c["b_id"])] = r
+                judged.setdefault((la, lb), set()).add((c["a_id"], c["b_id"]))
+                judged.setdefault((lb, la), set()).add((c["b_id"], c["a_id"]))
+    if log:
+        log(f"  lists of facts, all pairs of languages: {len(ljobs)} requests ({unread} not made), {list_n} more contrasts")
+
+    # 4b. Every pair of languages over the whole article. Two versions may match
+    # the same pivot section and differ on something the pivot does not say, or
+    # say it under headings that do not correspond. Facts are already extracted:
+    # only the judgment is paid. One request per job, so the cap loses little.
     wjobs = []
     for i, la in enumerate(langs):
         for lb in langs[i + 1:]:
@@ -306,8 +352,6 @@ def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=Non
                 part = {a: cands[a] for a in ids[n:n + WHOLE_BATCH]}
                 wjobs.append((n, la, [by_id[la][a] for a in part], lb, facts[lb], part))
     wjobs = [j[1:] for j in sorted(wjobs, key=lambda j: j[0])]      # every pair of languages gets its turn before the cap
-    if cap is not None:
-        judge.max_usd = cap * FINAL_SHARE
     parallel(lambda j: ask(jp, judge, *j), wjobs, workers)
     whole_n = whole_c = unjudged = 0
     for la, fa, lb, fb, cands in wjobs:
@@ -331,12 +375,21 @@ def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=Non
         raise ask.last
 
     # 5. Second check of the contradictions, with the original sentences.
+    ranked = False
     if verify:
-        found = ask(verify_contrasts, judge, relations, by_id)
-        verify = found is not None
-        mark_doubts(found or [])
+        todo = [r for r in relations if r["relation"] == "contradiction"]
+        parts = parallel(lambda p: ask(verify_contrasts, judge, p, by_id),
+                         [todo[i:i + VERIFY_BATCH] for i in range(0, len(todo), VERIFY_BATCH)], workers)
+        verify = None not in parts
+        found = [x for p in parts if p for x in p]
+        mark_doubts(found)
+        # The doubts most worth a look come first, the others are listed after them.
+        first = ask(rank_doubts, judge, sorted(todo, key=lambda r: not r.get("listed")), by_id)
+        ranked = first is not None
+        for n, r in enumerate(first or [], 1):
+            r["rank"] = n
         if log:
-            log(f"  second check: {len(found or [])} contrasts to check" if verify else "  second check not completed")
+            log(f"  second check{'' if verify else ' (not completed)'}: {len(found)} contrasts to check, {len(first or [])} of them first")
     for s in [*(x for v in pair_stats.values() for x in v), *extra_stats]:
         s["contrasts"] = sum(1 for r in s.pop("_rel") if r["relation"] == "contradiction" and not r.get("doubt"))
     if log:
@@ -363,6 +416,7 @@ def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=Non
         "extra": extra_stats,
         "coverage": coverage,
         "whole": {"requests": len(wjobs), "skipped": unjudged, "relations": whole_n},
+        "lists": {"requests": len(ljobs), "skipped": unread, "contrasts": list_n, "ranked": ranked},
         **({"incomplete": {"pairs": skipped, "why": str(ask.last)[:200]}} if ask.last is not None and skipped else {}),
         "relations": relations,
         "contrasts": [r for r in relations if r["relation"] == "contradiction"],

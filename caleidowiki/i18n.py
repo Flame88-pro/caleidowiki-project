@@ -214,6 +214,7 @@ MESSAGES: dict[str, dict[str, str]] = {
               "be true. The check can be wrong: they are kept here so that no real contrast is lost.",
         "it": "Un secondo controllo del modello sospetta che queste frasi non parlino della stessa cosa, o che possano "
               "essere vere entrambe. Il controllo può sbagliare: restano qui perché nessun contrasto vero vada perso."},
+    "s2.doubt_rest": {"en": "{n} more doubtful contrasts, less promising (a few may be real)", "it": "Altri {n} contrasti dubbi, meno promettenti (qualcuno può essere vero)"},
     "s2.why": {"en": "Reason for the doubt:", "it": "Motivo del dubbio:"},
     "idx.to_check": {"en": "+ {n} to check", "it": "+ {n} da verificare"},
     "tab.meta": {"en": "{cols} columns and {rows} matched rows", "it": "{cols} colonne e {rows} righe abbinate"},
@@ -360,6 +361,11 @@ MESSAGES: dict[str, dict[str, str]] = {
               "only the most similar ones of the other version are judged, so contrasts worded very differently can be missed. Judgement: {mode}.",
         "it": "Corpo: confrontate le sezioni abbinate, poi i fatti di ogni coppia di lingue su tutta la voce. Per ogni fatto si giudicano "
               "solo i più simili dell'altra versione, quindi contrasti espressi in modo molto diverso possono sfuggire. Giudizio: {mode}."},
+    "lim.body_lists": {
+        "en": "Body: the matched sections were compared, then the facts of every pair of languages over the whole article: once as whole "
+              "lists, looking only for contrasts (rows of tables excluded), once fact by fact with the most similar ones. Contrasts can still be missed. Judgement: {mode}.",
+        "it": "Corpo: confrontate le sezioni abbinate, poi i fatti di ogni coppia di lingue su tutta la voce: una volta come elenchi interi, "
+              "cercando solo i contrasti (escluse le righe delle tabelle), una volta fatto per fatto con i più simili. Qualche contrasto può ancora sfuggire. Giudizio: {mode}."},
     "lim.body_all": {
         "en": "Body: the sections matched between {pivot} and each other language were compared; a section with no "
               "match in {pivot} was compared with the most similar section of one other language, not of all. Judgement: {mode}.",
@@ -392,14 +398,14 @@ MESSAGES: dict[str, dict[str, str]] = {
         "it": "Per studiosi ed editor. Lo strumento non modifica Wikipedia e non scrive testo da incollare. "
               "Ogni affermazione porta la frase originale e il link alla revisione; il giudizio resta a chi legge."},
     "precision": {
-        "en": "<b>Expect false alarms, and missed contrasts.</b> In the last check (23 December 2026, five articles) 34 of 60 contrast cards "
-              "were real, 15 doubtful and 11 false; of 28 contrasts noted beforehand in three of the articles, the tool found 12. "
-              "Analyses dated before 23 December were made with an earlier version: 15 real, 4 doubtful and 10 false out of 29, and "
-              "it missed more. The checks were made by an AI model, not by a person. Read the two sentences before relying on a card.",
-        "it": "<b>Ci sono falsi allarmi, e contrasti che sfuggono.</b> Nell'ultimo controllo (23 dicembre 2026, cinque voci) 34 schede di contrasto "
-              "su 60 erano vere, 15 dubbie e 11 false; di 28 contrasti annotati prima in tre delle voci, lo strumento ne ha trovati 12. "
-              "Le analisi con data anteriore al 23 dicembre sono di una versione precedente: 15 vere, 4 dubbie e 10 false su 29, e "
-              "ne perdeva di più. I controlli sono stati fatti da un modello di IA, non da una persona. Leggi le due frasi prima di fidarti di una scheda."},
+        "en": "<b>Expect false alarms, and missed contrasts.</b> In the last check (23 December 2026, one article never used before) 15 of 16 contrast "
+              "cards were real, and the tool found 18 of 24 contrasts noted beforehand, 4 of them only among the doubtful ones. Analyses made "
+              "with earlier versions miss more, and about a fifth to a third of their cards were false. The checks were made by an "
+              "AI model, not by a person. Read the two sentences before relying on a card.",
+        "it": "<b>Ci sono falsi allarmi, e contrasti che sfuggono.</b> Nell'ultimo controllo (23 dicembre 2026, una voce mai usata prima) 15 schede di "
+              "contrasto su 16 erano vere, e lo strumento ha trovato 18 di 24 contrasti annotati prima, 4 dei quali solo tra i dubbi. Le analisi "
+              "fatte con versioni precedenti ne perdono di più, e tra un quinto e un terzo delle loro schede era falso. I controlli sono stati "
+              "fatti da un modello di IA, non da una persona. Leggi le due frasi prima di fidarti di una scheda."},
     "idx.no_body": {"en": "body not compared", "it": "corpo non confrontato"},
     "issue.report": {"en": "Report an error in this card", "it": "Segnala un errore in questa scheda"},
     "issue.report_missing": {"en": "Report a contrast that is missing, or another error on this page",

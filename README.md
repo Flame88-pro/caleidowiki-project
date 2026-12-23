@@ -81,20 +81,32 @@ Results so far are limited and should be read with their caveats. The numbers be
 
 Another 89 contrasts were set apart as "to check": most are false alarms, above all rows of sports results of different years, but at least four are real, which is why they are shown. Reading and judging were done by an AI model (Claude Opus 5.6), not by a person. Sections without a counterpart in the other versions have been read since then; the figures precede that change. On Florin, whose versions share almost no headings, the share of text compared went from 0-4% to 100% in three of the four versions, and the cards shown as contrasts from one to four.
 
+**A third check, after a change aimed at missed contrasts (23 December 2026).** Tracing the missed contrasts showed that most facts had been extracted; the contrast was lost because the two facts were never paired, or because the judge called them "complementary". The facts of every pair of languages are now also read as whole lists (`docs/DESIGN.md`, "Body"). On the three articles annotated for the second check, used to develop the change, 25 of the 28 contrasts are now found (12 before). The test is an article never used before, Catherine Cornaro, with 28 differences noted by reading the five versions before the analysis; 24 were expected to be found, 4 had an evident explanation.
+
+| Catherine Cornaro, five languages | Previous version | Now |
+|---|---|---|
+| Expected contrasts found, of 24 | 13 | 18 |
+| of which only among the doubtful ones | 1 | 4 |
+| Cards shown as contrasts | 14 | 16 |
+| of which real | 12 | 15 |
+| Doubtful contrasts, set apart | 12 | 32 (14 shown first) |
+
+It is one article, judged by an AI model (Claude Opus 5.6) that also wrote the change. The price is a longer list of doubtful contrasts and a higher cost (about 0.02-0.03 USD more for articles of this size). Missed: the cause of a death, the killers and the aim of a conspiracy, the parties behind a marriage plan, a date relative to a birthday, a residence that another version denies.
+
 **Examples of false alarms:**
 
 - Julian (emperor): "proclaimed by the soldiers in 360" against "emperor from 361" was flagged as a contradiction; they are two different events.
 - Antonio Stradivari: the English article says he may have learnt his craft from Francesco Rugeri, the Italian one that he was apprenticed as a child to Francesco Pescaroli; the two statements concern different people and roles and were wrongly paired.
 - Approximate values ("more than six weeks" against "six weeks") and initial against later estimates are still sometimes flagged.
 
-**Not measured:** recall on real errors (only inserted alterations were measured); precision of the flags on contested articles (a review sheet exists but is not yet filled); the body layer beyond the two checks above: it has no reference annotations made by a person; languages outside the nine above; the quality of the "made vaguer" label in the history layer.
+**Not measured:** recall on real errors (only inserted alterations were measured); precision of the flags on contested articles (a review sheet exists but is not yet filled); the body layer beyond the three checks above: it has no reference annotations made by a person; languages outside the nine above; the quality of the "made vaguer" label in the history layer.
 
 ## Limits
 
 - A fact marked absent in the lead layer means "not in the lead of the other version", not "the other version does not mention it".
 - Many versions are translations of one another; agreement between them is not independent confirmation.
 - An error copied into every language cannot be seen by comparing languages.
-- The body layer compares aligned sections, then the facts of every pair of languages over the whole article. For each fact only the most similar ones of the other version are judged: contrasts worded very differently can be missed.
+- The body layer compares aligned sections, then the facts of every pair of languages over the whole article. They are read once as whole lists, looking only for contrasts, and once fact by fact with the most similar ones. About a quarter of the contrasts noted by a careful reading was still missed in the last check.
 - The second check of contradictions is made by the same model. It never removes a contrast: the doubtful ones are listed apart, with the reason.
 - Quotations are taken by the program from the wikitext of the cited revision; some templates (conversions, symbols, pronunciations) are simplified or left out, so a few words may differ from the page.
 - Differences of perspective in wording and connotation are only partly covered, and the extraction step can neutralise loaded wording.

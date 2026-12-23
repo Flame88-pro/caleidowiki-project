@@ -7,7 +7,7 @@ import numpy as np
 import pytest
 
 from caleidowiki import body
-from caleidowiki.facts import mark_doubts, verify_contrasts
+from caleidowiki.facts import is_table_row, mark_doubts, verify_contrasts
 from caleidowiki.history import mask_ips
 from caleidowiki.incipit import contrast_topics
 from caleidowiki.llm import BudgetReached, LLMError
@@ -36,6 +36,7 @@ class Model:
 
     def __init__(self, fail_after=None, error=BudgetReached):
         self.n, self.fail_after, self.error, self.seen = 0, fail_after, error, {}
+        self.conflicts = lambda user: []
 
     def complete_json(self, system, user, max_tokens=0):
         if user in self.seen:
@@ -47,6 +48,10 @@ class Model:
             out = {"facts": [{"sent": [int(n)], "fact": s, "type": "date"} for n, s in re.findall(r"^\[(\d+)\] (.+)$", user, re.M)]}
         elif "double-check" in system:
             out = {"checks": [{"n": 1, "a_about": "x", "b_about": "y", "same_thing": False, "both_can_be_true": True}]}
+        elif "look for disagreements" in system:
+            out = {"conflicts": self.conflicts(user)}
+        elif "possible disagreements" in system:
+            out = {"first": [1]}
         else:
             out, a = {"judgments": []}, None
             for kind, i in re.findall(r"^\s*([AB])(\d+):", user, re.M):
@@ -109,6 +114,32 @@ def test_sections_without_a_counterpart_are_read_too():
     assert any(x["a_section"] and x["b_section"] for x in r["relations"])
 
 
+def test_a_contrast_in_other_words_is_found_by_reading_the_lists():
+    """Nothing in common between the two sentences: similarity never pairs them."""
+    mk = lambda l, s: Page(l, "Subject", 1, 1, "2026-01-01T00:00:00Z", f"Lead sentence here.\n== {l} ==\n{s}\n")     # noqa: E731
+    pages = {"en": mk("en", "She entered two Games altogether, those held during 2012 and during 2020, and never again afterwards."),
+             "it": mk("it", "Undicesimo posto conquistato a Parigi nella finale olimpica del salto, dopo una notte passata in ospedale.")}
+    m = Model()
+
+    def conflicts(user):
+        a, b = user.split("Claims of version B")
+        i = [int(re.search(r"([AB])(\d+): [^\n]*(?:two Games|Undicesimo)", x).group(2)) for x in (a, b)]
+        return [{"a_id": f"A{i[0]}", "b_id": i[1], "field": "number", "a_value": "two", "b_value": "a third, Paris"},
+                {"a_id": 999, "b_id": 1, "field": "number", "a_value": "1", "b_value": "2"}, {"a_id": i[0], "b_id": i[1], "field": "mood"}, "?"]
+    m.conflicts = conflicts
+    r = body.run(pages, "en", m, Embedder(), lambda l, t: {}, workers=1, judge_mode="pairwise", threshold=2, verify=True)
+    found = [x for x in r["contrasts"] if x.get("listed")]
+    assert len(found) == 1 and found[0]["doubt"] and found[0]["rank"] == 1 and r["lists"]["contrasts"] == 1
+    assert [t["rank"] for t in r["contrast_topics"] if "rank" in t] == [1]
+    keys = [frozenset(((x["a_lang"], x["a_id"]), (x["b_lang"], x["b_id"]))) for x in r["relations"]]
+    assert len(keys) == len(set(keys))
+
+
+def test_table_rows_are_told_from_prose():
+    assert is_table_row("Year: 2020; Place: Rome; Mark: 3.") and is_table_row("2012; London; 21st; 2.21 m.")
+    assert not is_table_row("The castle was enlarged in the late 14th century; the loggia, which faces the town, came later; it is still there today.")
+
+
 def test_second_check_marks_doubts_and_loses_nothing():
     rel = [{"a_lang": "en", "a_id": 1, "b_lang": "it", "b_id": 1, "relation": "contradiction", "field": "date", "a_value": "1", "b_value": "2"}]
     facts = {l: {1: {"fact": "f", "quote": "q"}} for l in ("en", "it")}
@@ -151,5 +182,18 @@ def test_report_links_and_revision_of_the_lead(tmp_path):
                                                        "relations": [], "clusters": [], "params": {}, "hedged": []}))
     html, stats = build_page("Q1", tmp_path)
     assert "oldid=111" in html and "2026-12-05" in html and "997" in html
-    assert html.count("issues/new?") == 3 and "different things: a / b" in html and stats["to_check"] == 1 and "10 false" in html and stats["body_pairs"] is None
+    assert html.count("issues/new?") == 3 and "different things: a / b" in html and stats["to_check"] == 1 and "Expect false alarms" in html and stats["body_pairs"] is None
     assert "%3Cscript" in issue_link("en", "Q1", "<script>", {"it": 1}, "v", "date", ["it: 1"])
+
+
+def test_less_promising_doubts_are_folded_only_after_a_ranking(tmp_path):
+    q = lambda n: [{"lang": "it", "values": [{"value": f"{n}1", "quote": "Una."}]}, {"lang": "en", "values": [{"value": f"{n}2", "quote": "One."}]}]     # noqa: E731
+    topics = [{"field": "date", "label": f"fact {n}", "languages": q(n), "doubts": ["why"], **({"rank": 1} if n == 1 else {})} for n in (1, 2)]
+    b = {"pivot": "en", "languages": {l: {"revid": 1, "title": "X", "sections": [], "facts": []} for l in ("en", "it")}, "aligned": {}, "relations": [],
+         "contrasts": [], "contrast_topics": topics, "coverage": {}, "params": {}, "lists": {"requests": 1, "skipped": 0, "contrasts": 2, "ranked": True}}
+    (tmp_path / "body.json").write_text(json.dumps(b))
+    folded, stats = build_page("Q1", tmp_path)
+    assert stats["to_check"] == 2 and folded.index("fact 1") < folded.index("1 more doubtful") < folded.index("fact 2")
+    b["lists"]["ranked"] = False
+    (tmp_path / "body.json").write_text(json.dumps(b))
+    assert "more doubtful" not in build_page("Q1", tmp_path)[0]

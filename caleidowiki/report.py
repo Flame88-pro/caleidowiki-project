@@ -300,7 +300,12 @@ def build_page(qid: str, d: Path, lang: str = "en") -> tuple[str, dict]:
     if body and body.get("contrast_topics"):
         C.append(_topics(firm(body), brev, t("src.body_full", ui), ui, reporter(body, brev)))
         stats["contrasts"] += len(firm(body))
-        D.append(_topics(doubtful(body), brev, t("src.body_full", ui), ui, reporter(body, brev)))
+        doubts = doubtful(body)
+        rest = [x for x in doubts if "rank" not in x] if (body.get("lists") or {}).get("ranked") else []     # with no order, nothing is folded away
+        D.append(_topics([x for x in doubts if x not in rest], brev, t("src.body_full", ui), ui, reporter(body, brev)))
+        if rest:
+            D.append(f"<details><summary>{t('s2.doubt_rest', ui, n=len(rest))}</summary>"
+                     f"{_topics(rest, brev, t('src.body_full', ui), ui, reporter(body, brev))}</details>")
         stats["to_check"] += len(doubtful(body))
     T: list[str] = []
     for c in (tabs or {}).get("comparisons", []):
@@ -410,9 +415,10 @@ def build_page(qid: str, d: Path, lang: str = "en") -> tuple[str, dict]:
         inco = body.get("incomplete")
         if inco:
             bl.append(f"<div class=\"note\">{t('s5.incomplete', ui, n=inco['pairs'])}</div>")
-        whole = body.get("whole") or {}
-        if whole.get("skipped"):
-            bl.append(f"<div class=\"note\">{t('s5.whole_incomplete', ui, n=whole['skipped'], tot=whole['requests'])}</div>")
+        whole, lists = body.get("whole") or {}, body.get("lists") or {}
+        left = whole.get("skipped", 0) + lists.get("skipped", 0)
+        if left:
+            bl.append(f"<div class=\"note\">{t('s5.whole_incomplete', ui, n=left, tot=whole.get('requests', 0) + lists.get('requests', 0))}</div>")
         if not stats["body_pairs"]:
             bl.append(f"<div class=\"note\">{t('s5.none', ui)}</div>")
         bp = body["pivot"]
@@ -499,7 +505,7 @@ def build_page(qid: str, d: Path, lang: str = "en") -> tuple[str, dict]:
     if body:
         bm = {"pairwise": t("mode.pairwise", ui), "best": t("mode.best_body", ui)}
         jm = body["params"].get("judge_mode", "best")
-        lim.append(t("lim.body_whole" if "whole" in body else "lim.body_all" if "extra" in body else "lim.body", ui, pivot=lname(body["pivot"], ui), mode=bm.get(jm, jm)))
+        lim.append(t("lim.body_lists" if "lists" in body else "lim.body_whole" if "whole" in body else "lim.body_all" if "extra" in body else "lim.body", ui, pivot=lname(body["pivot"], ui), mode=bm.get(jm, jm)))
     else:
         lim.append(t("lim.no_body", ui))
     if not hist:

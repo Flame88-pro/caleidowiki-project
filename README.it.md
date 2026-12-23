@@ -81,20 +81,32 @@ I risultati finora sono limitati e vanno letti con le loro avvertenze. I numeri 
 
 Altri 89 contrasti sono stati messi a parte come "da verificare": in gran parte sono falsi allarmi, soprattutto righe di risultati sportivi di anni diversi, ma almeno quattro sono veri, ed è il motivo per cui si mostrano. Lettura e giudizio sono di un modello di IA (Claude Opus 5.6), non di una persona. Da allora si leggono anche le sezioni senza corrispondenza nelle altre versioni; i numeri precedono questa modifica. Su Fiorino, le cui versioni non hanno quasi titoli in comune, la parte di testo confrontata è passata da 0-4% a 100% in tre delle quattro versioni, e le schede mostrate come contrasti da una a quattro.
 
+**Un terzo controllo, dopo una modifica rivolta ai contrasti mancati (23 dicembre 2026).** Seguendo i contrasti mancati si è visto che quasi tutti i fatti erano stati estratti; il contrasto si perdeva perché i due fatti non erano mai messi a confronto, o perché il giudice li chiamava "complementari". Ora i fatti di ogni coppia di lingue si leggono anche come elenchi interi (`docs/DESIGN.it.md`, "Corpo"). Sulle tre voci annotate per il secondo controllo, usate per sviluppare la modifica, si trovano ora 25 contrasti su 28 (prima 12). La prova è una voce mai usata, Caterina Corner, con 28 differenze annotate leggendo le cinque versioni prima dell'analisi; 24 erano da trovare, 4 avevano una spiegazione evidente.
+
+| Caterina Corner, cinque lingue | Versione precedente | Ora |
+|---|---|---|
+| Contrasti attesi trovati, su 24 | 13 | 18 |
+| di cui solo tra i dubbi | 1 | 4 |
+| Schede mostrate come contrasti | 14 | 16 |
+| di cui vere | 12 | 15 |
+| Contrasti dubbi, messi a parte | 12 | 32 (14 mostrati per primi) |
+
+È una sola voce, giudicata da un modello di IA (Claude Opus 5.6) che ha anche scritto la modifica. Il prezzo è un elenco di dubbi più lungo e un costo maggiore (circa 0,02-0,03 USD in più per voci di questa lunghezza). Mancati: la causa di una morte, gli uccisori e lo scopo di una congiura, chi stava dietro un progetto di nozze, una data rispetto a un compleanno, una residenza che un'altra versione nega.
+
 **Esempi di falsi allarmi:**
 
 - Flavio Claudio Giuliano: "proclamato dai soldati nel 360" contro "imperatore dal 361" è stato segnalato come contraddizione; sono due eventi diversi.
 - Antonio Stradivari: la voce inglese dice che potrebbe aver imparato il mestiere da Francesco Rugeri, quella italiana che da bambino fu apprendista presso Francesco Pescaroli; le due affermazioni riguardano persone e ruoli diversi e sono state abbinate per errore.
 - Valori approssimati ("più di sei settimane" contro "sei settimane") e stime iniziali contro stime successive sono ancora segnalati, a volte.
 
-**Non misurato:** il richiamo sugli errori reali (sono state misurate solo le alterazioni inserite); la precisione delle segnalazioni sulle voci contese (esiste un foglio di revisione, non ancora compilato); lo strato del corpo oltre ai due controlli qui sopra: non ha annotazioni di riferimento fatte da una persona; le lingue diverse dalle nove sopra; la qualità dell'etichetta "resa più vaga" nello strato della cronologia.
+**Non misurato:** il richiamo sugli errori reali (sono state misurate solo le alterazioni inserite); la precisione delle segnalazioni sulle voci contese (esiste un foglio di revisione, non ancora compilato); lo strato del corpo oltre ai tre controlli qui sopra: non ha annotazioni di riferimento fatte da una persona; le lingue diverse dalle nove sopra; la qualità dell'etichetta "resa più vaga" nello strato della cronologia.
 
 ## Limiti
 
 - Un fatto indicato come assente nello strato dell'incipit vuol dire "non nell'incipit dell'altra versione", non "l'altra versione non ne parla".
 - Molte versioni sono traduzioni l'una dell'altra; il loro accordo non è una conferma indipendente.
 - Un errore copiato in tutte le lingue non si vede confrontando le lingue.
-- Lo strato del corpo confronta le sezioni allineate, poi i fatti di ogni coppia di lingue su tutta la voce. Per ogni fatto si giudicano solo i più simili dell'altra versione: contrasti espressi in modo molto diverso possono sfuggire.
+- Lo strato del corpo confronta le sezioni allineate, poi i fatti di ogni coppia di lingue su tutta la voce. Si leggono una volta come elenchi interi, cercando solo i contrasti, e una volta fatto per fatto con i più simili. Nell'ultimo controllo è sfuggito ancora circa un quarto dei contrasti annotati con una lettura attenta.
 - Il secondo controllo delle contraddizioni è fatto dallo stesso modello. Non toglie mai un contrasto: quelli dubbi sono elencati a parte, con il motivo.
 - Le citazioni sono prese dal programma nel wikitesto della revisione citata; alcuni template (conversioni, simboli, pronunce) sono semplificati o tolti, quindi qualche parola può differire dalla pagina.
 - Le differenze di prospettiva nel lessico e nella connotazione sono coperte solo in parte, e il passo di estrazione può neutralizzare le parole cariche.
