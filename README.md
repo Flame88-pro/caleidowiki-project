@@ -72,13 +72,22 @@ Results so far are limited and should be read with their caveats. The numbers be
 
 **A first check of published contrasts (22 December 2026).** All 29 contrast cards of three articles outside the development set (Battle of Caporetto, Sequin, Rossella Fiamingo) were compared with the cited revisions: 15 were real contrasts, 4 doubtful, 10 false. The check was made by an AI model (Claude Opus 5.6), not by a person, on the version of the tool that preceded the second check of contradictions. Most false ones paired two sentences about different events or quantities.
 
+**A second check, on version 0.1 (23 December 2026).** Five articles never analysed before (Battle of Agnadello, Buonconsiglio Castle, Gianmarco Tamberi, Florin, Caterina Sforza), in Italian, English, French, German and Spanish. For three of them the contrasts were noted by reading the versions before opening the report. The first two articles showed that versions other than the pivot were not being compared with each other, and the program was changed: they are therefore development articles, and only the other three are a test.
+
+| | Cards shown as contrasts | Real | Doubtful | False | Contrasts noted beforehand | Found |
+|---|---|---|---|---|---|---|
+| Agnadello, Buonconsiglio (development) | 13 | 9 | 3 | 1 | 21 | 10 |
+| Tamberi, Florin, Caterina Sforza (test) | 47 | 25 | 12 | 10 | 7 (Tamberi only) | 2 |
+
+Another 89 contrasts were set apart as "to check": most are false alarms, above all rows of sports results of different years, but at least four are real, which is why they are shown. Reading and judging were done by an AI model (Claude Opus 5.6), not by a person. Sections without a counterpart in the other versions have been read since then; the figures precede that change. On Florin, whose versions share almost no headings, the share of text compared went from 0-4% to 100% in three of the four versions, and the cards shown as contrasts from one to four.
+
 **Examples of false alarms:**
 
 - Julian (emperor): "proclaimed by the soldiers in 360" against "emperor from 361" was flagged as a contradiction; they are two different events.
 - Antonio Stradivari: the English article says he may have learnt his craft from Francesco Rugeri, the Italian one that he was apprenticed as a child to Francesco Pescaroli; the two statements concern different people and roles and were wrongly paired.
 - Approximate values ("more than six weeks" against "six weeks") and initial against later estimates are still sometimes flagged.
 
-**Not measured:** recall on real errors (only inserted alterations were measured); precision of the flags on contested articles (a review sheet exists but is not yet filled); the body layer, which has no reference annotations; languages outside the nine above; the quality of the "made vaguer" label in the history layer.
+**Not measured:** recall on real errors (only inserted alterations were measured); precision of the flags on contested articles (a review sheet exists but is not yet filled); the body layer beyond the two checks above: it has no reference annotations made by a person; languages outside the nine above; the quality of the "made vaguer" label in the history layer.
 
 ## Limits
 

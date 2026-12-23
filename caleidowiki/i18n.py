@@ -392,12 +392,14 @@ MESSAGES: dict[str, dict[str, str]] = {
         "it": "Per studiosi ed editor. Lo strumento non modifica Wikipedia e non scrive testo da incollare. "
               "Ogni affermazione porta la frase originale e il link alla revisione; il giudizio resta a chi legge."},
     "precision": {
-        "en": "<b>Expect false alarms.</b> In a first check (22 December 2026) of 29 contrast cards from three articles, "
-              "15 were real, 4 doubtful and 10 false. The check was made on the original pages by an AI model, not by a "
-              "person. Contrasts are also missed. Read the two sentences before relying on a card.",
-        "it": "<b>Ci sono falsi allarmi.</b> In un primo controllo (22 dicembre 2026) su 29 schede di contrasto di tre voci, "
-              "15 erano vere, 4 dubbie e 10 false. Il controllo è stato fatto sulle pagine originali da un modello di IA, "
-              "non da una persona. Alcuni contrasti inoltre sfuggono. Leggi le due frasi prima di fidarti di una scheda."},
+        "en": "<b>Expect false alarms, and missed contrasts.</b> In the last check (23 December 2026, five articles) 34 of 60 contrast cards "
+              "were real, 15 doubtful and 11 false; of 28 contrasts noted beforehand in three of the articles, the tool found 12. "
+              "Analyses dated before 23 December were made with an earlier version: 15 real, 4 doubtful and 10 false out of 29, and "
+              "it missed more. The checks were made by an AI model, not by a person. Read the two sentences before relying on a card.",
+        "it": "<b>Ci sono falsi allarmi, e contrasti che sfuggono.</b> Nell'ultimo controllo (23 dicembre 2026, cinque voci) 34 schede di contrasto "
+              "su 60 erano vere, 15 dubbie e 11 false; di 28 contrasti annotati prima in tre delle voci, lo strumento ne ha trovati 12. "
+              "Le analisi con data anteriore al 23 dicembre sono di una versione precedente: 15 vere, 4 dubbie e 10 false su 29, e "
+              "ne perdeva di più. I controlli sono stati fatti da un modello di IA, non da una persona. Leggi le due frasi prima di fidarti di una scheda."},
     "idx.no_body": {"en": "body not compared", "it": "corpo non confrontato"},
     "issue.report": {"en": "Report an error in this card", "it": "Segnala un errore in questa scheda"},
     "issue.report_missing": {"en": "Report a contrast that is missing, or another error on this page",

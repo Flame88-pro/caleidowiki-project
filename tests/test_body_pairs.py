@@ -102,6 +102,13 @@ def test_versions_matched_with_the_same_pivot_section_are_compared_with_each_oth
     assert len(seen) == len(set(seen)) and r["whole"]["requests"] > 0
 
 
+def test_sections_without_a_counterpart_are_read_too():
+    pages = {"en": page("en", "History"), "it": Page("it", "Subject", 1, 2, "2026-01-01T00:00:00Z", page("it", "Architecture").wikitext)}
+    r = body.run(pages, "en", Model(), Embedder(), lambda l, t: {}, workers=1, judge_mode="pairwise", threshold=2)
+    assert not r["aligned"]["it"]["pairs"] and r["coverage"] == {"en": 1.0, "it": 1.0}
+    assert any(x["a_section"] and x["b_section"] for x in r["relations"])
+
+
 def test_second_check_marks_doubts_and_loses_nothing():
     rel = [{"a_lang": "en", "a_id": 1, "b_lang": "it", "b_id": 1, "relation": "contradiction", "field": "date", "a_value": "1", "b_value": "2"}]
     facts = {l: {1: {"fact": "f", "quote": "q"}} for l in ("en", "it")}

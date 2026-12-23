@@ -235,7 +235,7 @@ def build_page(qid: str, d: Path, lang: str = "en") -> tuple[str, dict]:
 
     S: list[str] = []
     stats = {"qid": qid, "title": title, "langs": len(langs), "contrasts": 0, "to_check": 0, "perspectives": 0, "interventions": 0,
-             "body_pairs": compared_pairs(body) if body else None}
+             "body_pairs": compared_pairs(body) + (body.get("whole") or {}).get("relations", 0) if body else None}
 
     def reporter(res, rv):
         return lambda kind, lines: issue_link(ui, qid, title, rv, _version(res), kind, lines)

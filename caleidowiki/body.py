@@ -11,7 +11,7 @@ whole article ("whole"), except the pairs already judged. Each section is extrac
 a quotation rebuilt by the code, as in layer 1), with tables rendered as rows;
 then, for each pair of sections, LaBSE candidates and the six-relation
 judgment. Sections without a counterpart remain category 3 from layer 0 and
-cost nothing.
+take part in that last comparison only.
 
 The lead is stored as a section with index 0 and the title "(incipit)"; that
 title is a stored value and is kept as it is for compatibility.
@@ -168,6 +168,12 @@ def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=Non
     for n, (la, lb, p) in enumerate(units):
         rank.setdefault((la, p.a_index), n)
         rank.setdefault((lb, p.b_index), n)
+    # Sections matched with nothing are read last: their facts take part only in
+    # the whole-article comparison (4b), which needs no matching headings.
+    unmatched = sorted(((n, l, i) for l in langs for i, n in cand[l] if i not in needed[l]), key=lambda x: (-x[0], x[1], x[2]))
+    for n, (_, l, i) in enumerate(unmatched, len(units)):
+        needed[l].add(i)
+        rank[(l, i)] = n
     ask = _Tolerant()
 
     # 2. Extraction: every aligned section, once per language. First all
@@ -342,6 +348,8 @@ def run(pages: dict[str, Page], pivot: str, llm: LLM, embedder, qids_for, db=Non
     # Share of each version's text that lies in sections actually compared.
     done = {(la, s[k]) for lb in langs[1:] for s in pair_stats[lb] for la, k in ((pivot, "a_section"), (lb, "b_section"))}
     done |= {(s[k], s[i]) for s in extra_stats for k, i in (("a_lang", "a_section"), ("b_lang", "b_section"))}
+    if wjobs and not unjudged:
+        done |= {(l, i) for l in langs for i, s in sections[l].items() if s["fact_ids"]}
     coverage = {l: round(sum(n for i, n in cand[l] if (l, i) in done) / (sum(n for _, n in cand[l]) or 1), 3) for l in langs}
 
     return {

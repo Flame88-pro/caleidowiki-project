@@ -72,13 +72,22 @@ I risultati finora sono limitati e vanno letti con le loro avvertenze. I numeri 
 
 **Un primo controllo dei contrasti pubblicati (22 dicembre 2026).** Tutte le 29 schede di contrasto di tre voci fuori dal set di sviluppo (Battaglia di Caporetto, Zecchino, Rossella Fiamingo) sono state confrontate con le revisioni citate: 15 erano contrasti veri, 4 dubbi, 10 falsi. Il controllo è stato fatto da un modello di IA (Claude Opus 5.6), non da una persona, sulla versione dello strumento precedente al secondo controllo delle contraddizioni. La maggior parte dei falsi abbinava due frasi su eventi o quantità diverse.
 
+**Un secondo controllo, sulla versione 0.1 (23 dicembre 2026).** Cinque voci mai analizzate prima (Battaglia di Agnadello, Castello del Buonconsiglio, Gianmarco Tamberi, Fiorino, Caterina Sforza), in italiano, inglese, francese, tedesco e spagnolo. Per tre di esse i contrasti sono stati annotati leggendo le versioni prima di aprire il report. Le prime due hanno mostrato che le versioni diverse dal pivot non erano confrontate tra loro, e il programma è stato cambiato: sono quindi voci di sviluppo, e solo le altre tre sono una prova.
+
+| | Schede mostrate come contrasti | Vere | Dubbie | False | Contrasti annotati prima | Trovati |
+|---|---|---|---|---|---|---|
+| Agnadello, Buonconsiglio (sviluppo) | 13 | 9 | 3 | 1 | 21 | 10 |
+| Tamberi, Fiorino, Caterina Sforza (prova) | 47 | 25 | 12 | 10 | 7 (solo Tamberi) | 2 |
+
+Altri 89 contrasti sono stati messi a parte come "da verificare": in gran parte sono falsi allarmi, soprattutto righe di risultati sportivi di anni diversi, ma almeno quattro sono veri, ed è il motivo per cui si mostrano. Lettura e giudizio sono di un modello di IA (Claude Opus 5.6), non di una persona. Da allora si leggono anche le sezioni senza corrispondenza nelle altre versioni; i numeri precedono questa modifica. Su Fiorino, le cui versioni non hanno quasi titoli in comune, la parte di testo confrontata è passata da 0-4% a 100% in tre delle quattro versioni, e le schede mostrate come contrasti da una a quattro.
+
 **Esempi di falsi allarmi:**
 
 - Flavio Claudio Giuliano: "proclamato dai soldati nel 360" contro "imperatore dal 361" è stato segnalato come contraddizione; sono due eventi diversi.
 - Antonio Stradivari: la voce inglese dice che potrebbe aver imparato il mestiere da Francesco Rugeri, quella italiana che da bambino fu apprendista presso Francesco Pescaroli; le due affermazioni riguardano persone e ruoli diversi e sono state abbinate per errore.
 - Valori approssimati ("più di sei settimane" contro "sei settimane") e stime iniziali contro stime successive sono ancora segnalati, a volte.
 
-**Non misurato:** il richiamo sugli errori reali (sono state misurate solo le alterazioni inserite); la precisione delle segnalazioni sulle voci contese (esiste un foglio di revisione, non ancora compilato); lo strato del corpo, che non ha annotazioni di riferimento; le lingue diverse dalle nove sopra; la qualità dell'etichetta "resa più vaga" nello strato della cronologia.
+**Non misurato:** il richiamo sugli errori reali (sono state misurate solo le alterazioni inserite); la precisione delle segnalazioni sulle voci contese (esiste un foglio di revisione, non ancora compilato); lo strato del corpo oltre ai due controlli qui sopra: non ha annotazioni di riferimento fatte da una persona; le lingue diverse dalle nove sopra; la qualità dell'etichetta "resa più vaga" nello strato della cronologia.
 
 ## Limiti
 
