@@ -36,7 +36,7 @@ from .wiki import Page
 CHUNK = 45          # sentences per extraction request
 MIN_CHARS = 80      # shorter sections are not extracted
 EXTRACT_SHARE = 0.6  # of the spending cap: the rest is kept for the judgement
-FINAL_SHARE = 0.9    # what the whole-article comparison may reach: the rest is for the second check
+FINAL_SHARE = 0.8    # what the whole-article comparison may reach: the rest is for the second check
 WHOLE_K, WHOLE_SIM = 2, 0.55    # nearest facts, and similarity, for that comparison
 WHOLE_BATCH = 14    # facts per request of that comparison
 LIST_CHUNK = 60     # facts of one version read against all those of the other
