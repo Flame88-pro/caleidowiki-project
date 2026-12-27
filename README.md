@@ -91,7 +91,7 @@ Another 89 contrasts were set apart as "to check": most are false alarms, above 
 | of which real | 12 | 15 |
 | Doubtful contrasts, set apart | 12 | 32 (14 shown first) |
 
-It is one article, judged by an AI model (Claude Opus 5.6) that also wrote the change. The price is a longer list of doubtful contrasts and a higher cost (about 0.02-0.03 USD more for articles of this size). Missed: the cause of a death, the killers and the aim of a conspiracy, the parties behind a marriage plan, a date relative to a birthday, a residence that another version denies.
+It is one article, judged by an AI model (Claude Opus 5.6) that also wrote the change. The price is a longer list of doubtful contrasts (since then grouped by question and moved to a separate page) and a higher cost (about 0.02-0.03 USD more for articles of this size). Missed: the cause of a death, the killers and the aim of a conspiracy, the parties behind a marriage plan, a date relative to a birthday, a residence that another version denies.
 
 **Examples of false alarms:**
 
@@ -107,7 +107,7 @@ It is one article, judged by an AI model (Claude Opus 5.6) that also wrote the c
 - Many versions are translations of one another; agreement between them is not independent confirmation.
 - An error copied into every language cannot be seen by comparing languages.
 - The body layer compares aligned sections, then the facts of every pair of languages over the whole article. They are read once as whole lists, looking only for contrasts, and once fact by fact with the most similar ones. About a quarter of the contrasts noted by a careful reading was still missed in the last check.
-- The second check of contradictions is made by the same model. It never removes a contrast: the doubtful ones are listed apart, with the reason.
+- The second check of contradictions is made by the same model. It never removes a contrast: the doubtful ones are kept apart, with the reason. They are on a separate page, where a few real contrasts may be. On the report the reader chooses one language against all, or all against all (more complete, and noisier).
 - Quotations are taken by the program from the wikitext of the cited revision; some templates (conversions, symbols, pronunciations) are simplified or left out, so a few words may differ from the page.
 - Differences of perspective in wording and connotation are only partly covered, and the extraction step can neutralise loaded wording.
 - Table comparison works for tables of codes and numbers, not for free text, and does not handle merged cells.

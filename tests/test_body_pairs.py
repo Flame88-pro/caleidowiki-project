@@ -11,7 +11,8 @@ from caleidowiki.facts import is_table_row, mark_doubts, verify_contrasts
 from caleidowiki.history import mask_ips
 from caleidowiki.incipit import contrast_topics
 from caleidowiki.llm import BudgetReached, LLMError
-from caleidowiki.report import build_page, issue_link
+from caleidowiki.questions import cards, fingerprint, group, merged, tell
+from caleidowiki.report import build_page, build_pages, issue_link
 from caleidowiki.text import clean_text, split_sentences
 from caleidowiki.wiki import Page
 
@@ -182,18 +183,94 @@ def test_report_links_and_revision_of_the_lead(tmp_path):
                                                        "relations": [], "clusters": [], "params": {}, "hedged": []}))
     html, stats = build_page("Q1", tmp_path)
     assert "oldid=111" in html and "2026-12-05" in html and "997" in html
-    assert html.count("issues/new?") == 3 and "different things: a / b" in html and stats["to_check"] == 1 and "Expect false alarms" in html and stats["body_pairs"] is None
+    aside = build_pages("Q1", tmp_path)[1]
+    assert html.count("issues/new?") == 2 and "different things: a / b" not in html and "different things: a / b" in aside and stats["set_aside"] == 1 and "Expect false alarms" in html and stats["body_pairs"] is None
     assert "%3Cscript" in issue_link("en", "Q1", "<script>", {"it": 1}, "v", "date", ["it: 1"])
 
 
-def test_less_promising_doubts_are_folded_only_after_a_ranking(tmp_path):
+def _contrasts(tmp_path, n_firm, n_doubts):
     q = lambda n: [{"lang": "it", "values": [{"value": f"{n}1", "quote": "Una."}]}, {"lang": "en", "values": [{"value": f"{n}2", "quote": "One."}]}]     # noqa: E731
-    topics = [{"field": "date", "label": f"fact {n}", "languages": q(n), "doubts": ["why"], **({"rank": 1} if n == 1 else {})} for n in (1, 2)]
+    topics = [{"field": "date", "label": f"fact {n}.", "languages": q(n), **({"doubts": [f"why {n}."]} if n > n_firm else {}), **({"rank": 1} if n == n_firm + n_doubts else {})}
+              for n in range(1, n_firm + n_doubts + 1)]
     b = {"pivot": "en", "languages": {l: {"revid": 1, "title": "X", "sections": [], "facts": []} for l in ("en", "it")}, "aligned": {}, "relations": [],
-         "contrasts": [], "contrast_topics": topics, "coverage": {}, "params": {}, "lists": {"requests": 1, "skipped": 0, "contrasts": 2, "ranked": True}}
+         "contrasts": [], "contrast_topics": topics, "coverage": {}, "params": {}}
     (tmp_path / "body.json").write_text(json.dumps(b))
-    folded, stats = build_page("Q1", tmp_path)
-    assert stats["to_check"] == 2 and folded.index("fact 1") < folded.index("1 more doubtful") < folded.index("fact 2")
-    b["lists"]["ranked"] = False
+    return b
+
+
+def test_the_doubts_have_a_page_of_their_own(tmp_path):
+    _contrasts(tmp_path, 1, 13)
+    page, aside, stats = build_pages("Q1", tmp_path)
+    assert (stats["contrasts"], stats["set_aside"]) == (1, 13) and "Q1-doubts.html" in page
+    assert aside.index("fact 14.") < aside.index("fact 2.")           # the most promising first
+    assert all(f"why {n}." in aside and f"why {n}." not in page for n in range(2, 15))
+    _contrasts(tmp_path, 1, 0)
+    assert build_pages("Q1", tmp_path)[1] is None
+
+
+def test_the_reader_chooses_the_language_to_look_from(tmp_path):
+    langs = ("en", "it", "de")
+    facts = {l: [{"id": n, "fact": "f", "quote": f"{l} {n}."} for n in (1, 2)] for l in langs}
+    rel = lambda a, b, n: {"a_lang": a, "a_id": n, "b_lang": b, "b_id": n, "relation": "contradiction", "field": "date", "a_value": a, "b_value": b}     # noqa: E731
+    relations = [rel("en", "de", 1), rel("it", "de", 2), {**rel("en", "de", 2), "relation": "same"}]     # on 2 English is quoted by nobody
+    b = {"pivot": "en", "languages": {l: {"revid": 1, "title": "X", "sections": [], "facts": facts[l]} for l in langs}, "aligned": {}, "relations": relations,
+         "contrasts": [], "contrast_topics": contrast_topics(list(langs), facts, relations), "coverage": {}, "params": {}}
+    assert sorted(q["between"] for q in merged(None, None, b)) == [["de", "en"], ["de", "it"]]
+
+    class Teller:
+        model = "m"
+
+        def complete_json(self, system, user, max_tokens):
+            if "numbered list" in system:
+                return {"same": [{"items": [1, 1, 9]}]}
+            return {"answers": [{"n": 1, "real": True, "it": "Due date.", "en": "Two dates."}, {"n": 2, "real": False, "it": "Concordano."}, {"n": 9}, "?"]}
+    empty = {"of": fingerprint(cards(None, b)), "questions": [{"en": f"Q{n}?", "it": f"D{n}?", "items": [["body", n]]} for n in (0, 1)]}
     (tmp_path / "body.json").write_text(json.dumps(b))
-    assert "more doubtful" not in build_page("Q1", tmp_path)[0]
+    (tmp_path / "questions.json").write_text(json.dumps(empty))
+    page = build_pages("Q1", tmp_path, "it")[0]
+    assert page.count('name="view"') == 4 and 'id="v-it" checked' in page and "Mostra gli altri 1" in page and "<script" not in page
+    told = tell(Teller(), "X", empty, None, b)
+    assert [(q["doubtful"], q["tells"][0]["it"]) for q in merged(told, None, b)] == [(False, "Due date."), (True, "Concordano.")]
+
+
+def test_questions_with_one_cause_are_joined():
+    b = {"contrast_topics": [{"field": "name", "label": "l", "languages": [{"lang": l, "values": [{"value": v, "quote": v}]} for l, v in (("it", f"a{n}"), ("en", f"b{n}"))]}
+                             for n in range(3)], "languages": {}, "relations": []}
+
+    class Teller:
+        model = "m"
+
+        def complete_json(self, system, user, max_tokens):
+            if "numbered list" in system:
+                return {"same": [{"items": [1, 3], "it": "Chi erano i genitori?", "en": "Who were the parents?"}]}
+            return {"answers": [{"n": n, "real": True, "it": f"s{n}"} for n in (1, 2, 3)]}
+    g = {"of": fingerprint(cards(None, b)), "questions": [{"en": f"Q{n}", "items": [["body", n]]} for n in range(3)]}
+    qs = merged(tell(Teller(), "X", g, None, b), None, b)
+    assert len(qs) == 2 and sorted(i for q in g["questions"] for _, i in q["items"]) == [0, 1, 2]
+    one = next(q for q in qs if q["it"])
+    assert one["it"] == "Chi erano i genitori?" and [x["it"] for x in one["tells"]] == ["s1", "s3"]
+
+
+def test_one_card_for_one_question_and_no_contrast_lost(tmp_path):
+    body_ = _contrasts(tmp_path, 2, 60)
+
+    class Grouper:
+        model, seen = "m", []
+
+        def complete_json(self, system, user, max_tokens):
+            self.seen.append(user)
+            if len(self.seen) == 1:
+                return {"questions": [{"en": "When?", "it": "Quando?", "items": [1, 2, 3, 3, 999, "x"]}, {"en": "Where?", "items": [3, 4]}, {"items": [5]}, "?"]}
+            return {"questions": [{"q": "Q1", "items": [51, 4]}, {"q": 7, "items": [52]}]}
+    g = group(Grouper(), "X", None, body_)
+    assert len(Grouper.seen) == 2 and "Q1. When?" in Grouper.seen[1]
+    placed = [tuple(x) for q in g["questions"] for x in q["items"]]
+    assert sorted(placed) == [("body", n) for n in range(62)]                 # each contrast once
+    assert [n for _, n in g["questions"][0]["items"]] == [0, 1, 2, 50] and [n for _, n in g["questions"][1]["items"]] == [3]
+    qs = merged(g, None, body_)
+    assert qs[0]["it"] == "Quando?" and not qs[0]["doubtful"] and len(qs[0]["more"]) == 3 and sum(not q["doubtful"] for q in qs) == 1
+    (tmp_path / "questions.json").write_text(json.dumps(g))
+    page, _, stats = build_pages("Q1", tmp_path, "it")
+    assert "Quando?" in page and "why 3." in page and stats["contrasts"] == 1
+    body_["contrast_topics"].pop()                                            # another analysis: the old grouping does not apply
+    assert len(merged(g, None, body_)) == 61

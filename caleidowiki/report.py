@@ -31,6 +31,7 @@ from urllib.parse import quote
 from .history import mask_history
 from .i18n import LANG_NAMES, count, fmt_int, label, lang_name, norm, t
 from .publish import compared_pairs
+from .questions import merged
 
 __all__ = ["CSS", "LANG_NAMES", "build_page", "build_site", "e", "index_page", "lname", "rev_link"]
 
@@ -67,6 +68,9 @@ border:1px solid var(--accent);border-radius:3px;padding:0 5px;margin-right:6px}
 .card h3{margin:.1em 0 .4em}
 .val{font-weight:700}
 b.chg{font-weight:700}
+.open,.rest{font-size:.92rem;color:var(--accent);cursor:pointer}
+.rest{margin:14px 0 4px}
+.more{border-top:1px solid var(--line);margin-top:10px;padding-top:4px}
 blockquote{margin:.25em 0 .6em;padding:.1em 0 .1em .8em;border-left:3px solid var(--line);color:var(--ink);font-size:.95rem}
 blockquote a{font-family:system-ui,sans-serif;font-size:.78rem;white-space:nowrap}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
@@ -176,34 +180,83 @@ def _version(res: dict | None) -> str:
 
 
 def _adds_nothing(longer: str, shorter: str) -> bool:
-    """"to 9 November" repeats "9 November"; "19 November" and "9 to 12 November" do not."""
+    """"to 9 November" repeats "9 November"; "19 November" and "9 to 12 November" do not.
+    A long value with no figures is repeated also by a sentence that contains it."""
+    shorter = shorter.rstrip(". ")
     return (re.search(rf"(?<!\w){re.escape(shorter)}(?!\w)", longer) is not None
-            and re.findall(r"\d+", longer) == re.findall(r"\d+", shorter) != [])
+            and re.findall(r"\d+", longer) == re.findall(r"\d+", shorter) and (len(shorter) > 12 or re.search(r"\d", shorter) is not None))
 
 
-def _topics(topics: list[dict], revids: dict[str, int], source: str, ui: str, report_card=None) -> str:
+def _values(tp: dict, lv: dict) -> dict[str, list[str]]:
+    """Every distinct value a language gives, the shortest first, by the
+    sentence it comes from: values of one sentence share its quotation."""
+    by_quote: dict[str, list[str]] = {}
+    kept: list[str] = []
+    for v in sorted(lv["values"], key=lambda v: len(str(v["value"]))):
+        val = str(v["value"])
+        if len(kept) < MAX_VALUES and not any(_adds_nothing(val, k) for k in kept):
+            kept.append(val)
+            by_quote.setdefault(v["quote"], []).append(val)
+    return by_quote
+
+
+def _contrast(tp: dict, revids: dict[str, int], source: str, ui: str, report_card) -> str:
+    """One contrast in full: the sentences of each language, the reason of the doubt, the link to report an error."""
+    rows = [f"<div><span class=\"chip\">{e(lv['lang'])}</span> <span class=\"val\">{e(' / '.join(vs))}</span>"
+            f"{_quote(lv['lang'], revids.get(lv['lang']), text, value=' '.join(vs), ui=ui)}</div>"
+            for lv in tp["languages"] for text, vs in _values(tp, lv).items()]
+    return (f"<p class=\"small\">{e(source)} · {e(tp['label'])}</p>{''.join(rows)}"
+            + (f"<p class=\"small\">{t('s2.why', ui)} {e('; '.join(tp['doubts'][:2]))}</p>" if tp.get("doubts") else "")
+            + report_card(tp["field"], [f"{lv['lang']}: {str(lv['values'][0]['value'])[:80]}" for lv in tp["languages"]]))
+
+
+def _question_cards(qs: list[dict], ui: str, revids: dict[str, dict], reporters: dict) -> list[str]:
+    """One card for each question: what the problem is, the sentences, then the
+    other contrasts on the same question. The box "read the sentences" serves
+    the views where the card is shown closed (see _view_css)."""
+    src = {"lead": t("src.lead", ui), "body": t("src.body_full", ui)}
     out = []
-    for tp in topics:
-        rows = []
-        for lv in tp["languages"]:
-            # Every distinct value a language gives, the shortest first; values from
-            # the same sentence share its quotation.
-            by_quote: dict[str, list[str]] = {}
-            kept: list[str] = []
-            for v in sorted(lv["values"], key=lambda v: len(str(v["value"]))):
-                val = str(v["value"])
-                if len(kept) < MAX_VALUES and not any(_adds_nothing(val, k) for k in kept):
-                    kept.append(val)
-                    by_quote.setdefault(v["quote"], []).append(val)
-            for text, vs in by_quote.items():
-                rows.append(f"<div><span class=\"chip\">{e(lv['lang'])}</span> <span class=\"val\">{e(' / '.join(vs))}</span>"
-                            f"{_quote(lv['lang'], revids.get(lv['lang']), text, value=' '.join(vs), ui=ui)}</div>")
-        out.append(f"<div class=\"card\"><h3><span class=\"tag\">{e(label(tp['field'], ui))}</span>{e(tp['label'])}</h3>"
-                   f"<p class=\"small\">{e(source)} · {t('n_langs', ui, n=len(tp['languages']))}</p>{''.join(rows)}"
-                   + (f"<p class=\"small\">{t('s2.why', ui)} {e('; '.join(tp['doubts'][:2]))}</p>" if tp.get("doubts") else "")
-                   + (report_card(tp["field"], [f"{lv['lang']}: {str(lv['values'][0]['value'])[:80]}" for lv in tp["languages"]]) if report_card else "")
-                   + "</div>")
-    return "".join(out)
+    for n, q in enumerate(qs):
+        name, tp = q["main"]
+        head = q.get(ui) or q.get("en")
+        full = lambda k, x: _contrast(x, revids[k], src[k], ui, reporters[k])       # noqa: E731
+        more = "".join(f"<div class=\"more\">{full(k, x)}</div>" for k, x in q["more"])
+        tells = "".join(f"<p>{e(x.get(ui) or x.get('en'))}</p>" for x in q["tells"])
+        chips = "".join(f"<span class=\"chip\">{e(l)}</span>" for l in q["between"])
+        out.append(f"<div class=\"card q {' '.join('l-' + e(l) for l in q['between'])}\"><h3>"
+                   + (e(head) if head else f"<span class=\"tag\">{e(label(tp['field'], ui))}</span>{e(tp['label'])}") + f"</h3>{tells}<p>{chips}</p>"
+                   f"<label class=\"open\"><input type=\"checkbox\"> {t('s2.sentences', ui)}</label><div class=\"full\">{full(name, tp)}"
+                   + (f"<details><summary>{t('s2.same_question', ui, n=len(q['more']))}</summary>{more}</details>" if more else "")
+                   + "</div></div>")
+    return out
+
+
+def _view_css(langs: list[str]) -> str:
+    """The choice of a language works without scripts: a radio button for each
+    view, and rules that follow the one selected. With a language, its cards
+    come first and open; the others wait, closed, under a box to tick. A
+    browser that does not know :has() shows every card."""
+    on = lambda l: f".pick:has(#v-{l}:checked)"      # noqa: E731
+    rules = [".cards{display:flex;flex-direction:column}.views label{display:inline-block;margin:0 14px 6px 0;white-space:nowrap}.open,.rest{display:none}",
+             f"{on('all')} .open{{display:block}}{on('all')} .q:not(:has(.open input:checked)) .full{{display:none}}"]
+    for l in langs:
+        other = f"{on(l)} .q:not(.l-{l})"
+        rules.append(f"{on(l)} .rest-{l}{{display:block;order:1}}{other}{{order:2}}{other} .open{{display:block}}{other}:not(:has(.open input:checked)) .full{{display:none}}"
+                     f".pick:has(#v-{l}:checked):not(:has(.rest-{l} input:checked)) .q:not(.l-{l}){{display:none}}{on(l)} .only-all{{display:none}}")
+    return "".join(rules)
+
+
+def _choice(qs: list[dict], drawn: list[str], langs: list[str], ui: str, aside: str) -> str:
+    """The contrasts with, on top, the language to look at them from."""
+    n = {l: sum(l in q["between"] for q in qs) for l in langs}
+    langs = [l for l in langs if n[l]]
+    first = ui if ui in langs else "en" if "en" in langs else "all"
+    radio = lambda v, text: f"<label><input type=\"radio\" name=\"view\" id=\"v-{v}\"{' checked' if v == first else ''}> {text}</label>"       # noqa: E731
+    rest = "".join(f"<label class=\"rest rest-{e(l)}\"><input type=\"checkbox\"> {t('s2.rest', ui, n=len(qs) - n[l])}</label>" for l in langs if n[l] < len(qs))
+    return (f"<style>{_view_css(langs)}</style><div class=\"pick\"><div class=\"note\"><b>{t('s2.view', ui)}</b><div class=\"views\">"
+            + "".join(radio(e(l), f"{e(lname(l, ui))} ({n[l]})") for l in langs) + radio("all", f"<b>{t('s2.view_all', ui)}</b> ({len(qs)})")
+            + f"</div><p class=\"small\">{t('s2.view_one_note', ui)}</p><p class=\"small\">{t('s2.view_all_note', ui)}</p></div>"
+            f"<div class=\"cards\">{rest}{''.join(drawn)}</div>" + (f"<div class=\"only-all\">{aside}</div>" if aside else "") + "</div>")
 
 
 SOURCE_URL = "https://github.com/Flame88-pro/caleidowiki-project"
@@ -216,6 +269,12 @@ def source_link(ui: str) -> str:
 
 
 def build_page(qid: str, d: Path, lang: str = "en") -> tuple[str, dict]:
+    page, _, stats = build_pages(qid, d, lang)
+    return page, stats
+
+
+def build_pages(qid: str, d: Path, lang: str = "en") -> tuple[str, str | None, dict]:
+    """The report, the list of the doubts it leaves out (None if there are none), the figures for the index."""
     ui = norm(lang)
     st, inc, body, tabs = _load(d, "structure.json"), _load(d, "incipit.json"), _load(d, "body.json"), _load(d, "tables.json")
     hist = {p.name.split(".")[1]: mask_history(json.loads(p.read_text(encoding="utf-8"))) for p in sorted(d.glob("history.*.json"))}
@@ -234,7 +293,7 @@ def build_page(qid: str, d: Path, lang: str = "en") -> tuple[str, dict]:
         return t("quote", ui, s=s)
 
     S: list[str] = []
-    stats = {"qid": qid, "title": title, "langs": len(langs), "contrasts": 0, "to_check": 0, "perspectives": 0, "interventions": 0,
+    stats = {"qid": qid, "title": title, "langs": len(langs), "contrasts": 0, "perspectives": 0, "interventions": 0,
              "body_pairs": compared_pairs(body) + (body.get("whole") or {}).get("relations", 0) if body else None}
 
     def reporter(res, rv):
@@ -288,25 +347,10 @@ def build_page(qid: str, d: Path, lang: str = "en") -> tuple[str, dict]:
                      f"<p class=\"small\">{t('s1.unmatched_note', ui)}</p>" + "".join(om))
 
     # --- 2. Contrasts ------------------------------------------------------
-    C: list[str] = []
-    D: list[str] = []       # contrasts the second check doubts: shown apart, never hidden
-    firm = lambda res: [x for x in res["contrast_topics"] if "doubts" not in x]       # noqa: E731
-    doubtful = lambda res: [x for x in res["contrast_topics"] if "doubts" in x]       # noqa: E731
-    if inc and inc.get("contrast_topics"):
-        C.append(_topics(firm(inc), irev, t("src.lead", ui), ui, reporter(inc, irev)))
-        stats["contrasts"] += len(firm(inc))
-        D.append(_topics(doubtful(inc), irev, t("src.lead", ui), ui, reporter(inc, irev)))
-        stats["to_check"] += len(doubtful(inc))
-    if body and body.get("contrast_topics"):
-        C.append(_topics(firm(body), brev, t("src.body_full", ui), ui, reporter(body, brev)))
-        stats["contrasts"] += len(firm(body))
-        doubts = doubtful(body)
-        rest = [x for x in doubts if "rank" not in x] if (body.get("lists") or {}).get("ranked") else []     # with no order, nothing is folded away
-        D.append(_topics([x for x in doubts if x not in rest], brev, t("src.body_full", ui), ui, reporter(body, brev)))
-        if rest:
-            D.append(f"<details><summary>{t('s2.doubt_rest', ui, n=len(rest))}</summary>"
-                     f"{_topics(rest, brev, t('src.body_full', ui), ui, reporter(body, brev))}</details>")
-        stats["to_check"] += len(doubtful(body))
+    cards = merged(_load(d, "questions.json"), inc, body)
+    asked, rest = [q for q in cards if not q["doubtful"]], [q for q in cards if q["doubtful"]]
+    draw = lambda qs: _question_cards(qs, ui, {"lead": irev, "body": brev}, {"lead": reporter(inc, irev), "body": reporter(body, brev)})     # noqa: E731
+    stats["contrasts"], stats["set_aside"] = len(asked), len(rest)
     T: list[str] = []
     for c in (tabs or {}).get("comparisons", []):
         a, b = c["a"], c["b"]
@@ -342,21 +386,20 @@ def build_page(qid: str, d: Path, lang: str = "en") -> tuple[str, dict]:
             W.append(f"<div class=\"card\"><h3><span class=\"tag\">{e(label(c.get('kind', 'opere'), ui))}</span>{e(c['title'])}</h3>"
                      f"<div class=\"wrap\"><table><tr><th>{t('th.language', ui)}</th><th>{t('th.years', ui)}</th>"
                      f"<th>{t('th.list_entry', ui)}</th></tr>{rows}</table></div></div>")
-    topics_all = [x for res in (inc, body) if res for x in res.get("contrast_topics", []) if "doubts" not in x]
-    if topics_all:
-        wide = sorted(topics_all, key=lambda x: -len(x["languages"]))[:3]
-        brief.append(t("brief.contrasts", ui, n=len(topics_all),
-                       items="; ".join(f"{q(x['label'][:90])} ({t('n_langs', ui, n=len(x['languages']))})" for x in wide)))
+    if asked:
+        wide = sorted(asked, key=lambda x: -len(x["languages"]))[:3]
+        brief.append(t("brief.contrasts", ui, n=len(asked),
+                       items="; ".join(f"{q((x.get(ui) or x.get('en') or x['main'][1]['label'])[:90])} ({t('n_langs', ui, n=len(x['languages']))})" for x in wide)))
     tdiff = sum(c["differing_cells"] for c in (tabs or {}).get("comparisons", []))
     if tdiff:
         brief.append(t("brief.tables", ui, n=tdiff))
     if works and works.get("contrasts"):
         brief.append(t("brief.works", ui, n=len(works["contrasts"]), shared=works["shared_titles"]))
-    if C or D or T or W:
+    if cards or T or W:
         S.append(f"<h2 id=\"contrasts\">{t('s2.title', ui)}</h2><p class=\"small\">{t('s2.note', ui)}</p>"
-                 f"<div class=\"note\">{t('precision', ui)}</div>" + "".join(C))
-        if stats["to_check"]:
-            S.append(f"<h3 id=\"to-check\">{t('s2.doubt', ui, n=stats['to_check'])}</h3><p class=\"small\">{t('s2.doubt_note', ui)}</p>" + "".join(D))
+                 f"<div class=\"note\">{t('precision', ui)}</div>")
+        aside_link = f"<p><a href=\"{e(qid)}-doubts.html\">{t('s2.doubt_rest', ui, n=len(rest))}</a></p>" if rest else ""
+        S.append(_choice(asked, draw(asked), langs or list((body or {}).get("languages", {})), ui, aside_link) if asked else aside_link)
         if T:
             S.append(f"<h3>{t('s2.tables', ui)}</h3><p class=\"small\">{t('s2.tables_note', ui)}</p>" + "".join(T))
         if W:
@@ -536,7 +579,14 @@ def build_page(qid: str, d: Path, lang: str = "en") -> tuple[str, dict]:
                f"<p class=\"small\">{t('brief.note', ui)}</p>" if brief else "")
             + f"<nav>{navh}</nav>{joined}"
             f"<footer class=\"small\">{t('page.footer', ui)}{source_link(ui)}</footer></main></body></html>")
-    return page, stats
+    aside = None
+    if rest:
+        aside = (f"<!doctype html><html lang=\"{ui}\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
+                 f"<title>{e(title)}: {t('s2.aside_title', ui)} — CaleidoWiki</title><style>{CSS}</style></head><body><main>"
+                 f"<p class=\"kicker\"><a href=\"{e(qid)}.html#contrasts\">{t('s2.back', ui)}</a></p><h1>{e(title)}: {t('s2.aside_title', ui)}</h1>"
+                 f"<div class=\"note\">{t('s2.aside_note', ui)}</div>{''.join(draw(rest))}"
+                 f"<footer class=\"small\">{t('page.footer', ui)}{source_link(ui)}</footer></main></body></html>")
+    return page, aside, stats
 
 
 def index_page(stats: list[dict], top: str = "", lang: str = "en") -> str:
@@ -546,11 +596,8 @@ def index_page(stats: list[dict], top: str = "", lang: str = "en") -> str:
     def no_body(s) -> str:      # "0 contrasts" must not be read as "compared, and they agree"
         return "" if s.get("body_pairs", 1) else f"<br><span class=\"small\">{t('idx.no_body', ui)}</span>"
 
-    def to_check(s) -> str:
-        return f"<br><span class=\"small\">{t('idx.to_check', ui, n=s['to_check'])}</span>" if s.get("to_check") else ""
-
     rows = "".join(f"<tr><td><a href=\"{e(s['qid'])}.html\">{e(s['title'])}</a></td><td class=\"num\">{s['langs']}</td>"
-                   f"<td class=\"num\">{s['contrasts']}{to_check(s)}{no_body(s)}</td><td class=\"num\">{s['perspectives']}</td><td class=\"num\">{s['interventions']}</td></tr>"
+                   f"<td class=\"num\">{s['contrasts']}{no_body(s)}</td><td class=\"num\">{s['perspectives']}</td><td class=\"num\">{s['interventions']}</td></tr>"
                    for s in stats)
     howto = "".join(f"<li>{t('idx.howto.' + k, ui)}</li>" for k in ("structure", "contrasts", "perspective", "history", "limits"))
     return (f"<!doctype html><html lang=\"{ui}\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
@@ -574,8 +621,12 @@ def build_site(data: Path, out: Path, qids: list[str] | None = None, lang: str =
             continue
         if not ((d / "structure.json").exists() or (d / "incipit.json").exists()):
             continue
-        page, st = build_page(d.name, d, lang)
+        page, aside, st = build_pages(d.name, d, lang)
         (out / f"{d.name}.html").write_text(page, encoding="utf-8")
+        if aside:
+            (out / f"{d.name}-doubts.html").write_text(aside, encoding="utf-8")
+        else:
+            (out / f"{d.name}-doubts.html").unlink(missing_ok=True)
         dd = out / "data" / d.name
         dd.mkdir(parents=True, exist_ok=True)
         for p in d.glob("*.json"):

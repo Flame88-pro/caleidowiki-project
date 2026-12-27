@@ -208,15 +208,30 @@ MESSAGES: dict[str, dict[str, str]] = {
               "an attribution. The tool shows the sentences; which one is right is for whoever checks the sources to decide.",
         "it": "Stesso aspetto, valori incompatibili in un campo che si può controllare: una data, un numero, un luogo, "
               "un nome, un'attribuzione. Lo strumento mostra le frasi; quale sia giusta lo decide chi verifica le fonti."},
-    "s2.doubt": {"en": "To check: {n} doubtful contrasts", "it": "Da verificare: {n} contrasti dubbi"},
-    "s2.doubt_note": {
-        "en": "A second check by the model suspects that these sentences do not speak of the same thing, or that both can "
-              "be true. The check can be wrong: they are kept here so that no real contrast is lost.",
-        "it": "Un secondo controllo del modello sospetta che queste frasi non parlino della stessa cosa, o che possano "
-              "essere vere entrambe. Il controllo può sbagliare: restano qui perché nessun contrasto vero vada perso."},
-    "s2.doubt_rest": {"en": "{n} more doubtful contrasts, less promising (a few may be real)", "it": "Altri {n} contrasti dubbi, meno promettenti (qualcuno può essere vero)"},
+    "s2.view": {"en": "Look at the contrasts from:", "it": "Guarda i contrasti partendo da:"},
+    "s2.view_all": {"en": "all against all", "it": "tutte contro tutte"},
+    "s2.view_one_note": {
+        "en": "<b>One language against all:</b> the points where that Wikipedia disagrees with at least one other. "
+              "Use it to look for contrasts and possible mistakes in one language version.",
+        "it": "<b>Una lingua contro tutte:</b> i punti in cui quella Wikipedia è in disaccordo con almeno un'altra. "
+              "Serve a cercare i contrasti e le possibili inesattezze di una singola versione nazionale."},
+    "s2.view_all_note": {
+        "en": "<b>All against all:</b> every contrast found between any two languages. It is the most complete view, "
+              "and also the noisiest: it has more minor differences and more false alarms.",
+        "it": "<b>Tutte contro tutte:</b> ogni contrasto trovato tra due lingue qualsiasi. È la vista più completa, "
+              "ma anche quella con più rumore: contiene più differenze minori e più falsi allarmi."},
+    "s2.rest": {"en": "Show the other {n} contrasts, between other languages", "it": "Mostra gli altri {n} contrasti, tra altre lingue"},
+    "s2.doubt_rest": {"en": "Doubts set aside: {n} (probably false alarms; a few may be real)", "it": "Dubbi messi da parte: {n} (probabili falsi allarmi; qualcuno può essere vero)"},
+    "s2.sentences": {"en": "Read the sentences", "it": "Leggi le frasi"},
+    "s2.same_question": {"en": "Other sentences compared on the same question: {n}", "it": "Altre frasi confrontate sulla stessa domanda: {n}"},
+    "s2.aside_title": {"en": "Doubts set aside", "it": "Dubbi messi da parte"},
+    "s2.aside_note": {
+        "en": "These contrasts are probably false alarms: the second check doubts them. "
+              "They are listed so that nothing is lost. There is no need to go through them.",
+        "it": "Questi contrasti sono probabilmente falsi allarmi: il secondo controllo ne dubita. "
+              "Sono elencati perché niente vada perso. Non serve controllarli tutti."},
+    "s2.back": {"en": "Back to the report", "it": "Torna al rapporto"},
     "s2.why": {"en": "Reason for the doubt:", "it": "Motivo del dubbio:"},
-    "idx.to_check": {"en": "+ {n} to check", "it": "+ {n} da verificare"},
     "tab.meta": {"en": "{cols} columns and {rows} matched rows", "it": "{cols} colonne e {rows} righe abbinate"},
     "tab.transposed": {"en": " (rows and columns swapped)", "it": " (righe e colonne scambiate)"},
     "tab.cells": {"en": " · {agree} cells agree, {diff} differ, {var} spelling variants",

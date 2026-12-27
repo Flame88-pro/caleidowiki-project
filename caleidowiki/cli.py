@@ -239,6 +239,36 @@ def cmd_body(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_group(args: argparse.Namespace) -> int:
+    from .llm import LLM, LLMError
+    from .questions import cards, group, merged, tell
+
+    qid = resolve_qid(WikiClient(args.cache), args.ref)
+    d = Path(args.out) / qid
+    inc, body = (json.loads((d / n).read_text(encoding="utf-8")) if (d / n).exists() else None for n in ("incipit.json", "body.json"))
+    if not cards(inc, body):
+        print("no contrasts to group")
+        return 0
+    llm = LLM(args.cache, args.model, args.provider)
+    llm.max_usd = args.max_usd
+    names = (body or inc)["languages"]
+    title = next((v["title"] for v in names.values() if v.get("title")), qid)
+    try:
+        res = group(llm, title, inc, body)
+        try:
+            res = tell(llm, title, res, inc, body)
+        except LLMError as e:       # the grouping is worth keeping without the summaries
+            print(f"summaries not written: {e}")
+    except LLMError as e:
+        print(f"error: {e}\n{llm.summary()}")
+        return 1
+    (d / "questions.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    qs = merged(res, inc, body)
+    print(f"{len(cards(inc, body))} contrasts, {len(qs)} questions, {sum(q['doubtful'] for q in qs)} of them doubtful; {res['left_out']} contrasts not placed")
+    print(llm.summary())
+    return 0
+
+
 def cmd_tables(args: argparse.Namespace) -> int:
     from .tables import compare_pages, report
 
@@ -341,23 +371,27 @@ def cmd_run(args: argparse.Namespace) -> int:
     if use_model:
         steps.append(("lead", ["incipit", *common], "lead"))
         steps.append(("body", ["body", *common, "--workers", str(args.workers)], "body"))
+        steps.append(("questions", ["group", qid, "--out", stage], "group"))
     for l in hist_langs:
         steps.append((f"history {l}", ["history", qid, "--lang", l, "--since", since, "--out", stage],
                       "history" if use_model else ""))
     print(f"== CaleidoWiki on {qid}: languages {args.langs}, pivot {args.pivot}"
           + (f", model within {args.max_usd:.2f} $" if use_model else ", no model (no key, or --no-model)"))
+    group_reserve = min(0.04, args.max_usd / 10) if use_model else 0.0      # one card for one question, after the body
     cents = lambda x: math.floor(max(0.0, x) * 100 + 1e-6) / 100
     spent, hist_left, failed = 0.0, len(hist_langs), []
     for name, argv, kind in steps:
         left = args.max_usd - spent
         if kind == "lead":
-            cap = cents(min(0.3, args.max_usd / 4, left - hist_reserve * hist_left))
+            cap = cents(min(0.3, args.max_usd / 4, left - group_reserve - hist_reserve * hist_left))
         elif kind == "body":
-            cap = cents(left - hist_reserve * hist_left)
+            cap = cents(left - group_reserve - hist_reserve * hist_left)
+        elif kind == "group":
+            cap = cents(min(0.10, left - hist_reserve * hist_left))
         elif kind == "history":
             cap = cents(min(0.10, left / hist_left))
             hist_left -= 1
-        if kind in ("lead", "body") and cap < 0.01:
+        if kind in ("lead", "body", "group") and cap < 0.01:
             print(f"  {name:18} FAILED")
             print("      spending cap of the analysis used up")
             failed.append(name)
@@ -695,6 +729,14 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--alignment-db", default=os.environ.get("CALEIDOWIKI_ALIGNMENT_DB", "data/section_alignment/alignment.sqlite"))
     b.add_argument("--out", help="folder for body.json and body.txt")
     b.set_defaults(func=cmd_body)
+
+    q = sub.add_parser("group", help="one question for each group of contrasts that ask the same thing (uses a model)")
+    q.add_argument("ref", help="as for fetch")
+    q.add_argument("--model", default=os.environ.get("CALEIDOWIKI_MODEL", "claude-haiku-5-5"))
+    q.add_argument("--provider", choices=["openrouter", "anthropic"], default=os.environ.get("CALEIDOWIKI_PROVIDER"))
+    q.add_argument("--max-usd", type=float, default=0.05, help="spending cap for the run, in US dollars (default 0.05)")
+    q.add_argument("--out", default="data", help="folder of the analyses: reads incipit.json and body.json, writes questions.json (default data)")
+    q.set_defaults(func=cmd_group)
 
     t = sub.add_parser("tables", help="tables compared cell by cell with the pivot (no model)")
     t.add_argument("ref", help="as for fetch")

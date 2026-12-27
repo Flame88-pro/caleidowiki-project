@@ -107,7 +107,7 @@ Altri 89 contrasti sono stati messi a parte come "da verificare": in gran parte 
 - Molte versioni sono traduzioni l'una dell'altra; il loro accordo non è una conferma indipendente.
 - Un errore copiato in tutte le lingue non si vede confrontando le lingue.
 - Lo strato del corpo confronta le sezioni allineate, poi i fatti di ogni coppia di lingue su tutta la voce. Si leggono una volta come elenchi interi, cercando solo i contrasti, e una volta fatto per fatto con i più simili. Nell'ultimo controllo è sfuggito ancora circa un quarto dei contrasti annotati con una lettura attenta.
-- Il secondo controllo delle contraddizioni è fatto dallo stesso modello. Non toglie mai un contrasto: quelli dubbi sono elencati a parte, con il motivo.
+- Il secondo controllo delle contraddizioni è fatto dallo stesso modello. Non toglie mai un contrasto: quelli dubbi stanno a parte, con il motivo. Sono in una pagina separata, dove può esserci qualche contrasto vero. Nel rapporto chi legge sceglie una lingua contro tutte, o tutte contro tutte (più completo, ma con più rumore).
 - Le citazioni sono prese dal programma nel wikitesto della revisione citata; alcuni template (conversioni, simboli, pronunce) sono semplificati o tolti, quindi qualche parola può differire dalla pagina.
 - Le differenze di prospettiva nel lessico e nella connotazione sono coperte solo in parte, e il passo di estrazione può neutralizzare le parole cariche.
 - Il confronto delle tabelle funziona per tabelle di sigle e numeri, non di testo libero, e non gestisce le celle unite.

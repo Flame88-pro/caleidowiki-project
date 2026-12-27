@@ -64,7 +64,7 @@ def test_caps_of_all_model_steps_stay_within_the_cap(monkeypatch, tmp_path):
                               history_langs="it,en", since=None, workers=1, out=str(tmp_path), site=str(tmp_path / "s"),
                               lang="en", record_spend=False, replace=False)
     cli.cmd_run(args)
-    assert set(spent) == {"incipit", "body", "history"}
+    assert set(spent) == {"incipit", "body", "group", "history"}
     assert sum(spent.values()) <= 0.5 + 1e-9
     assert spent["history"] >= 0.09   # the reserve of the two histories
 
@@ -75,7 +75,7 @@ def test_unspent_budget_passes_on_and_history_is_judged(monkeypatch, tmp_path):
     lead = next(c for s, c, _ in calls if s == "incipit")
     body = next(c for s, c, _ in calls if s == "body")
     hist = [(c, j) for s, c, j in calls if s == "history"]
-    assert rc == 0 and lead == 0.12 and body == 0.38      # 0.5/4 less nothing; 0.5 - 0.02 - 2 x 0.05
+    assert rc == 0 and lead == 0.12 and body == 0.34      # 0.5/4 less nothing; 0.5 - 0.02 - 0.04 - 2 x 0.05
     assert hist == [(0.10, True), (0.10, True)]           # the body left room: each history gets the full 0.10
 
 
